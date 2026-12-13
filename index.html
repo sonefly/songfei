@@ -3,641 +3,243 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="面向全球民众的民间和平理念宣传页面，不分国籍、种族、肤色与信仰，分享反战、包容与平等对话的和平之声。">
-    <meta name="keywords" content="世界和平,反战,人文理念,Peace For All,RSS和平资讯,人道主义">
+    <meta name="description" content="面向全球民众的民间和平理念宣传站，涵盖和平愿景、和平倡议、人文影像、人道资讯与和平心声，不分国籍、种族、肤色与信仰。">
+    <meta name="keywords" content="世界和平,反战,人文理念,Peace For All,RSS和平资讯,人道主义,包容,平等对话">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#2d7dcf">
     <link rel="canonical" href="https://www.xiangshanforum.com/">
-    <!-- 社交分享标签 -->
     <meta property="og:title" content="共护世界和平 Peace For All">
-    <meta property="og:description" content="面向全球民众的民间和平理念宣传页面，仅作思想传播，无慈善募捐资质">
+    <meta property="og:description" content="面向全球民众的民间和平理念宣传站，仅作思想传播，无慈善募捐资质">
     <meta property="og:locale" content="zh_CN">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.xiangshanforum.com/">
     <meta name="twitter:card" content="summary">
-    <!-- 内联 SVG 图标 -->
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%232d7dcf'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
-    <title>共护世界和平 · Peace For All | 全球民间和平宣传页</title>
+    <title>共护世界和平 · Peace For All | 全球民间和平宣传站</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif; }
         html { scroll-behavior: smooth; }
-        body {
-            background: linear-gradient(135deg, #e6f4ff, #f0f9ff);
-            min-height: 100vh;
-            padding: 0 16px 60px;
-            color: #222;
-            line-height: 1.75;
-        }
-        .container { max-width: 960px; margin: 0 auto; text-align: center; }
+        body { background: linear-gradient(135deg, #e6f4ff, #f0f9ff); min-height: 100vh; padding: 0 16px 60px; color: #222; line-height: 1.75; }
+        .container { max-width: 1000px; margin: 0 auto; text-align: center; }
 
         /* ===== 顶部导航 ===== */
-        .topnav {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(255,255,255,0.92);
-            backdrop-filter: blur(8px);
-            border-bottom: 1px solid #dbeafe;
-        }
-        .topnav-inner {
-            max-width: 960px;
-            margin: 0 auto;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 4px 18px;
-            justify-content: center;
-            padding: 12px 16px;
-        }
-        .topnav a {
-            color: #245b99;
-            text-decoration: none;
-            font-size: 15px;
-            padding: 4px 6px;
-            border-radius: 6px;
-            transition: background .2s, color .2s;
-        }
+        .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid #dbeafe; }
+        .topnav-inner { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: center; padding: 12px 16px; }
+        .topnav a { color: #245b99; text-decoration: none; font-size: 15px; padding: 4px 6px; border-radius: 6px; transition: background .2s, color .2s; }
         .topnav a:hover { background: #edf6ff; color: #1a4b8c; }
+        .topnav a.active { background: #2d7dcf; color: #fff; }
 
-        .peace-icon { font-size: 78px; color: #2d7dcf; margin: 40px 0 24px; }
+        /* ===== Hero ===== */
+        .hero { padding: 56px 0 30px; }
+        .peace-icon { font-size: 78px; color: #2d7dcf; margin: 0 0 22px; }
         h1 { font-size: 42px; color: #1a4b8c; margin-bottom: 18px; line-height: 1.3; font-weight: 600; }
         .sub-title { font-size: 20px; color: #446896; margin-bottom: 20px; letter-spacing: 2px; }
-        .global-tip {
-            background: #edf6ff;
-            padding: 14px 20px;
-            border-radius: 10px;
-            margin: 20px 0 8px;
-            text-align: center;
-        }
-        .global-tip p { text-align: center; margin: 0; font-size: 16px; color: #205999; }
+        .hero-tip { background: #edf6ff; padding: 16px 22px; border-radius: 12px; margin: 18px auto 0; max-width: 720px; }
+        .hero-tip p { text-align: center; margin: 0; font-size: 16px; color: #205999; }
+        .hero-actions { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+        .btn { display: inline-block; background: #2d7dcf; color: #fff; text-decoration: none; padding: 11px 24px; border-radius: 10px; font-size: 15px; transition: background .2s, transform .2s; }
+        .btn:hover { background: #1a5fa8; transform: translateY(-2px); }
+        .btn.ghost { background: #fff; color: #2d7dcf; border: 1px solid #b9d8f2; }
+        .btn.ghost:hover { background: #edf6ff; }
 
-        .content-card {
-            background: rgba(255,255,255,0.92);
-            border-radius: 18px;
-            padding: 44px 40px;
-            margin: 36px 0;
-            box-shadow: 0 6px 24px rgba(45, 125, 207, 0.13);
-            text-align: left;
-        }
-        h2 { color: #245b99; margin-bottom: 24px; font-size: 27px; text-align: center; }
+        /* ===== 通用卡片与正文 ===== */
+        .content-card { background: rgba(255,255,255,0.92); border-radius: 18px; padding: 40px 36px; margin: 34px 0; box-shadow: 0 6px 24px rgba(45,125,207,0.13); text-align: left; }
+        h2 { color: #245b99; margin-bottom: 22px; font-size: 27px; text-align: center; }
         .eng-decor { font-size: 17px; color: #7088a8; font-weight: normal; margin-left: 10px; }
         p { font-size: 17px; line-height: 1.85; color: #333; margin-bottom: 18px; text-align: justify; }
+        .section-lead { text-align: center; color: #557; font-size: 16px; margin-bottom: 26px; }
 
-        .banner {
-            width: 100%;
-            border-radius: 14px;
-            margin: 0 0 26px;
-            display: block;
-        }
+        .banner { width: 100%; border-radius: 14px; margin: 0 0 26px; display: block; }
         .banner svg { width: 100%; height: auto; display: block; border-radius: 14px; }
 
+        /* ===== 栏目入口卡片网格 ===== */
+        .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-top: 8px; }
+        .card { display: block; background: #ffffff; border: 1px solid #dbeafe; border-radius: 16px; padding: 28px 24px; text-decoration: none; color: #222; transition: transform .2s, box-shadow .2s, border-color .2s; }
+        .card:hover { transform: translateY(-4px); box-shadow: 0 10px 26px rgba(45,125,207,0.18); border-color: #2d7dcf; }
+        .card .card-icon { font-size: 34px; margin-bottom: 12px; }
+        .card h3 { color: #1a4b8c; font-size: 20px; margin-bottom: 10px; }
+        .card p { font-size: 15px; color: #555; margin: 0; text-align: left; }
+        .card .card-link { display: inline-block; margin-top: 14px; font-size: 14px; color: #2d7dcf; }
+
+        /* ===== 核心理念 ===== */
+        .principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+        .principle { background: #f4f9ff; border-radius: 14px; padding: 24px 20px; }
+        .principle h3 { color: #2d7dcf; font-size: 18px; margin-bottom: 10px; }
+        .principle p { font-size: 15px; color: #444; margin: 0; }
+
+        /* ===== 精选格言 ===== */
+        .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+        .quote { background: #f7fbff; border-left: 4px solid #2d7dcf; border-radius: 12px; padding: 22px 20px; }
+        .quote p { font-size: 16px; color: #333; margin: 0 0 10px; font-style: italic; }
+        .quote-author { font-size: 14px; color: #6b82a3; text-align: right; }
+
+        /* ===== 列表 ===== */
         .list-box { text-align: left; margin: 24px 0 0; }
         .list-box h3 { color: #2d7dcf; margin: 22px 0 10px; font-size: 20px; }
         .list-box ul { list-style: none; }
-        .list-box li {
-            line-height: 1.75;
-            margin: 8px 0;
-            padding-left: 22px;
-            position: relative;
-            font-size: 16px;
-            color: #333;
-        }
-        .list-box li::before {
-            content: "🕊";
-            position: absolute;
-            left: 0;
-            top: 0;
-            font-size: 14px;
-        }
+        .list-box li { line-height: 1.75; margin: 8px 0; padding-left: 22px; position: relative; font-size: 16px; color: #333; }
+        .list-box li::before { content: "🕊"; position: absolute; left: 0; top: 0; font-size: 14px; }
 
-        /* ===== 图片横向无限滚动画廊 ===== */
-        .scroll-wrap {
-            width: 100%;
-            overflow: hidden;
-            border-radius: 18px;
-            margin: 36px 0;
-            background: #e8f2fe;
-            padding: 24px 0 20px;
-        }
-        .scroll-title { font-size: 22px; color: #1a4b8c; margin-bottom: 20px; }
-        .scroll-box {
-            display: flex;
-            gap: 22px;
-            width: max-content;
-            animation: scrollLoop 36s linear infinite;
-        }
-        .scroll-wrap:hover .scroll-box { animation-play-state: paused; }
-        .scroll-item {
-            width: 300px;
-            height: 190px;
-            flex-shrink: 0;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 4px 14px rgba(45,125,207,0.18);
-        }
-        .scroll-item svg { width: 100%; height: 100%; display: block; }
-        @keyframes scrollLoop {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
-
-        /* ===== RSS 订阅模块 ===== */
-        .rss-block {
-            background: #f0f7ff;
-            padding: 40px 36px;
-            border-radius: 18px;
-            margin: 36px 0;
-            text-align: left;
-        }
-        .rss-block h2 { text-align: center; margin-bottom: 26px; }
-        .rss-item {
-            padding: 18px;
-            background: #ffffff;
-            border-radius: 12px;
-            margin-bottom: 18px;
-            box-shadow: 0 2px 10px rgba(45, 125, 207, 0.08);
-        }
-        .rss-item h4 { color: #205999; font-size: 19px; margin-bottom: 10px; }
-        .rss-desc { font-size: 16px; color: #444; margin-bottom: 12px; }
-        .rss-link-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-        .rss-link { word-break: break-all; color: #2d7dcf; text-decoration: underline; font-size: 15px; }
-        .copy-btn {
-            background: #2d7dcf;
-            color: #fff;
-            border: none;
-            padding: 6px 14px;
-            border-radius: 8px;
-            font-size: 14px;
-            cursor: pointer;
-            white-space: nowrap;
-            transition: background .2s;
-        }
-        .copy-btn:hover { background: #1a5fa8; }
-
-        /* ===== 教学可视化入口 ===== */
-        .edu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; margin-top: 24px; }
-        .edu-card {
-            display: block;
-            background: #ffffff;
-            border: 1px solid #dbeafe;
-            border-radius: 16px;
-            padding: 26px 22px;
-            text-decoration: none;
-            color: #222;
-            transition: transform .2s, box-shadow .2s, border-color .2s;
-        }
-        .edu-card:hover { transform: translateY(-4px); box-shadow: 0 10px 26px rgba(45,125,207,0.18); border-color: #2d7dcf; }
-        .edu-card .edu-emoji { font-size: 34px; margin-bottom: 12px; }
-        .edu-card h3 { color: #1a4b8c; font-size: 19px; margin-bottom: 10px; }
-        .edu-card p { font-size: 15px; color: #555; margin: 0; text-align: left; }
-        .edu-card .edu-tag { display: inline-block; margin-top: 14px; font-size: 13px; color: #2d7dcf; }
-
-        /* ===== 资助区块（弱化） ===== */
-        .support-block {
-            margin-top: 60px;
-            padding: 28px;
-            background: #f2f7fc;
-            border-radius: 16px;
-            text-align: left;
-        }
-        .support-block h3 { color: #205999; margin-bottom: 18px; text-align: center; font-size: 23px; }
+        /* ===== 页脚 ===== */
+        .footer-text { margin-top: 55px; font-size: 15px; color: #666; line-height: 1.7; }
         .link-style { color: #2d7dcf; word-break: break-all; text-decoration: underline; }
         .link-style:hover { color: #1a4b8c; }
-        .notice-box { margin-top: 24px; padding: 18px; background: #fff3f3; border-radius: 12px; }
-        .warn-text { color: #c83232; font-weight: 500; }
-        .warn-text p { color: inherit; margin-bottom: 8px; font-size: 15px; }
-
-        /* ===== 银行汇款弹窗 ===== */
-        #ifastBtn {
-            background: #2266cc;
-            color: #fff;
-            border: none;
-            padding: 8px 16px;
-            border-radius: 8px;
-            cursor: pointer;
-            font-size: 15px;
-        }
-        #ifastModal {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(0,0,0,0.5);
-            z-index: 10000;
-            align-items: center;
-            justify-content: center;
-            padding: 16px;
-        }
-        #ifastBox {
-            background: #fff;
-            padding: 22px;
-            border-radius: 12px;
-            width: 100%;
-            max-width: 460px;
-            line-height: 1.9;
-            font-family: Arial, "Microsoft YaHei", sans-serif;
-            white-space: pre-wrap;
-            color: #222;
-        }
-        #ifastClose, #copyBtn {
-            margin-top: 14px;
-            padding: 6px 14px;
-            border: none;
-            border-radius: 6px;
-            cursor: pointer;
-        }
-        #copyBtn { background: #2266cc; color: #fff; margin-right: 8px; }
-        #ifastClose { background: #666; color: #fff; }
-
-        .footer-text { margin-top: 55px; font-size: 15px; color: #666; line-height: 1.7; }
 
         /* ===== 不蒜子计数器 ===== */
-        #busuanzi_container_site_pv {
-            position: fixed;
-            right: 20px;
-            bottom: 20px;
-            background: #f8f9fa;
-            padding: 8px 14px;
-            border-radius: 20px;
-            font-size: 14px;
-            z-index: 9999;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
-            color: #333;
-        }
+        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: #f8f9fa; padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,0.12); color: #333; }
 
-        /* ===== 深色模式适配 ===== */
+        /* ===== 深色模式 ===== */
         @media (prefers-color-scheme: dark) {
             body { background: linear-gradient(135deg, #0f1c2b, #142436); color: #eee; }
             .topnav { background: rgba(20,36,54,0.92); border-bottom-color: #243b55; }
             .topnav a { color: #b9d6f2; }
             .topnav a:hover { background: #1c3048; color: #fff; }
-            .content-card, .rss-item, .edu-card { background: rgba(30, 48, 70, 0.92); }
-            .rss-block { background: #182839; }
-            .support-block { background: #1b2c3f; }
-            p, .rss-desc, .edu-card p { color: #e6e6e6; }
-            .list-box li { color: #e6e6e6; }
-            .scroll-wrap { background: #1c3048; }
-            .scroll-title { color: #cce0f5; }
-            .global-tip { background: #1c3048; }
-            .global-tip p { color: #b9d6f2; }
+            .topnav a.active { background: #2d7dcf; color: #fff; }
+            .content-card, .card { background: rgba(30, 48, 70, 0.92); }
+            p, .card p, .principle p, .quote p, .list-box li { color: #e6e6e6; }
+            .hero-tip, .principle, .quote { background: #1c3048; }
+            .hero-tip p { color: #b9d6f2; }
+            .section-lead { color: #b9cbe0; }
             #busuanzi_container_site_pv { background: #21303f; color: #ddd; }
-            #ifastBox { background: #21303f; color: #eee; }
-            .notice-box { background: #3a2226; }
         }
 
-        /* ===== 移动端适配 ===== */
+        /* ===== 移动端 ===== */
         @media (max-width: 640px) {
             h1 { font-size: 29px; }
-            .peace-icon { font-size: 60px; margin: 28px 0 18px; }
-            .content-card, .rss-block { padding: 28px 20px; }
-            .support-block { padding: 22px 16px; }
-            .scroll-item { width: 220px; height: 140px; }
+            .peace-icon { font-size: 60px; }
+            .content-card { padding: 28px 20px; }
             .topnav-inner { gap: 2px 12px; }
             .topnav a { font-size: 14px; }
         }
     </style>
 </head>
 <body>
-    <!-- 顶部锚点导航 -->
-    <nav class="topnav" aria-label="页面导航">
+    <!-- 顶部导航 -->
+    <nav class="topnav" aria-label="站点导航">
         <div class="topnav-inner">
-            <a href="#vision">和平愿景</a>
-            <a href="#initiatives">和平倡议</a>
-            <a href="#gallery">和平影像</a>
-            <a href="#rss">资讯订阅</a>
-            <a href="#appeal">和平心声</a>
-            <a href="#edu">教学可视化</a>
+            <a href="index.html" class="active">主页</a>
+            <a href="vision.html">和平愿景</a>
+            <a href="initiatives.html">和平倡议</a>
+            <a href="gallery.html">和平影像</a>
+            <a href="news.html">资讯订阅</a>
+            <a href="appeal.html">和平心声</a>
+            <a href="about.html">关于我们</a>
         </div>
     </nav>
 
     <div class="container">
-        <div class="peace-icon" aria-hidden="true">☮</div>
-        <h1>共护世界和平</h1>
-        <div class="sub-title">Peace For All · 面向全球每一位民众的和平理念分享</div>
-        <div class="global-tip">
-            <p>无论您来自哪个国家、拥有何种信仰，都欢迎在此一同传递和平之声</p>
-        </div>
-
-        <!-- 一、和平愿景 -->
-        <section id="vision" class="content-card">
-            <h2>我们的和平愿景 <span class="eng-decor">Vision of Peace</span></h2>
-            <div class="banner" role="img" aria-label="白鸽环绕地球，象征全人类和平">
-                <svg viewBox="0 0 1400 420" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0" stop-color="#bfdcf5"/>
-                            <stop offset="0.6" stop-color="#e8f2fe"/>
-                            <stop offset="1" stop-color="#fdeecb"/>
-                        </linearGradient>
-                    </defs>
-                    <rect width="1400" height="420" fill="url(#sky1)"/>
-                    <circle cx="700" cy="230" r="120" fill="#ffffff" opacity="0.55"/>
-                    <path d="M700 130c18 0 30 12 34 26 22-6 40 6 44 24 20 4 30 22 24 38-6 18-26 24-44 20-10 14-30 20-48 14-16 12-40 10-52-6-22 2-38-12-36-32-16-10-16-32 0-44 4-18 24-28 42-22 6-14 20-22 36-22z" fill="#ffffff"/>
-                    <path d="M660 232l-70 30 72-6 18 26 16-30 70-16-72 4z" fill="#f4f8fc"/>
-                    <g fill="#7fa86a">
-                        <path d="M300 330q40-40 80 0q-40 18-80 0z"/>
-                        <path d="M1020 330q40-40 80 0q-40 18-80 0z"/>
-                    </g>
-                    <path d="M0 360 Q350 310 700 350 T1400 350 L1400 420 L0 420 Z" fill="#cfe3cf"/>
-                </svg>
+        <!-- Hero -->
+        <header class="hero">
+            <div class="peace-icon" aria-hidden="true">☮</div>
+            <h1>共护世界和平</h1>
+            <div class="sub-title">Peace For All · 面向全球每一位民众的和平理念分享</div>
+            <div class="hero-tip">
+                <p>无论您来自哪个国家、拥有何种信仰，都欢迎在此一同传递和平之声</p>
             </div>
-            <p>战火不分国界，苦难覆盖所有族群。冲突之下，世界各地的平民都会被迫离开故土，孩童失去安稳的成长环境，老人失去依靠，无数普通人终日活在恐惧、饥饿与伤痛之中。</p>
-            <p>本平台面向全球所有人民分享和平理念，不分国籍、种族、肤色、宗教与文明。我们呼吁全人类放下对立、摒弃仇恨，以平等对话替代武力冲突，用包容理解消解地域隔阂，携手搭建属于全体地球人的和平桥梁。</p>
-            <p>和平从来不是单一国家、单一民族的追求，而是全球七十亿人共同的期盼。一份善意不分大小，跨越山海抵达任何一片土地，都能为平息冲突、守护安宁增添力量。</p>
+            <div class="hero-actions">
+                <a class="btn" href="vision.html">了解我们的和平愿景</a>
+                <a class="btn ghost" href="gallery.html">浏览和平影像</a>
+            </div>
+        </header>
+
+        <!-- 站点简介 -->
+        <section class="content-card">
+            <h2>关于本站 <span class="eng-decor">About This Site</span></h2>
+            <p>本站是一个免费的民间和平理念宣传平台，面向世界所有人民分享反战、包容、尊重与平等对话的思想。我们相信，和平不是少数人的责任，而是全体地球人共同的期盼；一份善意无论大小，跨越山海抵达任何一片土地，都能为平息冲突、守护安宁增添力量。</p>
+            <p>站内内容分为愿景、倡议、影像、资讯与心声几个部分，您可以通过顶部导航栏逐页浏览。本站不提供任何付费服务，也不构成慈善募捐；相关说明与运维资助渠道详见「关于我们」页面。</p>
         </section>
 
-        <!-- 二、三大和平理念倡议 -->
-        <section id="initiatives" class="content-card">
-            <h2>三大和平理念倡议 <span class="eng-decor">Peace Initiatives</span></h2>
-            <div class="banner" role="img" aria-label="世界各地孩童牵手相拥，代表多元文明和解">
-                <svg viewBox="0 0 1400 420" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0" stop-color="#fbe3c2"/>
-                            <stop offset="1" stop-color="#f7d9e0"/>
-                        </linearGradient>
-                    </defs>
-                    <rect width="1400" height="420" fill="url(#sky2)"/>
-                    <circle cx="700" cy="180" r="80" fill="#fff4d6" opacity="0.8"/>
-                    <g fill="#8a5a6b">
-                        <circle cx="520" cy="230" r="26"/><path d="M520 256l-30 90h60z"/>
-                        <circle cx="700" cy="215" r="30"/><path d="M700 245l-34 101h68z"/>
-                        <circle cx="880" cy="230" r="26"/><path d="M880 256l-30 90h60z"/>
-                    </g>
-                    <path d="M490 290 Q700 330 910 290" stroke="#8a5a6b" stroke-width="10" fill="none" stroke-linecap="round"/>
-                    <path d="M0 360 Q350 320 700 355 T1400 355 L1400 420 L0 420 Z" fill="#e9c9d2"/>
-                </svg>
-            </div>
-            <div class="list-box">
-                <h3>一、关注全球冲突地区人道困境</h3>
-                <ul>
-                    <li>关注全球各地冲突区域难民生存现状，倡导社会各界给予弱势群体关怀；</li>
-                    <li>呼吁社会为战区妇女、儿童、孤寡老人提供更多安全层面的关注；</li>
-                    <li>支持跨国医疗志愿力量进入冲突地带，为受伤平民提供救治帮助。</li>
-                </ul>
-                <h3>二、推广跨国家包容教育思想</h3>
-                <ul>
-                    <li>面向全球战乱地区少年儿童传播反战、包容、友善的思想；</li>
-                    <li>分享多国和平科普内容，消除种族偏见、文明误解与地域对立；</li>
-                    <li>倡导跨国青少年线上交流，让不同国家的年轻人建立友好联结。</li>
-                </ul>
-                <h3>三、推动多元文明平等交流</h3>
-                <ul>
-                    <li>促进全球不同民族、不同文明之间文化互通，减少认知偏差与矛盾；</li>
-                    <li>记录全球各地战争受害者真实经历，向全世界传递反对战争的心声；</li>
-                    <li>倡导世界各国优先使用外交协商解决分歧，反对一切暴力武装冲突。</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- 和平人文纪实影像画廊 -->
-        <section id="gallery" class="scroll-wrap">
-            <div class="scroll-title">和平人文纪实影像 <span style="font-size:16px;color:#777;">Peace Gallery</span></div>
-            <div class="scroll-box">
-                <!-- 第一组 -->
-                <div class="scroll-item" role="img" aria-label="白鸽与橄榄枝">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="600" height="380" fill="#dbeeff"/>
-                        <circle cx="300" cy="180" r="90" fill="#ffffff" opacity="0.6"/>
-                        <path d="M300 110c14 0 24 10 28 22 18-5 32 5 36 20 16 3 24 18 20 30-5 15-20 20-34 16-8 11-24 15-38 11-12 10-30 8-40-5-16 1-28-10-26-26-12-8-12-24 0-32 3-14 18-22 32-17 5-11 16-19 32-19z" fill="#ffffff"/>
-                        <path d="M270 210l-56 24 58-5 14 20 12-24 56-12-58 3z" fill="#f2f7fc"/>
-                    </svg>
-                </div>
-                <div class="scroll-item" role="img" aria-label="孩童牵手">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="600" height="380" fill="#fbe3c2"/>
-                        <circle cx="300" cy="150" r="60" fill="#fff4d6" opacity="0.85"/>
-                        <g fill="#8a5a6b">
-                            <circle cx="220" cy="210" r="22"/><path d="M220 232l-26 78h52z"/>
-                            <circle cx="300" cy="198" r="26"/><path d="M300 224l-30 86h60z"/>
-                            <circle cx="380" cy="210" r="22"/><path d="M380 232l-26 78h52z"/>
-                        </g>
-                        <path d="M200 262 Q300 296 400 262" stroke="#8a5a6b" stroke-width="8" fill="none" stroke-linecap="round"/>
-                    </svg>
-                </div>
-                <div class="scroll-item" role="img" aria-label="日出希望">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset="1" stop-color="#ff9d76"/></linearGradient></defs>
-                        <rect width="600" height="380" fill="url(#sun)"/>
-                        <circle cx="300" cy="220" r="70" fill="#fff3d0"/>
-                        <path d="M0 300 Q300 260 600 300 L600 380 L0 380 Z" fill="#e8856b" opacity="0.6"/>
-                    </svg>
-                </div>
-                <div class="scroll-item" role="img" aria-label="海边安宁">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="600" height="380" fill="#cfe8f5"/>
-                        <rect y="220" width="600" height="160" fill="#8fc7e0"/>
-                        <path d="M0 240 Q150 225 300 240 T600 240" stroke="#ffffff" stroke-width="5" fill="none" opacity="0.7"/>
-                        <circle cx="470" cy="110" r="42" fill="#fff6d8"/>
-                    </svg>
-                </div>
-                <div class="scroll-item" role="img" aria-label="大地温柔光影">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="600" height="380" fill="#e6f0d8"/>
-                        <path d="M0 280 Q180 220 360 275 T600 265 L600 380 L0 380 Z" fill="#b9d49a"/>
-                        <circle cx="150" cy="110" r="48" fill="#fff2c2"/>
-                    </svg>
-                </div>
-                <div class="scroll-item" role="img" aria-label="地球与和平">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="600" height="380" fill="#d9ecf7"/>
-                        <circle cx="300" cy="190" r="100" fill="#7fb8d8"/>
-                        <path d="M240 150q30-20 60 0t60 0M230 210q40 25 80 0t80 0" stroke="#eaf4ea" stroke-width="10" fill="none" opacity="0.8"/>
-                    </svg>
-                </div>
-                <!-- 复制一遍实现无缝循环 -->
-                <div class="scroll-item" role="img" aria-label="白鸽与橄榄枝">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="600" height="380" fill="#dbeeff"/>
-                        <circle cx="300" cy="180" r="90" fill="#ffffff" opacity="0.6"/>
-                        <path d="M300 110c14 0 24 10 28 22 18-5 32 5 36 20 16 3 24 18 20 30-5 15-20 20-34 16-8 11-24 15-38 11-12 10-30 8-40-5-16 1-28-10-26-26-12-8-12-24 0-32 3-14 18-22 32-17 5-11 16-19 32-19z" fill="#ffffff"/>
-                        <path d="M270 210l-56 24 58-5 14 20 12-24 56-12-58 3z" fill="#f2f7fc"/>
-                    </svg>
-                </div>
-                <div class="scroll-item" role="img" aria-label="孩童牵手">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="600" height="380" fill="#fbe3c2"/>
-                        <circle cx="300" cy="150" r="60" fill="#fff4d6" opacity="0.85"/>
-                        <g fill="#8a5a6b">
-                            <circle cx="220" cy="210" r="22"/><path d="M220 232l-26 78h52z"/>
-                            <circle cx="300" cy="198" r="26"/><path d="M300 224l-30 86h60z"/>
-                            <circle cx="380" cy="210" r="22"/><path d="M380 232l-26 78h52z"/>
-                        </g>
-                        <path d="M200 262 Q300 296 400 262" stroke="#8a5a6b" stroke-width="8" fill="none" stroke-linecap="round"/>
-                    </svg>
-                </div>
-                <div class="scroll-item" role="img" aria-label="日出希望">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <defs><linearGradient id="sun2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset="1" stop-color="#ff9d76"/></linearGradient></defs>
-                        <rect width="600" height="380" fill="url(#sun2)"/>
-                        <circle cx="300" cy="220" r="70" fill="#fff3d0"/>
-                        <path d="M0 300 Q300 260 600 300 L600 380 L0 380 Z" fill="#e8856b" opacity="0.6"/>
-                    </svg>
-                </div>
-                <div class="scroll-item" role="img" aria-label="海边安宁">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="600" height="380" fill="#cfe8f5"/>
-                        <rect y="220" width="600" height="160" fill="#8fc7e0"/>
-                        <path d="M0 240 Q150 225 300 240 T600 240" stroke="#ffffff" stroke-width="5" fill="none" opacity="0.7"/>
-                        <circle cx="470" cy="110" r="42" fill="#fff6d8"/>
-                    </svg>
-                </div>
-                <div class="scroll-item" role="img" aria-label="大地温柔光影">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="600" height="380" fill="#e6f0d8"/>
-                        <path d="M0 280 Q180 220 360 275 T600 265 L600 380 L0 380 Z" fill="#b9d49a"/>
-                        <circle cx="150" cy="110" r="48" fill="#fff2c2"/>
-                    </svg>
-                </div>
-                <div class="scroll-item" role="img" aria-label="地球与和平">
-                    <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                        <rect width="600" height="380" fill="#d9ecf7"/>
-                        <circle cx="300" cy="190" r="100" fill="#7fb8d8"/>
-                        <path d="M240 150q30-20 60 0t60 0M230 210q40 25 80 0t80 0" stroke="#eaf4ea" stroke-width="10" fill="none" opacity="0.8"/>
-                    </svg>
-                </div>
-            </div>
-        </section>
-
-        <!-- 和平人文资讯 RSS 订阅 -->
-        <section id="rss" class="rss-block">
-            <h2>和平与人道资讯 RSS 订阅 <span class="eng-decor">Peace News RSS Feeds</span></h2>
-            <p>您可以复制下方 RSS 源链接，导入阅读器持续关注全球冲突、人道主义、和平外交相关实时资讯，持续了解各地和平发展现状。</p>
-
-            <div class="rss-item">
-                <h4>联合国人道主义新闻（UN Humanitarian）</h4>
-                <div class="rss-desc">全球难民、战乱救援、人道危机官方实时资讯，覆盖全世界冲突地区动态</div>
-                <div class="rss-link-row">
-                    <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://news.un.org/feed/subscription/en/news/humanitarian/rss.xml">https://news.un.org/feed/subscription/en/news/humanitarian/rss.xml</a>
-                    <button class="copy-btn" data-copy="https://news.un.org/feed/subscription/en/news/humanitarian/rss.xml" type="button">复制</button>
-                </div>
-            </div>
-
-            <div class="rss-item">
-                <h4>联合国和平与安全议题</h4>
-                <div class="rss-desc">安理会、全球冲突调解、维和行动、外交和解相关官方报道</div>
-                <div class="rss-link-row">
-                    <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://news.un.org/feed/subscription/en/news/peace-security/rss.xml">https://news.un.org/feed/subscription/en/news/peace-security/rss.xml</a>
-                    <button class="copy-btn" data-copy="https://news.un.org/feed/subscription/en/news/peace-security/rss.xml" type="button">复制</button>
-                </div>
-            </div>
-
-            <div class="rss-item">
-                <h4>红十字国际委员会 ICRC 人道资讯</h4>
-                <div class="rss-desc">战争平民保护、战地医疗、战俘与人道法相关报道</div>
-                <div class="rss-link-row">
-                    <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.icrc.org/en/rss/all">https://www.icrc.org/en/rss/all</a>
-                    <button class="copy-btn" data-copy="https://www.icrc.org/en/rss/all" type="button">复制</button>
-                </div>
-            </div>
-
-            <div class="rss-item">
-                <h4>国内国际和平与全球时事资讯</h4>
-                <div class="rss-desc">中文视角国际冲突、多边外交、全球包容发展资讯</div>
-                <div class="rss-link-row">
-                    <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.rssboard.org/china-world-news-rss">https://www.rssboard.org/china-world-news-rss</a>
-                    <button class="copy-btn" data-copy="https://www.rssboard.org/china-world-news-rss" type="button">复制</button>
-                </div>
-            </div>
-
-            <div class="rss-item">
-                <h4>全球儿童和平教育资讯</h4>
-                <div class="rss-desc">战区儿童保护、反战教育、青少年跨文化交流内容</div>
-                <div class="rss-link-row">
-                    <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.unicef.org/media/rss.xml">https://www.unicef.org/media/rss.xml</a>
-                    <button class="copy-btn" data-copy="https://www.unicef.org/media/rss.xml" type="button">复制</button>
-                </div>
-            </div>
-        </section>
-
-        <!-- 全球和平呼吁 -->
-        <section id="appeal" class="content-card">
-            <h2>致全世界人民的和平心声 <span class="eng-decor">Global Peace Appeal</span></h2>
-            <div class="banner" role="img" aria-label="全球日出，象征和平希望普照大地">
-                <svg viewBox="0 0 1400 420" xmlns="http://www.w3.org/2000/svg">
-                    <defs>
-                        <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0" stop-color="#ffe6c7"/>
-                            <stop offset="0.55" stop-color="#fbd9b8"/>
-                            <stop offset="1" stop-color="#eec3c9"/>
-                        </linearGradient>
-                    </defs>
-                    <rect width="1400" height="420" fill="url(#sky3)"/>
-                    <circle cx="700" cy="250" r="95" fill="#fff1cf"/>
-                    <path d="M0 330 Q350 290 700 325 T1400 320 L1400 420 L0 420 Z" fill="#d9a8ad"/>
-                    <g fill="#7a5a63">
-                        <path d="M300 120q20-18 40 0q-20 10-40 0z"/>
-                        <path d="M1060 120q20-18 40 0q-20 10-40 0z"/>
-                        <path d="M640 80q16-14 32 0q-16 8-32 0z"/>
-                    </g>
-                </svg>
-            </div>
-            <p>我们代表所有向往安宁的普通人，向全球发出呐喊：拒绝暴力、拒绝战争、拒绝无休止的仇恨与对抗。</p>
-            <p>愿全球各地的枪炮归于沉寂，所有国家的孩童都能自由欢笑，每一座城市、每一个小镇都拥有长久安稳的灯火。</p>
-            <p>愿不同国度的民众互相理解，世界各国平等相待，让和平的光芒照亮地球每一片大陆、每一座岛屿。</p>
-            <p>和平，是全体地球人不分国界、不分种族，共同的终极追求。</p>
-        </section>
-
-        <!-- 交互式教学可视化入口 -->
-        <section id="edu" class="content-card">
-            <h2>交互式教学可视化 <span class="eng-decor">Interactive Learning</span></h2>
-            <p>本站附设两组生理学交互式教学演示，可调节参数、实时观察结构与数据变化，供教学与自学使用。</p>
-            <div class="edu-grid">
-                <a class="edu-card" href="edu/chang.html">
-                    <div class="edu-emoji" aria-hidden="true">🧬</div>
-                    <h3>小肠表面积扩大的数学逻辑</h3>
-                    <p>通过环状襞、肠绒毛、微绒毛三级嵌套结构，直观理解约 600 倍的表面积跨尺度放大机制。</p>
-                    <span class="edu-tag">打开交互式演示 →</span>
+        <!-- 栏目入口 -->
+        <section class="content-card" id="sections">
+            <h2>内容导航 <span class="eng-decor">Sections</span></h2>
+            <p class="section-lead">从下方任一板块进入，了解本站对和平的理解、主张与记录。</p>
+            <div class="cards-grid">
+                <a class="card" href="vision.html">
+                    <div class="card-icon" aria-hidden="true">🕊</div>
+                    <h3>和平愿景</h3>
+                    <p>我们对安宁世界的期盼、和平的真实含义，以及不同国度的人为何能共处相容。</p>
+                    <span class="card-link">进入愿景 →</span>
                 </a>
-                <a class="edu-card" href="edu/gan.html">
-                    <div class="edu-emoji" aria-hidden="true">🧬</div>
-                    <h3>肝小叶血液与胆汁双向流动</h3>
-                    <p>3D 可视化门管三联征、肝血窦向心血流与胆小管离心胆汁流，支持旋转、缩放与流速调节。</p>
-                    <span class="edu-tag">打开 3D 演示 →</span>
+                <a class="card" href="initiatives.html">
+                    <div class="card-icon" aria-hidden="true">🤝</div>
+                    <h3>和平倡议</h3>
+                    <p>面向全球的三项和平主张：关注人道困境、推广包容教育、推动文明平等交流。</p>
+                    <span class="card-link">查看倡议 →</span>
+                </a>
+                <a class="card" href="gallery.html">
+                    <div class="card-icon" aria-hidden="true">🌅</div>
+                    <h3>和平影像</h3>
+                    <p>以白鸽、孩童、日出、海岸、大地与地球等意象，记录对和平生活的向往。</p>
+                    <span class="card-link">浏览画廊 →</span>
+                </a>
+                <a class="card" href="news.html">
+                    <div class="card-icon" aria-hidden="true">📰</div>
+                    <h3>资讯订阅</h3>
+                    <p>整理联合国、红十字国际委员会、儿童基金会等权威机构的人道与和平资讯 RSS。</p>
+                    <span class="card-link">订阅资讯 →</span>
+                </a>
+                <a class="card" href="appeal.html">
+                    <div class="card-icon" aria-hidden="true">💬</div>
+                    <h3>和平心声</h3>
+                    <p>致全世界人民的和平呼吁、寄语与格言，愿枪炮沉寂，孩童自由欢笑。</p>
+                    <span class="card-link">聆听心声 →</span>
+                </a>
+                <a class="card" href="about.html">
+                    <div class="card-icon" aria-hidden="true">📖</div>
+                    <h3>关于我们</h3>
+                    <p>站点定位、非营利与合规免责说明，以及维持站点日常运维的自愿资助渠道。</p>
+                    <span class="card-link">了解详情 →</span>
                 </a>
             </div>
         </section>
 
-        <!-- 底部弱化：站点运维自愿资助（合规保留） -->
-        <section class="support-block">
-            <h3>站点运维自愿资助 <span class="eng-decor">Voluntary Site Support</span></h3>
-            <p>本站为免费民间理念分享页面，无任何付费服务。长期线上展示需要持续承担域名年费、海外服务器租赁、图文素材更新等固定成本。如您认可本站免费分享和平思想的行为，可自愿小额资助站点日常运维，所有资助完全自愿，无任何实物、服务回报。</p>
-            <p>运维资助渠道：<a href="https://wise.com/pay/me/feis151" target="_blank" rel="noopener noreferrer" class="link-style">https://wise.com/pay/me/feis151</a></p>
-            <p style="margin-top:14px;">
-                <button id="ifastBtn" type="button">银行汇款</button>
-            </p>
-            <p>转账备注统一填写：Site Server Cost</p>
-            <div class="notice-box warn-text">
-                <p>⚠ 全球合规免责声明：</p>
-                <p>1. 本渠道资金仅用于网站域名、服务器运维支出；</p>
-                <p>2. Wise 个人账户仅允许私人亲友转账，公开页面仅作渠道告知；</p>
-                <p>3. 若您有意向战乱地区提供人道救助，请务必选择各国官方持证慈善组织对公渠道。</p>
+        <!-- 核心理念 -->
+        <section class="content-card">
+            <h2>我们相信的原则 <span class="eng-decor">Core Principles</span></h2>
+            <div class="principles">
+                <div class="principle">
+                    <h3>对话替代武力</h3>
+                    <p>分歧应当通过平等协商、耐心沟通来化解，而不是诉诸暴力与武装冲突；外交对话永远是优先选择。</p>
+                </div>
+                <div class="principle">
+                    <h3>包容消解偏见</h3>
+                    <p>不同国籍、种族、信仰与文化之间的误解，应靠了解与尊重去消除，而非对立、排斥与仇恨。</p>
+                </div>
+                <div class="principle">
+                    <h3>平等尊重差异</h3>
+                    <p>世界因多样而丰富，每个文明、每个群体都应被平等对待，差异不应成为压迫与冲突的理由。</p>
+                </div>
+                <div class="principle">
+                    <h3>善意跨越国界</h3>
+                    <p>对苦难的同情、对安宁的向往不分国界。帮助他人、守护和平，是全体人类共同的善意。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 精选格言 -->
+        <section class="content-card">
+            <h2>和平格言 <span class="eng-decor">Quotes on Peace</span></h2>
+            <div class="quotes">
+                <div class="quote">
+                    <p>“战争能否避免，全靠人们是否愿意为和平付出努力。”</p>
+                    <div class="quote-author">— 和平箴言</div>
+                </div>
+                <div class="quote">
+                    <p>“当我们彼此理解，偏见便会退去；当我们彼此尊重，冲突便会减少。”</p>
+                    <div class="quote-author">— 民间理念</div>
+                </div>
+                <div class="quote">
+                    <p>“世界和平，始于每一个家庭、每一座城镇、每一颗愿意善待他人的心。”</p>
+                    <div class="quote-author">— 共护世界和平</div>
+                </div>
             </div>
         </section>
 
         <!-- 页脚 -->
         <footer class="footer-text">
-            © 共护世界和平 Peace For All 全球民间和平宣传页面<br>
+            © 共护世界和平 Peace For All 全球民间和平宣传站<br>
             <a class="link-style" href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
         </footer>
-    </div>
-
-    <!-- 银行汇款信息弹窗 -->
-    <div id="ifastModal" role="dialog" aria-modal="true" aria-label="银行汇款信息">
-        <div id="ifastBox">账户名称: Fei Song
-IBAN号码: GB03EZYR04000100371583
-账号: 00371583
-BIC/SWIFT: EZYRGB2LDPB
-银行名称: IFAST GLOBAL BANK LIMITED
-银行地址: iFAST Global Bank Limited, SQB, 77 Marsh Wall, London E14 9SH
-<div>
-<button id="copyBtn" type="button">一键复制全部信息</button>
-<button id="ifastClose" type="button">关闭</button>
-</div>
-        </div>
     </div>
 
     <!-- 不蒜子访问统计 -->
@@ -645,49 +247,5 @@ BIC/SWIFT: EZYRGB2LDPB
         总访问量：<span id="busuanzi_value_site_pv"></span> 次 &nbsp;|&nbsp; 独立访客：<span id="busuanzi_value_site_uv"></span> 人
     </div>
     <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-
-    <script>
-        // 银行汇款弹窗
-        const btn = document.getElementById('ifastBtn');
-        const modal = document.getElementById('ifastModal');
-        const close = document.getElementById('ifastClose');
-        const copyBtn = document.getElementById('copyBtn');
-        const bankText = `账户名称: Fei Song
-IBAN号码: GB03EZYR04000100371583
-账号: 00371583
-BIC/SWIFT: EZYRGB2LDPB
-银行名称: IFAST GLOBAL BANK LIMITED
-银行地址: iFAST Global Bank Limited, SQB, 77 Marsh Wall, London E14 9SH`;
-
-        btn.addEventListener('click', () => { modal.style.display = 'flex'; });
-        close.addEventListener('click', () => { modal.style.display = 'none'; });
-        modal.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
-        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.style.display = 'none'; });
-
-        copyBtn.addEventListener('click', async () => {
-            try {
-                await navigator.clipboard.writeText(bankText);
-                copyBtn.innerText = '✅ 已复制';
-                setTimeout(() => { copyBtn.innerText = '一键复制全部信息'; }, 1500);
-            } catch (err) {
-                alert('复制失败，请手动选中复制');
-            }
-        });
-
-        // RSS 链接一键复制
-        document.querySelectorAll('.copy-btn').forEach((el) => {
-            el.addEventListener('click', async () => {
-                const text = el.getAttribute('data-copy');
-                try {
-                    await navigator.clipboard.writeText(text);
-                    const old = el.innerText;
-                    el.innerText = '✅ 已复制';
-                    setTimeout(() => { el.innerText = old; }, 1500);
-                } catch (err) {
-                    alert('复制失败，请手动选中复制');
-                }
-            });
-        });
-    </script>
 </body>
 </html>
