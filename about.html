@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="关于共护世界和平站点：站点定位、非营利与内容边界说明、合规免责声明，以及维持站点日常运维的自愿资助渠道与银行汇款信息。">
+    <meta name="keywords" content="关于我们,站点说明,非营利,合规免责,运维资助,和平宣传站,Peace For All">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2d7dcf">
+    <link rel="canonical" href="https://www.xiangshanforum.com/about.html">
+    <meta property="og:title" content="关于我们 · 共护世界和平 Peace For All">
+    <meta property="og:description" content="站点定位、非营利与合规免责说明，以及维持站点日常运维的自愿资助渠道。">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.xiangshanforum.com/about.html">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%232d7dcf'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+    <title>关于我们 · 共护世界和平 | 全球民间和平宣传站</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background: linear-gradient(135deg, #e6f4ff, #f0f9ff); min-height: 100vh; padding: 0 16px 60px; color: #222; line-height: 1.75; }
+        .container { max-width: 1000px; margin: 0 auto; text-align: center; }
+
+        .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid #dbeafe; }
+        .topnav-inner { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: center; padding: 12px 16px; }
+        .topnav a { color: #245b99; text-decoration: none; font-size: 15px; padding: 4px 6px; border-radius: 6px; transition: background .2s, color .2s; }
+        .topnav a:hover { background: #edf6ff; color: #1a4b8c; }
+        .topnav a.active { background: #2d7dcf; color: #fff; }
+
+        .page-head { padding: 50px 0 26px; }
+        .peace-icon { font-size: 62px; color: #2d7dcf; margin: 0 0 18px; }
+        h1 { font-size: 38px; color: #1a4b8c; margin-bottom: 16px; line-height: 1.3; font-weight: 600; }
+        .sub-title { font-size: 19px; color: #446896; margin-bottom: 18px; letter-spacing: 2px; }
+
+        .content-card { background: rgba(255,255,255,0.92); border-radius: 18px; padding: 40px 36px; margin: 30px 0; box-shadow: 0 6px 24px rgba(45,125,207,0.13); text-align: left; }
+        h2 { color: #245b99; margin-bottom: 20px; font-size: 26px; text-align: center; }
+        h3 { color: #2d7dcf; margin: 22px 0 10px; font-size: 20px; }
+        .eng-decor { font-size: 17px; color: #7088a8; font-weight: normal; margin-left: 10px; }
+        p { font-size: 17px; line-height: 1.85; color: #333; margin-bottom: 18px; text-align: justify; }
+
+        .list-box ul { list-style: none; }
+        .list-box li { line-height: 1.75; margin: 10px 0; padding-left: 22px; position: relative; font-size: 16px; color: #333; }
+        .list-box li::before { content: "🕊"; position: absolute; left: 0; top: 0; font-size: 14px; }
+
+        .support-block { margin-top: 30px; padding: 28px; background: #f2f7fc; border-radius: 16px; text-align: left; }
+        .support-block h3 { color: #205999; margin-bottom: 18px; text-align: center; font-size: 23px; }
+        .link-style { color: #2d7dcf; word-break: break-all; text-decoration: underline; }
+        .link-style:hover { color: #1a4b8c; }
+        .notice-box { margin-top: 24px; padding: 18px; background: #fff3f3; border-radius: 12px; }
+        .warn-text { color: #c83232; font-weight: 500; }
+        .warn-text p { color: inherit; margin-bottom: 8px; font-size: 15px; }
+
+        #ifastBtn { background: #2266cc; color: #fff; border: none; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 15px; }
+        #ifastModal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 10000; align-items: center; justify-content: center; padding: 16px; }
+        #ifastBox { background: #fff; padding: 22px; border-radius: 12px; width: 100%; max-width: 460px; line-height: 1.9; font-family: Arial, "Microsoft YaHei", sans-serif; white-space: pre-wrap; color: #222; }
+        #ifastClose, #copyBtn { margin-top: 14px; padding: 6px 14px; border: none; border-radius: 6px; cursor: pointer; }
+        #copyBtn { background: #2266cc; color: #fff; margin-right: 8px; }
+        #ifastClose { background: #666; color: #fff; }
+
+        .nav-row { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+        .btn { display: inline-block; background: #2d7dcf; color: #fff; text-decoration: none; padding: 11px 24px; border-radius: 10px; font-size: 15px; transition: background .2s, transform .2s; }
+        .btn:hover { background: #1a5fa8; transform: translateY(-2px); }
+        .btn.ghost { background: #fff; color: #2d7dcf; border: 1px solid #b9d8f2; }
+
+        .footer-text { margin-top: 55px; font-size: 15px; color: #666; line-height: 1.7; }
+        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: #f8f9fa; padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,0.12); color: #333; }
+
+        @media (prefers-color-scheme: dark) {
+            body { background: linear-gradient(135deg, #0f1c2b, #142436); color: #eee; }
+            .topnav { background: rgba(20,36,54,0.92); border-bottom-color: #243b55; }
+            .topnav a { color: #b9d6f2; }
+            .topnav a:hover { background: #1c3048; color: #fff; }
+            .topnav a.active { background: #2d7dcf; color: #fff; }
+            .content-card { background: rgba(30, 48, 70, 0.92); }
+            p, .list-box li { color: #e6e6e6; }
+            .support-block { background: #1b2c3f; }
+            #ifastBox { background: #21303f; color: #eee; }
+            .notice-box { background: #3a2226; }
+            #busuanzi_container_site_pv { background: #21303f; color: #ddd; }
+        }
+        @media (max-width: 640px) {
+            h1 { font-size: 28px; }
+            .peace-icon { font-size: 52px; }
+            .content-card, .support-block { padding: 28px 20px; }
+            .topnav-inner { gap: 2px 12px; }
+            .topnav a { font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="topnav" aria-label="站点导航">
+        <div class="topnav-inner">
+            <a href="index.html">主页</a>
+            <a href="vision.html">和平愿景</a>
+            <a href="initiatives.html">和平倡议</a>
+            <a href="gallery.html">和平影像</a>
+            <a href="news.html">资讯订阅</a>
+            <a href="appeal.html">和平心声</a>
+            <a href="about.html" class="active">关于我们</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header class="page-head">
+            <div class="peace-icon" aria-hidden="true">📖</div>
+            <h1>关于本站</h1>
+            <div class="sub-title">About Us · 一个免费的民间和平理念分享平台</div>
+        </header>
+
+        <!-- 站点定位 -->
+        <section class="content-card">
+            <h2>我们是谁 <span class="eng-decor">Who We Are</span></h2>
+            <p>本站是一个由民间自愿维护的和平理念宣传站点，面向世界所有人民分享反战、包容、尊重与平等对话的思想。站点不隶属于任何政府、机构或商业组织，内容以理念传播与人文分享为主，不代表特定政治立场。</p>
+            <p>我们相信，和平需要被看见、被讲述、被传递。无论来自哪个国家、拥有何种信仰，每个人都可以在理解他人、善待他人、以对话化解分歧的过程中，为安宁世界贡献一份善意。</p>
+        </section>
+
+        <!-- 宗旨与边界 -->
+        <section class="content-card">
+            <h2>站点宗旨与内容边界 <span class="eng-decor">Purpose & Scope</span></h2>
+            <div class="list-box">
+                <ul>
+                    <li>传播反战、和平、包容、尊重与平等对话的理念，呼吁以协商而非暴力解决分歧；</li>
+                    <li>分享人道主义、儿童保护、文明交流等方面的权威资讯，帮助读者从多角度了解世界；</li>
+                    <li>倡导跨国家、跨文化的理解与友谊，消除偏见、歧视与对立；</li>
+                    <li>本站不提供任何付费服务，不开展慈善募捐，也不替任何机构或个人募集资金。</li>
+                </ul>
+            </div>
+            <p style="margin-top:18px;">站内资讯源由对应机构提供，本站仅做整理与导航；相关报道的观点与立场以官方原文为准。</p>
+        </section>
+
+        <!-- 运维资助 -->
+        <section class="support-block">
+            <h3>站点运维自愿资助 <span class="eng-decor">Voluntary Site Support</span></h3>
+            <p>本站为免费民间理念分享页面，无任何付费服务。长期线上展示需要持续承担域名年费、海外服务器租赁、图文素材更新等固定成本。如您认可本站免费分享和平思想的行为，可自愿小额资助站点日常运维；所有资助完全自愿，无任何实物、服务回报。</p>
+            <p>运维资助渠道：<a href="https://wise.com/pay/me/feis151" target="_blank" rel="noopener noreferrer" class="link-style">https://wise.com/pay/me/feis151</a></p>
+            <p style="margin-top:14px;">
+                <button id="ifastBtn" type="button">银行汇款</button>
+            </p>
+            <p>转账备注统一填写：Site Server Cost</p>
+            <div class="notice-box warn-text">
+                <p>⚠ 全球合规免责声明：</p>
+                <p>1. 本渠道资金仅用于网站域名、服务器运维支出；</p>
+                <p>2. Wise 个人账户仅允许私人亲友转账，公开页面仅作渠道告知；</p>
+                <p>3. 若您有意向战乱地区提供人道救助，请务必选择各国官方持证慈善组织对公渠道。</p>
+            </div>
+        </section>
+
+        <!-- 联系 -->
+        <section class="content-card">
+            <h2>联系与反馈 <span class="eng-decor">Contact</span></h2>
+            <p>本站代码与内容托管于公开代码仓库，可通过仓库页面查看历史版本与提交记录。如对内容有疑问或建议，欢迎通过仓库渠道反馈。</p>
+            <div class="nav-row">
+                <a class="btn" href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">访问 GitHub 仓库</a>
+                <a class="btn ghost" href="index.html">返回主页</a>
+            </div>
+        </section>
+
+        <footer class="footer-text">
+            © 共护世界和平 Peace For All 全球民间和平宣传站<br>
+            <a class="link-style" href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+        </footer>
+    </div>
+
+    <!-- 银行汇款信息弹窗 -->
+    <div id="ifastModal" role="dialog" aria-modal="true" aria-label="银行汇款信息">
+        <div id="ifastBox">账户名称: Fei Song
+IBAN号码: GB03EZYR04000100371583
+账号: 00371583
+BIC/SWIFT: EZYRGB2LDPB
+银行名称: IFAST GLOBAL BANK LIMITED
+银行地址: iFAST Global Bank Limited, SQB, 77 Marsh Wall, London E14 9SH
+<div>
+<button id="copyBtn" type="button">一键复制全部信息</button>
+<button id="ifastClose" type="button">关闭</button>
+</div>
+        </div>
+    </div>
+
+    <div id="busuanzi_container_site_pv">
+        总访问量：<span id="busuanzi_value_site_pv"></span> 次 &nbsp;|&nbsp; 独立访客：<span id="busuanzi_value_site_uv"></span> 人
+    </div>
+    <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+    <script>
+        const btn = document.getElementById('ifastBtn');
+        const modal = document.getElementById('ifastModal');
+        const close = document.getElementById('ifastClose');
+        const copyBtn = document.getElementById('copyBtn');
+        const bankText = `账户名称: Fei Song
+IBAN号码: GB03EZYR04000100371583
+账号: 00371583
+BIC/SWIFT: EZYRGB2LDPB
+银行名称: IFAST GLOBAL BANK LIMITED
+银行地址: iFAST Global Bank Limited, SQB, 77 Marsh Wall, London E14 9SH`;
+
+        btn.addEventListener('click', () => { modal.style.display = 'flex'; });
+        close.addEventListener('click', () => { modal.style.display = 'none'; });
+        modal.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.style.display = 'none'; });
+
+        copyBtn.addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(bankText);
+                copyBtn.innerText = '✅ 已复制';
+                setTimeout(() => { copyBtn.innerText = '一键复制全部信息'; }, 1500);
+            } catch (err) {
+                alert('复制失败，请手动选中复制');
+            }
+        });
+    </script>
+</body>
+</html>
