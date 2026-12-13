@@ -73,6 +73,12 @@
         .quote p { font-size: 16px; color: #333; margin: 0 0 10px; font-style: italic; }
         .quote-author { font-size: 14px; color: #6b82a3; text-align: right; }
 
+        /* ===== 多语言口号条 ===== */
+        .lang-strip { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 10px; }
+        .lang-chip { background: #f4f9ff; border: 1px solid #dbeafe; border-radius: 14px; padding: 18px 16px; min-width: 130px; }
+        .lang-chip .lang-word { font-size: 22px; color: #1a4b8c; font-weight: 600; }
+        .lang-chip .lang-name { font-size: 13px; color: #7088a8; margin-top: 4px; }
+
         /* ===== 列表 ===== */
         .list-box { text-align: left; margin: 24px 0 0; }
         .list-box h3 { color: #2d7dcf; margin: 22px 0 10px; font-size: 20px; }
@@ -98,6 +104,7 @@
             .content-card, .card { background: rgba(30, 48, 70, 0.92); }
             p, .card p, .principle p, .quote p, .list-box li { color: #e6e6e6; }
             .hero-tip, .principle, .quote { background: #1c3048; }
+            .lang-chip { background: #1c3048; }
             .hero-tip p { color: #b9d6f2; }
             .section-lead { color: #b9cbe0; }
             #busuanzi_container_site_pv { background: #21303f; color: #ddd; }
@@ -123,6 +130,7 @@
             <a href="gallery.html">和平影像</a>
             <a href="news.html">资讯订阅</a>
             <a href="appeal.html">和平心声</a>
+            <a href="organizations.html">国际组织</a>
             <a href="about.html">关于我们</a>
         </div>
     </nav>
@@ -132,9 +140,9 @@
         <header class="hero">
             <div class="peace-icon" aria-hidden="true">☮</div>
             <h1>共护世界和平</h1>
-            <div class="sub-title">Peace For All · 面向全球每一位民众的和平理念分享</div>
+            <div class="sub-title">Peace For All · 一个面向全球、跨越语言与国界的民间和平宣传站</div>
             <div class="hero-tip">
-                <p>无论您来自哪个国家、拥有何种信仰，都欢迎在此一同传递和平之声</p>
+                <p>无论您来自哪个国家、说哪种语言、拥有何种信仰，都欢迎在此一同传递和平之声</p>
             </div>
             <div class="hero-actions">
                 <a class="btn" href="vision.html">了解我们的和平愿景</a>
@@ -146,7 +154,7 @@
         <section class="content-card">
             <h2>关于本站 <span class="eng-decor">About This Site</span></h2>
             <p>本站是一个免费的民间和平理念宣传平台，面向世界所有人民分享反战、包容、尊重与平等对话的思想。我们相信，和平不是少数人的责任，而是全体地球人共同的期盼；一份善意无论大小，跨越山海抵达任何一片土地，都能为平息冲突、守护安宁增添力量。</p>
-            <p>站内内容分为愿景、倡议、影像、资讯与心声几个部分，您可以通过顶部导航栏逐页浏览。本站不提供任何付费服务，也不构成慈善募捐；相关说明与运维资助渠道详见「关于我们」页面。</p>
+            <p>作为一个国际性站点，我们以开放的眼光看待不同文明、语言与地域的差异，关注全球共同面对的人道议题：冲突中的平民、流离的难民、受战争波及的儿童，以及那些在灾害与苦难中守望相助的人们。站内内容分为愿景、倡议、影像、资讯、心声与国际组织几个部分，您可以通过顶部导航栏逐页浏览。本站不提供任何付费服务，也不构成慈善募捐；相关说明与运维资助渠道详见「关于我们」页面。</p>
         </section>
 
         <!-- 栏目入口 -->
@@ -184,6 +192,12 @@
                     <p>致全世界人民的和平呼吁、寄语与格言，愿枪炮沉寂，孩童自由欢笑。</p>
                     <span class="card-link">聆听心声 →</span>
                 </a>
+                <a class="card" href="organizations.html">
+                    <div class="card-icon" aria-hidden="true">🌍</div>
+                    <h3>国际组织</h3>
+                    <p>联合国、红十字国际委员会、儿童基金会、难民署等国际人道机构，和平纪念日与多语言和平之声。</p>
+                    <span class="card-link">了解国际协作 →</span>
+                </a>
                 <a class="card" href="about.html">
                     <div class="card-icon" aria-hidden="true">📖</div>
                     <h3>关于我们</h3>
@@ -216,6 +230,22 @@
             </div>
         </section>
 
+        <!-- 多语言和平之声 -->
+        <section class="content-card">
+            <h2>用不同语言说“和平” <span class="eng-decor">Peace in the World</span></h2>
+            <p class="section-lead">和平是不同语言共同的心愿，理解彼此的表达，是跨越隔阂的第一步。</p>
+            <div class="lang-strip">
+                <div class="lang-chip"><div class="lang-word">和平</div><div class="lang-name">中文</div></div>
+                <div class="lang-chip"><div class="lang-word">Peace</div><div class="lang-name">English</div></div>
+                <div class="lang-chip"><div class="lang-word">Paix</div><div class="lang-name">Français</div></div>
+                <div class="lang-chip"><div class="lang-word">Paz</div><div class="lang-name">Español</div></div>
+                <div class="lang-chip"><div class="lang-word">Frieden</div><div class="lang-name">Deutsch</div></div>
+                <div class="lang-chip"><div class="lang-word">Мир</div><div class="lang-name">Русский</div></div>
+                <div class="lang-chip"><div class="lang-word">平和</div><div class="lang-name">日本語</div></div>
+                <div class="lang-chip"><div class="lang-word">Amani</div><div class="lang-name">Swahili</div></div>
+            </div>
+        </section>
+
         <!-- 精选格言 -->
         <section class="content-card">
             <h2>和平格言 <span class="eng-decor">Quotes on Peace</span></h2>
@@ -231,6 +261,10 @@
                 <div class="quote">
                     <p>“世界和平，始于每一个家庭、每一座城镇、每一颗愿意善待他人的心。”</p>
                     <div class="quote-author">— 共护世界和平</div>
+                </div>
+                <div class="quote">
+                    <p>“黑暗不能驱散黑暗，唯有光明可以；仇恨不能消除仇恨，唯有爱可以。”</p>
+                    <div class="quote-author">— 马丁·路德·金箴言</div>
                 </div>
             </div>
         </section>
