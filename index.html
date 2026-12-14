@@ -193,6 +193,7 @@
         .badge.medium { background: #fdf0e0; color: #b9651a; }
         .badge.elevated { background: #fbf6dd; color: #8a7410; }
         .conflict-item .src-link { display: inline-flex; margin-top: 10px; font-size: 14px; font-weight: 600; color: var(--accent); }
+        .conflict-updated { font-size: 13px; color: var(--soft); margin-top: 14px; }
         .conflict-note { font-size: 13px; color: var(--soft); margin-top: 18px; }
 
         /* ===== 移动端 ===== */
@@ -232,57 +233,7 @@
         </div>
     </nav>
 
-    <header class="hero">
-        <div class="hero-inner">
-            <div class="eyebrow">Peace For All · Global Civil Platform</div>
-            <h1 data-en="Peace For All">共护世界和平</h1>
-            <div class="sub-title" data-en="A grassroots peace platform spanning languages and borders, open to the whole world">一个面向全球、跨越语言与国界的民间和平宣传站</div>
-            <div class="hero-tip">
-                <p data-en="Whatever your country, language or faith, you are welcome to join us in raising a voice for peace.">无论您来自哪个国家、说哪种语言、拥有何种信仰，都欢迎在此一同传递和平之声</p>
-            </div>
-            <div class="hero-actions">
-                <a class="btn" href="vision.html" data-en="Explore our vision of peace">了解我们的和平愿景</a>
-                <a class="btn ghost" href="gallery.html" data-en="Browse the peace gallery">浏览和平影像</a>
-            </div>
-        </div>
-    </header>
-
     <div class="container">
-        <!-- 站点简介 -->
-        <section class="section">
-            <div class="content-card">
-                <div class="eyebrow">About This Site</div>
-                <h2 data-en="About This Site">关于本站</h2>
-                <p data-en="A free grassroots platform sharing the ideals of anti-war, inclusion, respect and equal dialogue with people worldwide. Peace is not the responsibility of a few but the shared hope of all humankind; however small, kindness that reaches any land adds strength to ending conflict and safeguarding tranquility.">本站是一个免费的民间和平理念宣传平台，面向世界所有人民分享反战、包容、尊重与平等对话的思想。我们相信，和平不是少数人的责任，而是全体地球人共同的期盼；一份善意无论大小，跨越山海抵达任何一片土地，都能为平息冲突、守护安宁增添力量。</p>
-                <p data-en="As an international platform, we view differences among civilizations, languages and regions with an open, neutral mind, and attend to shared humanitarian concerns: civilians in conflict, displaced refugees, children affected by war, and those who support one another through disaster and hardship. The site is affiliated with no government, institution or commercial body; its content spreads ideas and humane reflection, taking no political stance and following no camp.">作为一个国际性站点，我们以开放、中立的视角看待不同文明、语言与地域的差异，关注全球共同面对的人道议题：冲突中的平民、流离的难民、受战争波及的儿童，以及那些在灾害与苦难中守望相助的人们。站点不隶属于任何政府、机构或商业组织，内容以理念传播与人文分享为主，不代表特定政治立场，也不追随任何阵营。</p>
-                <p data-en="Content is organized into Vision, Initiatives, Gallery, News, Voices and Organizations, reachable through the top navigation. This site offers no paid service and is not a charity appeal; see the About page for our stated boundaries and voluntary support channels.">站内内容分为愿景、倡议、影像、资讯、心声与国际组织几个部分，通过顶部导航逐页浏览即可。本站不提供任何付费服务，也不构成慈善募捐；相关说明、内容边界与运维资助渠道详见「关于我们」页面。</p>
-            </div>
-        </section>
-
-        <!-- 新访客阅读导读 -->
-        <section class="section">
-            <div class="eyebrow">Start Here</div>
-            <h2 data-en="A Guide for First-Time Visitors">新访客阅读导读</h2>
-            <p class="lead" data-en="If this is your first visit, you may wish to follow this order to understand our vision and commitments on peace.">如果这是您第一次来到本站，不妨按下面的顺序浏览，逐步了解我们对和平的理解与主张。</p>
-            <div class="guide-grid">
-                <div class="guide-step">
-                    <div class="step-no">1</div>
-                    <h3 data-en="Begin with the vision of peace">先理解和平愿景</h3>
-                    <p data-en="In Vision, learn our hope for a peaceful world, the true meaning of peace, and how different civilizations can respect and live alongside one another.">从「和平愿景」了解本站对安宁世界的期盼、和平的真实含义，以及不同文明为何能够彼此尊重、共处相容。</p>
-                </div>
-                <div class="guide-step">
-                    <div class="step-no">2</div>
-                    <h3 data-en="Read initiatives and voices">聆听倡议与心声</h3>
-                    <p data-en="Browse Initiatives and Voices to see the peace proposals we share and the small steps ordinary people can take.">浏览「和平倡议」与「和平心声」，看看面向全球的和平主张有哪些，普通人又可以从哪些小事做起。</p>
-                </div>
-                <div class="guide-step">
-                    <div class="step-no">3</div>
-                    <h3 data-en="Follow global issues and organizations">关注世界与人道组织</h3>
-                    <p data-en="Through News and Organizations, learn about leading humanitarian agencies, multilateral cooperation, and the voices for peace in many languages.">通过「和平资讯」与「国际组织」，了解权威人道机构的动态、多边协作机制，以及多种语言里的和平之声。</p>
-                </div>
-            </div>
-        </section>
-
         <!-- 全球冲突与动荡地图 -->
         <section class="section" id="conflict-map">
             <div class="eyebrow">World Conflicts</div>
@@ -301,382 +252,11 @@
                 <span class="lg" data-en="Elevated"><span class="dot-sw" style="background:#d4ac0d"></span>紧张对峙</span>
                 <span class="lg" data-en="Larger halo = longer duration">光晕越大＝持续时间越长</span>
             </div>
+            <p class="conflict-updated"><span data-en="Last updated:">数据更新于：</span><span id="conflict-updated">—</span></p>
             <div class="conflict-list" id="conflict-list"></div>
             <p class="conflict-note" data-en="Data compiled from an open conflict roster (armedconflicts.org; underlying sources: UCDP / ACLED / CFR). This page presents neutral information only; it does not aggregate or estimate casualties. Figures are periodically compiled, not real-time battle updates. Follow the source link in each entry for details.">数据整理自开放冲突名册（armedconflicts.org， underlying sources: UCDP / ACLED / CFR）；本页仅作中立资讯呈现，不汇总、不估算伤亡人数，数据为阶段性整理，非实时战况。各战区详情请点击条目中的来源链接查阅。</p>
         </section>
 
-        <!-- 栏目入口 -->
-        <section class="section" id="sections">
-            <div class="eyebrow">Sections</div>
-            <h2 data-en="Sections">内容导航</h2>
-            <p class="lead" data-en="The sections below present our understanding of peace through ideas, action, imagery, news, voices and international cooperation.">下方各板块分别从理念、行动、意象、资讯、心声与国际协作等角度，呈现本站对和平的理解与记录。</p>
-            <div class="cards-grid">
-                <a class="card" href="vision.html">
-                    <div class="card-icon" aria-hidden="true">🕊</div>
-                    <h3 data-en="Vision">和平愿景</h3>
-                    <p data-en="The world as we see it, the true meaning of peace, shared wisdom across traditions that values kindness and rejects violence, and a vision of a peaceful, dignified and sustainable world.">梳理我们看到的世界处境，解释和平的真实含义，汇集不同文明传统中珍视友善、克制暴力的共同智慧，并描绘一个安宁、有尊严、可发展的向往世界。</p>
-                    <span class="card-link" data-en="Enter the vision →">进入愿景 →</span>
-                </a>
-                <a class="card" href="initiatives.html">
-                    <div class="card-icon" aria-hidden="true">🤝</div>
-                    <h3 data-en="Initiatives">和平倡议</h3>
-                    <p data-en="Three global peace commitments: attending to humanitarian suffering, fostering inclusive education, and advancing equal dialogue among civilizations; plus everyday acts ordinary people can practice.">面向全球的三项和平主张：关注人道困境、推广包容教育、推动文明平等交流；并列出普通人在日常中可以身体力行的和平小事。</p>
-                    <span class="card-link" data-en="View initiatives →">查看倡议 →</span>
-                </a>
-                <a class="card" href="gallery.html">
-                    <div class="card-icon" aria-hidden="true">🌅</div>
-                    <h3 data-en="Gallery">和平影像</h3>
-                    <p data-en="Simple imagery — dove and olive branch, children holding hands, sunrise over the shore, earth and globe, handshake and bridge — recording the shared longing for friendship, home and a peaceful life.">以白鸽橄榄枝、孩童牵手、日出海岸、大地地球、握手桥梁等朴素意象，用图文方式记录人们对友谊、家园与安宁生活的共同向往。</p>
-                    <span class="card-link" data-en="Browse the gallery →">浏览画廊 →</span>
-                </a>
-                <a class="card" href="news.html">
-                    <div class="card-icon" aria-hidden="true">📰</div>
-                    <h3 data-en="News">和平资讯</h3>
-                    <p data-en="Official portals of leading agencies such as UNHCR, the ICRC, Médecins Sans Frontières, UN News and UNICEF, grouped by humanitarian relief, multilateral diplomacy and child protection.">整理联合国难民署、红十字国际委员会、无国界医生、联合国新闻、儿童基金会等权威机构的官网入口，按人道救援、多边外交、儿童保护分类。</p>
-                    <span class="card-link" data-en="View news →">查看资讯 →</span>
-                </a>
-                <a class="card" href="appeal.html">
-                    <div class="card-icon" aria-hidden="true">💬</div>
-                    <h3 data-en="Voices">和平心声</h3>
-                    <p data-en="Peace appeals, messages, bilingual short lines and quotations for people worldwide: may guns fall silent, prejudice fade, and every child grow up in safety and kindness.">收录致全世界人民的和平呼吁、寄语、双语短句与格言，愿枪炮沉寂、偏见消散，让每一个孩子都能在安全与友善中长大。</p>
-                    <span class="card-link" data-en="Hear the voices →">聆听心声 →</span>
-                </a>
-                <a class="card" href="organizations.html">
-                    <div class="card-icon" aria-hidden="true">🌍</div>
-                    <h3 data-en="Organizations">国际组织</h3>
-                    <p data-en="International humanitarian bodies including the UN, ICRC, UNHCR, UNICEF and UNESCO; peace commemoration days and words for peace in over a dozen languages.">介绍联合国、红十字国际委员会、难民署、儿童基金会、教科文组织等国际人道机构，汇集和平纪念日与十余种语言里的和平词汇。</p>
-                    <span class="card-link" data-en="See cooperation →">了解国际协作 →</span>
-                </a>
-                <a class="card" href="about.html">
-                    <div class="card-icon" aria-hidden="true">📖</div>
-                    <h3 data-en="About">关于我们</h3>
-                    <p data-en="The site&#x27;s purpose, non-profit nature and content boundaries, compliance disclaimers, and voluntary support channels and international remittance details for upkeep.">说明站点定位、非营利性质与内容边界，列明合规免责声明，以及维持站点日常运维的自愿资助渠道与国际汇款方式。</p>
-                    <span class="card-link" data-en="Learn more →">了解详情 →</span>
-                </a>
-            </div>
-        </section>
-
-        <!-- 核心理念 -->
-        <section class="section">
-            <div class="content-card">
-                <div class="eyebrow">Core Principles</div>
-                <h2 data-en="Principles We Believe In">我们相信的原则</h2>
-                <div class="principles">
-                    <div class="principle">
-                        <h3 data-en="Dialogue Over Force">对话替代武力</h3>
-                        <p data-en="Disagreements should be resolved through equal negotiation and patient communication, not through violence or armed conflict; diplomacy and dialogue always come first.">分歧应当通过平等协商、耐心沟通来化解，而不是诉诸暴力与武装冲突；外交对话永远是优先选择。</p>
-                    </div>
-                    <div class="principle">
-                        <h3 data-en="Inclusion Dissolves Prejudice">包容消解偏见</h3>
-                        <p data-en="Misunderstanding among nations, ethnicities, faiths and cultures should be bridged through understanding and respect, not confrontation, exclusion or hatred.">不同国籍、种族、信仰与文化之间的误解，应靠了解与尊重去消除，而非对立、排斥与仇恨。</p>
-                    </div>
-                    <div class="principle">
-                        <h3 data-en="Equal Respect for Differences">平等尊重差异</h3>
-                        <p data-en="The world is enriched by diversity; every civilization and group deserves equal treatment, and difference should never justify oppression or conflict.">世界因多样而丰富，每个文明、每个群体都应被平等对待，差异不应成为压迫与冲突的理由。</p>
-                    </div>
-                    <div class="principle">
-                        <h3 data-en="Kindness Crosses Borders">善意跨越国界</h3>
-                        <p data-en="Compassion for suffering and the longing for peace know no borders. Helping others and safeguarding peace are the shared goodwill of all humankind.">对苦难的同情、对安宁的向往不分国界。帮助他人、守护和平，是全体人类共同的善意。</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 全球共同关注的人道议题 -->
-        <section class="section">
-            <div class="content-card">
-                <div class="eyebrow">Shared Global Concerns</div>
-                <h2 data-en="Shared Global Humanitarian Concerns">全球共同关注的人道议题</h2>
-                <p class="lead" data-en="Peace is more than an idea; it is bound to these cross-border realities. Understanding them is the starting point of a global perspective.">和平不只停留在理念层面，它与这些跨越国界的现实议题紧密相连。理解它们，是形成全球视野的起点。</p>
-                <div class="principles">
-                    <div class="principle">
-                        <h3 data-en="Civilians in Conflict">冲突中的平民</h3>
-                        <p data-en="War and armed conflict strike most directly at ordinary people&#x27;s lives, homes and livelihoods; protecting civilians and ensuring basic humanitarian access is a shared responsibility of the international community.">战争与武装冲突最直接地冲击普通民众的生命、家园与生计；保护平民、保障基本人道准入，是国际社会共同的责任。</p>
-                    </div>
-                    <div class="principle">
-                        <h3 data-en="Displaced People and Refugees">流离失所者与难民</h3>
-                        <p data-en="Those forced from their homes need sanctuary, dignity and a chance to rebuild; welcoming and sharing resettlement responsibility reflects the goodwill and consensus of a connected world.">被迫离开故土的人需要庇护、尊严与重建生活的机会；接纳与分担安置责任，体现一个世界的善意与共识。</p>
-                    </div>
-                    <div class="principle">
-                        <h3 data-en="Children in War Zones">战乱中的儿童</h3>
-                        <p data-en="Children should least of all bear the cost of war. Protecting their growth, education and well-being, and keeping childhood free of fear, is the most basic safeguard for the future.">儿童最不应承担战争的代价。保护他们的成长、教育与身心健康，让童年免于恐惧，是对未来最基本的守护。</p>
-                    </div>
-                    <div class="principle">
-                        <h3 data-en="Cross-Cultural Misunderstanding and Prejudice">跨文化误解与偏见</h3>
-                        <p data-en="Much antagonism stems from ignorance. Removing stereotypes and enabling genuine contact and equal exchange can reduce estrangement and hatred at their source.">很多对立源于不了解。消除刻板印象、促进真实接触与平等交流，能够从源头减少隔阂与仇恨的滋生。</p>
-                    </div>
-                    <div class="principle">
-                        <h3 data-en="Health and Development in Fragile Regions">脆弱地区的医疗与发展</h3>
-                        <p data-en="Disaster, poverty and disease weaken community resilience. Supporting public health, education and sustainable development lays the foundation for lasting peace.">灾害、贫困与疫病削弱社区的韧性。支持公共卫生、教育与可持续发展，是在为长久和平筑牢基础。</p>
-                    </div>
-                    <div class="principle">
-                        <h3 data-en="Dialogue, Diplomacy and Multilateral Cooperation">对话外交与多边协作</h3>
-                        <p data-en="Disputes should return to the negotiating table and to international mechanisms. Multilateral cooperation, diplomatic mediation and international rules are key pillars of collective security.">分歧应回到谈判桌与国际机制框架内解决。多边协作、外交调解与国际规则，是维护集体安全的重要依托。</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 和平事实概览 -->
-        <section class="section">
-            <div class="content-card">
-                <div class="eyebrow">Facts at a Glance</div>
-                <h2 data-en="Facts at a Glance">和平相关事实概览</h2>
-                <p class="lead" data-en="Understanding peace begins with the world context behind it. The following are general overviews; for definitions and latest figures, refer to leading bodies such as the United Nations and the ICRC.">理解和平议题，需要先了解它所对应的世界处境。以下为公开常识性概览，具体统计口径与最新数字，请以联合国、红十字国际委员会等权威机构发布为准。</p>
-                <div class="facts-grid">
-                    <div class="fact">
-                        <div class="fact-num" data-en="100M+">1 亿+</div>
-                        <h3 data-en="Forcibly Displaced People">被迫流离失所者</h3>
-                        <p data-en="Tens of millions, and over a hundred million in recent years, have been forced from their homes by conflict, persecution and violence, including refugees and internally displaced people.">全球因冲突、迫害与暴力而被迫离开家园的人数长期以千万计并持续过亿，其中包含难民与境内流离失所者。</p>
-                    </div>
-                    <div class="fact">
-                        <div class="fact-num" data-en="Tens of Millions">数千万</div>
-                        <h3 data-en="Children Affected by Conflict">受冲突波及的儿童</h3>
-                        <p data-en="In war-torn and unstable regions, many children&#x27;s growth, education and well-being are directly affected; safeguarding their childhood and rights is a longstanding international priority.">在战乱与动荡地区，大量儿童的成长、教育与身心健康受到直接冲击，童年安全与权利保护是国际社会长期关注的重点。</p>
-                    </div>
-                    <div class="fact">
-                        <div class="fact-num">1945</div>
-                        <h3 data-en="UN Charter Enters Into Force">《联合国宪章》生效</h3>
-                        <p data-en="After World War II, sovereign states concluded the Charter to maintain international peace and security and settle disputes peacefully, marking the start of the modern multilateral order.">二战结束后，主权国家以维护国际和平与安全、和平解决争端为宗旨缔结宪章，现代多边和平秩序由此起步。</p>
-                    </div>
-                    <div class="fact">
-                        <div class="fact-num">1863</div>
-                        <h3 data-en="Origins of Humanitarian Cooperation">人道协作的开端</h3>
-                        <p data-en="The forerunner of the ICRC was founded in Geneva, Switzerland, advancing neutral, humane care for war wounded; international humanitarian cooperation gradually took shape.">红十字国际委员会的前身在瑞士日内瓦创立，推动以中立、人道的方式救护战争伤员，国际人道法协作由此逐步成形。</p>
-                    </div>
-                    <div class="fact">
-                        <div class="fact-num">9·21</div>
-                        <h3 data-en="International Day of Peace">国际和平日</h3>
-                        <p data-en="The UN General Assembly designated 21 September as the International Day of Peace, calling for global ceasefire, rejection of violence, and a culture of peace through dialogue and understanding.">联合国大会确立每年 9 月 21 日为国际和平日，呼吁全球停火止战、摒弃暴力，在对话与理解中倡导和平文化。</p>
-                    </div>
-                    <div class="fact">
-                        <div class="fact-num">SDG 16</div>
-                        <h3 data-en="Peace, Justice and Institutions">和平、正义与机构</h3>
-                        <p data-en="SDG 16 of the UN Sustainable Development Goals promotes just, inclusive and accountable institutions and peaceful societies, linking stable development with peace.">联合国可持续发展目标第 16 项致力于促进公正、包容、可问责的制度与和平社会，将稳定发展与和平紧密相连。</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 和平里程碑 -->
-        <section class="section">
-            <div class="content-card">
-                <div class="eyebrow">Milestones for Peace</div>
-                <h2 data-en="Milestones on the Road to Peace">迈向和平的历史节点</h2>
-                <p class="lead" data-en="The modern international community has produced landmark moments to preserve peace, protect the vulnerable and advance cooperation. Looking back, peace does not arrive by itself; it results from ongoing negotiation, shared rules and collective effort.">现代国际社会为维护和平、保护弱者、促进合作留下了若干具有标志意义的节点。回顾它们，可以理解和平并非自然到来，而是持续协商、订立规则与共同努力的结果。</p>
-                <div class="timeline">
-                    <div class="tl-item">
-                        <div class="tl-year">1945</div>
-                        <h3 data-en="Founding of the United Nations">联合国成立</h3>
-                        <p data-en="With the entry into force of the UN Charter, sovereign states formed the most universal intergovernmental organization, dedicated to peace and security, mediation and international cooperation.">《联合国宪章》生效，主权国家以维护国际和平与安全、调解争端、推动国际合作为目标，组建起最具普遍性的政府间国际组织。</p>
-                    </div>
-                    <div class="tl-item">
-                        <div class="tl-year">1948</div>
-                        <h3 data-en="Universal Declaration of Human Rights">《世界人权宣言》</h3>
-                        <p data-en="The General Assembly adopted the Declaration, affirming the equal rights and dignity of all people, providing an important intellectual and normative basis for inclusion, anti-discrimination and equal treatment.">联合国大会通过《世界人权宣言》，确认人人平等享有的基本权利与尊严，为包容、反歧视与平等对待提供了重要的思想与规范基础。</p>
-                    </div>
-                    <div class="tl-item">
-                        <div class="tl-year">1949</div>
-                        <h3 data-en="Geneva Conventions Revised">《日内瓦公约》修订</h3>
-                        <p data-en="It set out basic rules for protecting civilians, the wounded and prisoners of war in armed conflict, advancing international humanitarian law and upholding human dignity even amid hostilities.">确立武装冲突中保护平民、伤病员与被俘人员的基本准则，推动国际人道法发展，即便在敌对状态下也要守住人的尊严底线。</p>
-                    </div>
-                    <div class="tl-item">
-                        <div class="tl-year">1959</div>
-                        <h3 data-en="Antarctic Treaty">《南极条约》</h3>
-                        <p data-en="It dedicates Antarctica to peace and science, establishing demilitarization, frozen territorial claims and international cooperation — a model of shared wilderness governed by negotiation rather than rivalry.">将南极专门用于和平与科学目的，确立非军事化、冻结领土主张与国际合作的安排，是不同国家共享空白地带、以协商替代争夺的示范。</p>
-                    </div>
-                    <div class="tl-item">
-                        <div class="tl-year">1963</div>
-                        <h3 data-en="Partial Nuclear Test Ban Treaty">《部分禁止核试验条约》</h3>
-                        <p data-en="It bans nuclear tests in the atmosphere, outer space and underwater, an early international effort to constrain the arms race and reduce nuclear confrontation risks.">限制在大气层、外层空间与水下进行核武器试验，是国际社会约束军备竞赛、降低核对抗风险的早期努力之一。</p>
-                    </div>
-                    <div class="tl-item">
-                        <div class="tl-year">1981</div>
-                        <h3 data-en="International Day of Peace">国际和平日</h3>
-                        <p data-en="The UN General Assembly designated 21 September as the International Day of Peace, calling for global ceasefire, rejection of violence, and a culture of peace through dialogue and understanding.">联合国大会确立每年 9 月 21 日为国际和平日，呼吁全球停火止战、摒弃暴力，在对话与理解中倡导和平文化。</p>
-                    </div>
-                    <div class="tl-item">
-                        <div class="tl-year">1989</div>
-                        <h3 data-en="Convention on the Rights of the Child">《儿童权利公约》</h3>
-                        <p data-en="The General Assembly adopted the Convention, systematically securing children&#x27;s rights to survival, health, education, protection and participation, so that childhood is free of war and neglect.">联合国大会通过《儿童权利公约》，系统保障儿童在生存、健康、教育、保护与参与方面的权利，让成长免于战争与忽视。</p>
-                    </div>
-                    <div class="tl-item">
-                        <div class="tl-year">2015</div>
-                        <h3 data-en="Sustainable Development Goals">可持续发展目标</h3>
-                        <p data-en="Through the 2030 Agenda, the UN advances poverty eradication, equality, health and education; lasting peace rests on solid development and fair opportunity.">联合国通过《2030 年可持续发展议程》，以消除贫困、促进平等、改善健康与教育为方向；发展稳固、机会公平，和平才有长久根基。</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 多语言和平之声 -->
-        <section class="section">
-            <div class="content-card">
-                <div class="eyebrow">Peace in the World</div>
-                <h2 data-en="Saying “Peace” in Many Languages">用不同语言说“和平”</h2>
-                <p class="lead" data-en="Peace is a wish shared by every language; understanding one another&#x27;s words is the first step across the divide.">和平是不同语言共同的心愿，理解彼此的表达，是跨越隔阂的第一步。</p>
-                <div class="lang-strip">
-                    <div class="lang-chip"><div class="lang-word">和平</div><div class="lang-name">中文</div></div>
-                    <div class="lang-chip"><div class="lang-word">Peace</div><div class="lang-name">English</div></div>
-                    <div class="lang-chip"><div class="lang-word">Paix</div><div class="lang-name">Français</div></div>
-                    <div class="lang-chip"><div class="lang-word">Paz</div><div class="lang-name">Español</div></div>
-                    <div class="lang-chip"><div class="lang-word">Frieden</div><div class="lang-name">Deutsch</div></div>
-                    <div class="lang-chip"><div class="lang-word">Мир</div><div class="lang-name">Русский</div></div>
-                    <div class="lang-chip"><div class="lang-word">平和</div><div class="lang-name">日本語</div></div>
-                    <div class="lang-chip"><div class="lang-word">Amani</div><div class="lang-name">Swahili</div></div>
-                    <div class="lang-chip"><div class="lang-word">Paz</div><div class="lang-name">Português</div></div>
-                    <div class="lang-chip"><div class="lang-word">Pace</div><div class="lang-name">Italiano</div></div>
-                    <div class="lang-chip"><div class="lang-word">शांति</div><div class="lang-name">हिन्दी</div></div>
-                    <div class="lang-chip"><div class="lang-word">평화</div><div class="lang-name">한국어</div></div>
-                    <div class="lang-chip"><div class="lang-word">Damai</div><div class="lang-name">Bahasa Indonesia</div></div>
-                    <div class="lang-chip"><div class="lang-word">Barış</div><div class="lang-name">Türkçe</div></div>
-                    <div class="lang-chip"><div class="lang-word">سلام</div><div class="lang-name">العربية</div></div>
-                    <div class="lang-chip"><div class="lang-word">שלום</div><div class="lang-name">עברית</div></div>
-                    <div class="lang-chip"><div class="lang-word">صلح</div><div class="lang-name">فارسی</div></div>
-                    <div class="lang-chip"><div class="lang-word">Hòa bình</div><div class="lang-name">Tiếng Việt</div></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 精选格言 -->
-        <section class="section">
-            <div class="content-card">
-                <div class="eyebrow">Quotes on Peace</div>
-                <h2 data-en="Quotations on Peace">和平格言</h2>
-                <div class="quotes">
-                    <div class="quote">
-                        <p data-en="“Whether war can be avoided depends entirely on whether people are willing to strive for peace.”">“战争能否避免，全靠人们是否愿意为和平付出努力。”</p>
-                        <div class="quote-author" data-en="— Peace Maxim">— 和平箴言</div>
-                    </div>
-                    <div class="quote">
-                        <p data-en="“When we understand one another, prejudice recedes; when we respect one another, conflict diminishes.”">“当我们彼此理解，偏见便会退去；当我们彼此尊重，冲突便会减少。”</p>
-                        <div class="quote-author" data-en="— Grassroots Idea">— 民间理念</div>
-                    </div>
-                    <div class="quote">
-                        <p data-en="“World peace begins in every family, every town, and every heart willing to treat others well.”">“世界和平，始于每一个家庭、每一座城镇、每一颗愿意善待他人的心。”</p>
-                        <div class="quote-author" data-en="— Peace For All">— 共护世界和平</div>
-                    </div>
-                    <div class="quote">
-                        <p data-en="“Darkness cannot drive out darkness; only light can. Hate cannot drive out hate; only love can.”">“黑暗不能驱散黑暗，唯有光明可以；仇恨不能消除仇恨，唯有爱可以。”</p>
-                        <div class="quote-author" data-en="— Martin Luther King Jr.">— 马丁·路德·金箴言</div>
-                    </div>
-                    <div class="quote">
-                        <p data-en="“An eye for an eye leaves the whole world blind.”">“以眼还眼，最终只会让全世界都失明。”</p>
-                        <div class="quote-author" data-en="— Gandhi · An eye for an eye leaves the whole world blind.">— 甘地箴言 · An eye for an eye leaves the whole world blind.</div>
-                    </div>
-                    <div class="quote">
-                        <p data-en="“Do not sigh for the peace already lost; act for the tranquility that can still be safeguarded.”">“不要为已经失去的和平叹息，要为仍然可以守护的安宁去行动。”</p>
-                        <div class="quote-author" data-en="— Grassroots Peace Idea">— 民间和平理念</div>
-                    </div>
-                    <div class="quote">
-                        <p data-en="“The future belongs to those who believe in the beauty of their dreams.”">“未来属于那些相信明天更美好的人。”</p>
-                        <div class="quote-author" data-en="— Eleanor Roosevelt · The future belongs to those who believe in the beauty of their dreams.">— 埃莉诺·罗斯福箴言 · The future belongs to those who believe in the beauty of their dreams.</div>
-                    </div>
-                    <div class="quote">
-                        <p data-en="“War takes people&#x27;s future; safeguarding peace protects the very possibility of the next generation growing up.”">“战争夺走的是人的未来，守护和平守护的，正是下一代成长的可能。”</p>
-                        <div class="quote-author" data-en="— Grassroots Peace Idea">— 民间和平理念</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 常见问题 -->
-        <section class="section">
-            <div class="content-card faq">
-                <div class="eyebrow">Frequently Asked Questions</div>
-                <h2 data-en="Frequently Asked Questions">常见问题</h2>
-                <details open>
-                    <summary data-en="What stance does this site take?">本站持有什么立场？</summary>
-                    <p data-en="This is a neutral grassroots platform for sharing peace ideas. It is affiliated with no government, institution or commercial body, takes no political stance and follows no camp; its content centers on anti-war, inclusion, respect and equal dialogue.">本站是一个中立的民间和平理念分享平台，不隶属于任何政府、机构或商业组织，不代表特定政治立场，也不追随任何阵营。内容以反战、包容、尊重与平等对话的理念传播为主。</p>
-                </details>
-                <details>
-                    <summary data-en="Is this site raising charitable donations?">本站是否在进行慈善募捐？</summary>
-                    <p data-en="It is not a charity appeal and offers no paid service. Listed support channels cover only ongoing upkeep of the domain, hosting and visuals; contributions are entirely voluntary, with no goods or services in return.">不构成慈善募捐，也不提供任何付费服务。页面所列资助渠道仅用于维持站点域名、服务器与图文素材的日常运维，完全自愿、无实物或服务回报。</p>
-                </details>
-                <details>
-                    <summary data-en="May the content be shared or cited?">站内内容可以转发或引用吗？</summary>
-                    <p data-en="Ideas and visuals are welcome to share and cite in non-commercial settings; preserve the original meaning and do not use them to mislead, attack others or profit commercially. For agency names and material, also consult their official channels.">理念性图文欢迎在非商业场合分享与引用；转载时请保持原意完整，不用于误导、攻击他人或商业牟利。涉及机构名称与资料时，建议同时查阅其官方渠道。</p>
-                </details>
-                <details>
-                    <summary data-en="Does peace mean everyone must agree?">和平是否意味着所有人意见必须一致？</summary>
-                    <p data-en="Not at all. Peace allows disagreement and difference; true peace means still choosing equal dialogue and mutual respect, and settling differences through negotiation rather than violence.">并非如此。和平允许不同意见与差异存在，真正的和平是在有分歧的情况下，仍愿意平等对话、相互尊重，以协商而非暴力的方式解决问题。</p>
-                </details>
-                <details>
-                    <summary data-en="Where do voluntary contributions go?">自愿资助具体用在哪里？</summary>
-                    <p data-en="They cover only fixed upkeep such as domain fees, overseas hosting and visual updates; no promises or returns are made. To aid people in conflict-affected areas, please use official licensed humanitarian charities in your country.">仅覆盖域名年费、海外服务器租赁与图文素材更新等固定运维成本，不作任何承诺与对价。若您希望直接援助受冲突影响地区的民众，请通过所在国正规持牌的人道慈善渠道办理。</p>
-                </details>
-                <details>
-                    <summary data-en="How can ordinary people contribute to peace?">普通人可以怎样参与和平事业？</summary>
-                    <p data-en="Start by learning about global issues, respecting other cultures, communicating kindly and listening patiently in daily life, and sharing the wish for peace with those around you. See Initiatives and Voices for practical steps.">可以从了解世界议题、尊重不同文化、在日常中友善沟通与耐心倾听做起，并把对安宁的向往传递给身边人；具体可身体力行的小事，见「和平倡议」与「和平心声」页面。</p>
-                </details>
-            </div>
-        </section>
-
-        <!-- 站点运维自愿资助 -->
-        <section class="support" id="support">
-            <div class="eyebrow">Voluntary Site Support</div>
-            <h2 data-en="Voluntary Support for Site Upkeep">站点运维自愿资助</h2>
-            <div class="support-sub">Voluntary Contributions for Domain, Hosting & Upkeep</div>
-            <p data-en="This free grassroots page offers no paid service. Keeping it online requires ongoing fixed costs for the domain, overseas hosting and visual updates. If you value this free sharing of peace ideas, you may contribute a small voluntary amount to daily upkeep; all support is entirely voluntary, with no goods or services in return.">本站为免费的民间理念展示页面，不提供任何付费服务。长期线上展示需要持续承担域名年费、海外服务器租赁与图文素材更新等固定成本。如您认可本站免费分享和平思想的行为，可自愿小额资助站点日常运维；所有资助完全自愿，无任何实物、服务回报。</p>
-            <div class="support-actions">
-                <a class="btn" href="https://wise.com/pay/me/feis151" target="_blank" rel="noopener noreferrer" data-en="Wise transfer link">Wise 转账入口</a>
-                <a class="btn ghost" href="about.html#support" data-en="Full notice &amp; compliance statement">查看完整说明与合规声明</a>
-            </div>
-            <div class="qr-grid">
-                <figure class="qr-card">
-                    <img src="qr_alipay.webp" alt="支付宝收款二维码 Alipay QR code" width="820" height="939" loading="eager">
-                    <figcaption>支付宝 · Alipay<em data-en="Scan or press and hold to identify">长按或扫码识别</em></figcaption>
-                </figure>
-                <figure class="qr-card">
-                    <img src="qr_wechat.webp" alt="微信收款二维码 WeChat QR code" width="820" height="939" loading="eager">
-                    <figcaption>微信 · WeChat<em data-en="Scan or press and hold to identify">长按或扫码识别</em></figcaption>
-                </figure>
-            </div>
-            <div class="bank-table">
-                <div class="bank-row">
-                    <div class="bank-label">账户名称 <span class="en">Account name</span></div>
-                    <div class="bank-value">Fei Song</div>
-                </div>
-                <div class="bank-row">
-                    <div class="bank-label">IBAN 号码 <span class="en">IBAN</span></div>
-                    <div class="bank-value">GB03EZYR04000100371583</div>
-                </div>
-                <div class="bank-row">
-                    <div class="bank-label">账号 <span class="en">Account no.</span></div>
-                    <div class="bank-value">00371583</div>
-                </div>
-                <div class="bank-row">
-                    <div class="bank-label">BIC / SWIFT</div>
-                    <div class="bank-value">EZYRGB2LDPB</div>
-                </div>
-                <div class="bank-row">
-                    <div class="bank-label">银行名称 <span class="en">Bank</span></div>
-                    <div class="bank-value">IFAST GLOBAL BANK LIMITED</div>
-                </div>
-                <div class="bank-row">
-                    <div class="bank-label">银行地址 <span class="en">Bank address</span></div>
-                    <div class="bank-value">iFAST Global Bank Limited, SQB, 77 Marsh Wall, London E14 9SH</div>
-                </div>
-                <div class="bank-row">
-                    <div class="bank-label">转账备注 <span class="en">Reference</span></div>
-                    <div class="bank-value">Site Server Cost</div>
-                </div>
-            </div>
-            <div class="support-note">
-                <p data-en="Contributions cover only the domain, hosting and visuals; they are voluntary, with no promises or returns. The Wise personal account is intended for private transfers among friends and family; this public page lists the channel for information only.">资助仅用于域名年费、服务器与图文素材更新，完全自愿，不作任何承诺与对价。Wise 个人账户仅允许私人亲友转账，公开页面仅作渠道告知。</p>
-                <p class="en">Contributions are voluntary and cover domain, hosting and image upkeep only; no goods or services are promised in return. If you wish to provide humanitarian aid to conflict-affected areas, please use the official licensed charity channels of your country.</p>
-            </div>
-        </section>
-
-        <!-- CTA -->
-        <section class="cta">
-            <h2 data-en="May Guns Fall Silent, Children Laugh">愿枪炮沉寂，孩童欢笑</h2>
-            <p data-en="Peace needs to be seen, told and passed on. Explore this site&#x27;s vision, initiatives and imagery, and share this longing for peace with more people.">和平需要被看见、被讲述、被传递。欢迎走进本站的愿景、倡议与影像，把这份对安宁的向往分享给更多人。</p>
-            <div class="hero-actions">
-                <a class="btn ghost" href="appeal.html" data-en="Hear the voices for peace">聆听和平心声</a>
-                <a class="btn" href="organizations.html" data-en="Meet international organizations">认识国际组织</a>
-            </div>
-        </section>
     </div>
 
     <footer class="site-footer" data-en="© Peace For All — a global grassroots platform for peace">© 共护世界和平 Peace For All 全球民间和平宣传站</footer>
@@ -779,26 +359,56 @@
         }
 
         drawGrid();
-        // 首屏使用本地快照兜底
+
+        var CACHE_KEY = 'conflict_cache_v1';
+        var TTL = 6 * 3600 * 1000; // 每 6 小时刷新一次
+        var updatedEl = document.getElementById('conflict-updated');
+
+        function pad(n) { return n < 10 ? '0' + n : '' + n; }
+        function fmtTime(ts) {
+            var d = new Date(ts);
+            return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+        }
+        function setUpdated(text) { if (updatedEl) updatedEl.textContent = text || '—'; }
+        function normalize(fresh) {
+            return fresh.map(function (d) {
+                var l = (d.locations || [{}])[0];
+                return { id: d.id, title: d.title, slug: d.slug, region: d.region, type: d.type,
+                    status: d.status, intensity: d.intensity, since: d.tracked_since,
+                    lat: l.lat, lon: l.lon, url: d.url };
+            });
+        }
+
+        // 1) 首屏使用本地快照兜底
         fetch(SNAP).then(function (r) { return r.json(); })
-            .then(function (d) { render(d.conflicts); })
+            .then(function (d) { render(d.conflicts); if (d.updated) setUpdated(d.updated); })
             .catch(function () {});
-        // 后台静默拉取开放名册刷新
-        fetch(API + 'index.json').then(function (r) { return r.json(); })
-            .then(function (idx) {
-                return Promise.all(idx.records.map(function (rec) {
-                    return fetch(API + rec.slug + '.json').then(function (x) { return x.json(); });
-                }));
-            })
-            .then(function (fresh) {
-                render(fresh.map(function (d) {
-                    var l = (d.locations || [{}])[0];
-                    return { id: d.id, title: d.title, slug: d.slug, region: d.region, type: d.type,
-                        status: d.status, intensity: d.intensity, since: d.tracked_since,
-                        lat: l.lat, lon: l.lon, url: d.url };
-                }));
-            })
-            .catch(function () {});
+
+        // 2) 命中未过期缓存则直接使用
+        var cache = null;
+        try { cache = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null'); } catch (e) {}
+        var cacheValid = cache && cache.list && (Date.now() - cache.ts < TTL);
+        if (cacheValid) {
+            render(cache.list); setUpdated(fmtTime(cache.ts));
+        }
+
+        // 3) 仅当缓存缺失或已过期，才后台静默拉取最新名册并写入缓存
+        if (!cacheValid) {
+            fetch(API + 'index.json').then(function (r) { return r.json(); })
+                .then(function (idx) {
+                    return Promise.all(idx.records.map(function (rec) {
+                        return fetch(API + rec.slug + '.json').then(function (x) { return x.json(); });
+                    }));
+                })
+                .then(function (fresh) {
+                    var list = normalize(fresh);
+                    render(list);
+                    var ts = Date.now();
+                    try { localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: ts, list: list })); } catch (e) {}
+                    setUpdated(fmtTime(ts));
+                })
+                .catch(function () {});
+        }
     })();
     </script>
     <script src="i18n.js"></script>
