@@ -126,6 +126,11 @@
         .support-note { margin-top: 22px; padding-top: 18px; border-top: 1px dashed rgba(255,255,255,.18); }
         .support-note p { font-size: 14px; color: rgba(255,255,255,.62); margin-bottom: 8px; }
         .support-note .en { font-size: 13px; color: rgba(255,255,255,.5); }
+        .qr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 220px)); gap: 18px; margin: 22px 0; }
+        .qr-card { background: #f3ead6; border-radius: 16px; padding: 18px 16px 14px; text-align: center; }
+        .qr-card img { width: 100%; max-width: 180px; height: auto; border-radius: 10px; display: block; margin: 0 auto 10px; }
+        .qr-card figcaption { color: #5a4a2a; font-size: 14px; font-weight: 600; }
+        .qr-card figcaption em { display: block; font-style: normal; font-size: 12px; color: #8a7a55; margin-top: 2px; }
 
         /* ===== CTA 横幅 ===== */
         .cta { background: linear-gradient(135deg, #0b3d5c, #13537d); border-radius: 20px; padding: 44px 32px; text-align: center; color: #fff; margin-top: 56px; }
@@ -137,7 +142,7 @@
         .link-style { color: var(--accent); word-break: break-all; text-decoration: underline; }
 
         /* ===== 计数器 ===== */
-        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.12); color: var(--ink); }
+        #site_counter { position: fixed; right: 20px; bottom: 20px; background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.12); color: var(--ink); }
 
         /* ===== 深色模式 ===== */
         @media (prefers-color-scheme: dark) {
@@ -146,7 +151,7 @@
             .nav-links a { color: var(--soft); }
             .nav-links a:hover { background: var(--surface-2); color: var(--ink); }
             .nav-links a.active { background: var(--navy); color: #0b2536; }
-            #busuanzi_container_site_pv { background: var(--surface); color: var(--ink); }
+            #site_counter { background: var(--surface); color: var(--ink); }
         }
 
         /* ===== 移动端 ===== */
@@ -466,6 +471,16 @@
                 <a class="btn" href="https://wise.com/pay/me/feis151" target="_blank" rel="noopener noreferrer">Wise 转账入口</a>
                 <a class="btn ghost" href="about.html#support">查看完整说明与合规声明</a>
             </div>
+            <div class="qr-grid">
+                <figure class="qr-card">
+                    <img src="qr_alipay.webp" alt="支付宝收款二维码 Alipay QR code" width="820" height="939" loading="lazy">
+                    <figcaption>支付宝 · Alipay<em>长按或扫码识别</em></figcaption>
+                </figure>
+                <figure class="qr-card">
+                    <img src="qr_wechat.webp" alt="微信收款二维码 WeChat QR code" width="820" height="939" loading="lazy">
+                    <figcaption>微信 · WeChat<em>长按或扫码识别</em></figcaption>
+                </figure>
+            </div>
             <div class="bank-table">
                 <div class="bank-row">
                     <div class="bank-label">账户名称 <span class="en">Account name</span></div>
@@ -517,9 +532,19 @@
         © 共护世界和平 Peace For All 全球民间和平宣传站
     </footer>
 
-    <div id="busuanzi_container_site_pv">
-        总访问量：<span id="busuanzi_value_site_pv"></span> 次 &nbsp;|&nbsp; 独立访客：<span id="busuanzi_value_site_uv"></span> 人
+    <div id="site_counter">
+        总访问量：<span id="site_pv">—</span> 次 &nbsp;|&nbsp; 今日访客：<span id="site_today">—</span> 人
     </div>
-    <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+    <script>
+    (function () {
+        fetch('/api/counter', { credentials: 'include' })
+            .then(function (r) { return r.json(); })
+            .then(function (d) {
+                var p = document.getElementById('site_pv'), t = document.getElementById('site_today');
+                if (p && d.pv != null) p.textContent = d.pv;
+                if (t && d.today != null) t.textContent = d.today;
+            }).catch(function () {});
+    })();
+    </script>
 </body>
 </html>

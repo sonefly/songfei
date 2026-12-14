@@ -82,7 +82,7 @@
 
         .site-footer { background: #0b2536; color: rgba(255,255,255,.82); padding: 36px 24px; margin-top: 56px; text-align: center; font-size: 15px; line-height: 1.8; }
         .site-footer a { color: var(--accent-2); }
-        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.12); color: var(--ink); }
+        #site_counter { position: fixed; right: 20px; bottom: 20px; background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.12); color: var(--ink); }
 
         @media (prefers-color-scheme: dark) {
             :root{ --bg:#0c1822; --surface:#152633; --surface-2:#1d3342; --ink:#e7eef3; --soft:#a9bdcb; --line:#243947; --navy:#9fcbe6; --navy-2:#bcdcef; --accent:#4db6e6; --accent-2:#6fc6ec; --shadow:0 10px 30px rgba(0,0,0,.35); }
@@ -90,7 +90,7 @@
             .nav-links a { color: var(--soft); }
             .nav-links a:hover { background: var(--surface-2); color: var(--ink); }
             .nav-links a.active { background: var(--navy); color: #0b2536; }
-            #busuanzi_container_site_pv { background: var(--surface); color: var(--ink); }
+            #site_counter { background: var(--surface); color: var(--ink); }
         }
         @media (max-width: 640px) {
             h1 { font-size: 28px; }
@@ -341,9 +341,19 @@
         © 共护世界和平 Peace For All 全球民间和平宣传站
     </footer>
 
-    <div id="busuanzi_container_site_pv">
-        总访问量：<span id="busuanzi_value_site_pv"></span> 次 &nbsp;|&nbsp; 独立访客：<span id="busuanzi_value_site_uv"></span> 人
+    <div id="site_counter">
+        总访问量：<span id="site_pv">—</span> 次 &nbsp;|&nbsp; 今日访客：<span id="site_today">—</span> 人
     </div>
-    <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+    <script>
+    (function () {
+        fetch('/api/counter', { credentials: 'include' })
+            .then(function (r) { return r.json(); })
+            .then(function (d) {
+                var p = document.getElementById('site_pv'), t = document.getElementById('site_today');
+                if (p && d.pv != null) p.textContent = d.pv;
+                if (t && d.today != null) t.textContent = d.today;
+            }).catch(function () {});
+    })();
+    </script>
 </body>
 </html>

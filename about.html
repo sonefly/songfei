@@ -56,6 +56,11 @@
         .support-block { margin-top: 28px; padding: 28px; background: var(--surface-2); border-radius: 16px; }
         .support-block h3 { color: var(--navy); margin-bottom: 18px; text-align: center; font-size: 23px; }
         .link-style { color: var(--accent); word-break: break-all; text-decoration: underline; }
+        .qr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 220px)); gap: 18px; margin: 22px 0; }
+        .qr-card { background: #f3ead6; border-radius: 16px; padding: 18px 16px 14px; text-align: center; }
+        .qr-card img { width: 100%; max-width: 180px; height: auto; border-radius: 10px; display: block; margin: 0 auto 10px; }
+        .qr-card figcaption { color: #5a4a2a; font-size: 14px; font-weight: 600; }
+        .qr-card figcaption em { display: block; font-style: normal; font-size: 12px; color: #8a7a55; margin-top: 2px; }
         .notice-box { margin-top: 24px; padding: 18px; background: #fbeaea; border-radius: 12px; }
         .warn-text { color: #c83232; font-weight: 500; }
         .warn-text p { color: inherit; margin-bottom: 8px; font-size: 15px; }
@@ -75,7 +80,7 @@
 
         .site-footer { background: #0b2536; color: rgba(255,255,255,.82); padding: 36px 24px; margin-top: 56px; text-align: center; font-size: 15px; line-height: 1.8; }
         .site-footer a { color: var(--accent-2); }
-        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.12); color: var(--ink); }
+        #site_counter { position: fixed; right: 20px; bottom: 20px; background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.12); color: var(--ink); }
 
         @media (prefers-color-scheme: dark) {
             :root{ --bg:#0c1822; --surface:#152633; --surface-2:#1d3342; --ink:#e7eef3; --soft:#a9bdcb; --line:#243947; --navy:#9fcbe6; --navy-2:#bcdcef; --accent:#4db6e6; --accent-2:#6fc6ec; --shadow:0 10px 30px rgba(0,0,0,.35); }
@@ -85,7 +90,7 @@
             .nav-links a.active { background: var(--navy); color: #0b2536; }
             #ifastBox { background: var(--surface); color: var(--ink); }
             .notice-box { background: #3a2226; }
-            #busuanzi_container_site_pv { background: var(--surface); color: var(--ink); }
+            #site_counter { background: var(--surface); color: var(--ink); }
         }
         @media (max-width: 640px) {
             h1 { font-size: 28px; }
@@ -153,6 +158,16 @@
             <h3>站点运维自愿资助 <span class="eng-decor">Voluntary Site Support</span></h3>
             <p>本站为免费民间理念分享页面，无任何付费服务。长期线上展示需要持续承担域名年费、海外服务器租赁、图文素材更新等固定成本。如您认可本站免费分享和平思想的行为，可自愿小额资助站点日常运维；所有资助完全自愿，无任何实物、服务回报。</p>
             <p>运维资助渠道：<a href="https://wise.com/pay/me/feis151" target="_blank" rel="noopener noreferrer" class="link-style">https://wise.com/pay/me/feis151</a></p>
+            <div class="qr-grid">
+                <figure class="qr-card">
+                    <img src="qr_alipay.webp" alt="支付宝收款二维码 Alipay QR code" width="820" height="939" loading="lazy">
+                    <figcaption>支付宝 · Alipay<em>长按或扫码识别</em></figcaption>
+                </figure>
+                <figure class="qr-card">
+                    <img src="qr_wechat.webp" alt="微信收款二维码 WeChat QR code" width="820" height="939" loading="lazy">
+                    <figcaption>微信 · WeChat<em>长按或扫码识别</em></figcaption>
+                </figure>
+            </div>
             <p style="margin-top:14px;">
                 <button id="ifastBtn" type="button">银行汇款</button>
             </p>
@@ -196,10 +211,20 @@ BIC/SWIFT: EZYRGB2LDPB
         </div>
     </div>
 
-    <div id="busuanzi_container_site_pv">
-        总访问量：<span id="busuanzi_value_site_pv"></span> 次 &nbsp;|&nbsp; 独立访客：<span id="busuanzi_value_site_uv"></span> 人
+    <div id="site_counter">
+        总访问量：<span id="site_pv">—</span> 次 &nbsp;|&nbsp; 今日访客：<span id="site_today">—</span> 人
     </div>
-    <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+    <script>
+    (function () {
+        fetch('/api/counter', { credentials: 'include' })
+            .then(function (r) { return r.json(); })
+            .then(function (d) {
+                var p = document.getElementById('site_pv'), t = document.getElementById('site_today');
+                if (p && d.pv != null) p.textContent = d.pv;
+                if (t && d.today != null) t.textContent = d.today;
+            }).catch(function () {});
+    })();
+    </script>
     <script>
         const btn = document.getElementById('ifastBtn');
         const modal = document.getElementById('ifastModal');
