@@ -166,7 +166,34 @@
             .nav-links a:hover { background: var(--surface-2); color: var(--ink); }
             .nav-links a.active { background: var(--navy); color: #0b2536; }
             #site_counter { background: var(--surface); color: var(--ink); }
+            .badge.high { background: rgba(192,57,43,.18); color: #e8897f; }
+            .badge.medium { background: rgba(230,126,34,.18); color: #f0a86a; }
+            .badge.elevated { background: rgba(212,172,13,.18); color: #e2c95f; }
         }
+
+        /* ===== 冲突地图 ===== */
+        .conflict-map-wrap { position: relative; margin: 24px 0; }
+        #conflict-svg { width: 100%; height: auto; display: block; border-radius: 14px; background: var(--surface-2); }
+        #conflict-svg .grid-line { stroke: var(--line); stroke-width: 1; }
+        .map-point { cursor: pointer; }
+        .map-point .halo { opacity: .18; }
+        .map-point circle.dot { stroke: #fff; stroke-width: 1.2; }
+        .map-tooltip { position: absolute; z-index: 30; background: var(--navy); color: #fff; padding: 10px 13px; border-radius: 10px; font-size: 13px; line-height: 1.55; max-width: 240px; pointer-events: none; box-shadow: var(--shadow); }
+        .map-tooltip b { display: block; margin-bottom: 3px; }
+        .map-tooltip span { color: rgba(255,255,255,.85); }
+        .conflict-legend { display: flex; flex-wrap: wrap; gap: 18px; margin: 16px 0 6px; font-size: 14px; color: var(--soft); }
+        .conflict-legend .lg { display: inline-flex; align-items: center; gap: 7px; }
+        .conflict-legend .dot-sw { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+        .conflict-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-top: 22px; }
+        .conflict-item { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px 18px; }
+        .conflict-item h3 { color: var(--navy); font-size: 17px; margin-bottom: 8px; }
+        .conflict-item .meta { font-size: 14px; color: var(--soft); line-height: 1.7; }
+        .badge { display: inline-block; font-size: 12px; font-weight: 700; border-radius: 8px; padding: 2px 9px; margin-right: 6px; }
+        .badge.high { background: #fbe3e0; color: #c0392b; }
+        .badge.medium { background: #fdf0e0; color: #b9651a; }
+        .badge.elevated { background: #fbf6dd; color: #8a7410; }
+        .conflict-item .src-link { display: inline-flex; margin-top: 10px; font-size: 14px; font-weight: 600; color: var(--accent); }
+        .conflict-note { font-size: 13px; color: var(--soft); margin-top: 18px; }
 
         /* ===== 移动端 ===== */
         @media (max-width: 640px) {
@@ -254,6 +281,28 @@
                     <p data-en="Through News and Organizations, learn about leading humanitarian agencies, multilateral cooperation, and the voices for peace in many languages.">通过「和平资讯」与「国际组织」，了解权威人道机构的动态、多边协作机制，以及多种语言里的和平之声。</p>
                 </div>
             </div>
+        </section>
+
+        <!-- 全球冲突与动荡地图 -->
+        <section class="section" id="conflict-map">
+            <div class="eyebrow">World Conflicts</div>
+            <h2 data-en="Conflicts &amp; Tensions Worldwide">全球冲突与动荡一览</h2>
+            <p class="lead" data-en="The map below lists the main wars and unrest zones still ongoing. Marker color reflects conflict intensity; the longer a conflict has lasted, the larger its outer halo. Below the map is the full list of theaters with their status, intensity and start year.">下图汇总当前仍在持续的主要战争与动荡地区。点位颜色反映冲突强度，持续时间越久，外圈光晕越明显；下方列出全部战区及其状态、强度与起始年份。</p>
+            <div class="conflict-map-wrap content-card">
+                <svg id="conflict-svg" viewBox="0 0 1000 520" role="img" aria-label="世界冲突与动荡地区分布图">
+                    <g id="grid-layer"></g>
+                    <g id="points-layer"></g>
+                </svg>
+                <div id="map-tooltip" class="map-tooltip" hidden></div>
+            </div>
+            <div class="conflict-legend">
+                <span class="lg" data-en="High"><span class="dot-sw" style="background:#c0392b"></span>高强度</span>
+                <span class="lg" data-en="Medium"><span class="dot-sw" style="background:#e67e22"></span>中等强度</span>
+                <span class="lg" data-en="Elevated"><span class="dot-sw" style="background:#d4ac0d"></span>紧张对峙</span>
+                <span class="lg" data-en="Larger halo = longer duration">光晕越大＝持续时间越长</span>
+            </div>
+            <div class="conflict-list" id="conflict-list"></div>
+            <p class="conflict-note" data-en="Data compiled from an open conflict roster (armedconflicts.org; underlying sources: UCDP / ACLED / CFR). This page presents neutral information only; it does not aggregate or estimate casualties. Figures are periodically compiled, not real-time battle updates. Follow the source link in each entry for details.">数据整理自开放冲突名册（armedconflicts.org， underlying sources: UCDP / ACLED / CFR）；本页仅作中立资讯呈现，不汇总、不估算伤亡人数，数据为阶段性整理，非实时战况。各战区详情请点击条目中的来源链接查阅。</p>
         </section>
 
         <!-- 栏目入口 -->
@@ -644,6 +693,112 @@
                 if (p && d.pv != null) p.textContent = d.pv;
                 if (t && d.today != null) t.textContent = d.today;
             }).catch(function () {});
+    })();
+    </script>
+    <script>
+    (function () {
+        var SNAP = 'data/conflicts-snapshot.json';
+        var API = 'https://armedconflicts.org/data/';
+        var NS = 'http://www.w3.org/2000/svg';
+        var svg = document.getElementById('conflict-svg');
+        var tip = document.getElementById('map-tooltip');
+
+        function proj(lon, lat) { return [(lon + 180) / 360 * 1000, (90 - lat) / 180 * 520]; }
+        function colorOf(i) { return i === 'High' ? '#c0392b' : i === 'Medium' ? '#e67e22' : '#d4ac0d'; }
+        function badgeCls(i) { return i === 'High' ? 'high' : i === 'Medium' ? 'medium' : 'elevated'; }
+
+        function drawGrid() {
+            var g = document.getElementById('grid-layer');
+            if (!g) return;
+            for (var lon = -150; lon <= 150; lon += 30) {
+                var x = proj(lon, 0)[0];
+                var ln = document.createElementNS(NS, 'line');
+                ln.setAttribute('x1', x); ln.setAttribute('y1', 0); ln.setAttribute('x2', x); ln.setAttribute('y2', 520);
+                ln.setAttribute('class', 'grid-line'); g.appendChild(ln);
+            }
+            for (var lat = -60; lat <= 60; lat += 30) {
+                var y = proj(0, lat)[1];
+                var lt = document.createElementNS(NS, 'line');
+                lt.setAttribute('x1', 0); lt.setAttribute('y1', y); lt.setAttribute('x2', 1000); lt.setAttribute('y2', y);
+                lt.setAttribute('class', 'grid-line'); g.appendChild(lt);
+            }
+        }
+
+        function showTip(c, evt) {
+            if (!tip) return;
+            tip.innerHTML = '<b></b><span></span>';
+            tip.querySelector('b').textContent = c.title;
+            tip.querySelector('span').textContent = [c.region, c.type, c.status, c.since ? ('Since ' + c.since) : ''].filter(Boolean).join(' · ');
+            tip.hidden = false;
+            var wrap = tip.parentElement.getBoundingClientRect();
+            var x = evt.clientX - wrap.left, y = evt.clientY - wrap.top;
+            tip.style.left = Math.min(x + 14, wrap.width - 250) + 'px';
+            tip.style.top = (y - 10) + 'px';
+        }
+        function hideTip() { if (tip) tip.hidden = true; }
+
+        function render(list) {
+            var pts = document.getElementById('points-layer');
+            var listEl = document.getElementById('conflict-list');
+            if (!pts || !listEl) return;
+            pts.innerHTML = ''; listEl.innerHTML = '';
+            (list || []).forEach(function (c) {
+                if (c.lat == null || c.lon == null) return;
+                var xy = proj(c.lon, c.lat);
+                var age = 2026 - parseInt(c.since, 10); if (isNaN(age)) age = 0;
+                var haloR = 7 + Math.min(Math.max(age, 0), 20) * 0.55;
+                var g = document.createElementNS(NS, 'g');
+                g.setAttribute('class', 'map-point');
+                var halo = document.createElementNS(NS, 'circle');
+                halo.setAttribute('class', 'halo'); halo.setAttribute('cx', xy[0]); halo.setAttribute('cy', xy[1]);
+                halo.setAttribute('r', haloR); halo.setAttribute('fill', colorOf(c.intensity));
+                var dot = document.createElementNS(NS, 'circle');
+                dot.setAttribute('class', 'dot'); dot.setAttribute('cx', xy[0]); dot.setAttribute('cy', xy[1]);
+                dot.setAttribute('r', c.intensity === 'High' ? 7 : 5.5); dot.setAttribute('fill', colorOf(c.intensity));
+                g.appendChild(halo); g.appendChild(dot);
+                g.addEventListener('mouseenter', function (e) { showTip(c, e); });
+                g.addEventListener('mousemove', function (e) { showTip(c, e); });
+                g.addEventListener('mouseleave', hideTip);
+                pts.appendChild(g);
+
+                var item = document.createElement('div'); item.className = 'conflict-item';
+                var h3 = document.createElement('h3'); h3.textContent = c.title; item.appendChild(h3);
+                var meta = document.createElement('div'); meta.className = 'meta';
+                meta.innerHTML = '<span class="badge ' + badgeCls(c.intensity) + '"></span>';
+                meta.querySelector('.badge').textContent = c.intensity || '—';
+                var line = [c.region, c.type, c.since ? ('Since ' + c.since) : ''].filter(Boolean).join(' · ');
+                meta.appendChild(document.createTextNode(line));
+                item.appendChild(meta);
+                if (c.url) {
+                    var a = document.createElement('a'); a.className = 'src-link'; a.href = c.url;
+                    a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = '来源详情 ↗';
+                    item.appendChild(a);
+                }
+                listEl.appendChild(item);
+            });
+        }
+
+        drawGrid();
+        // 首屏使用本地快照兜底
+        fetch(SNAP).then(function (r) { return r.json(); })
+            .then(function (d) { render(d.conflicts); })
+            .catch(function () {});
+        // 后台静默拉取开放名册刷新
+        fetch(API + 'index.json').then(function (r) { return r.json(); })
+            .then(function (idx) {
+                return Promise.all(idx.records.map(function (rec) {
+                    return fetch(API + rec.slug + '.json').then(function (x) { return x.json(); });
+                }));
+            })
+            .then(function (fresh) {
+                render(fresh.map(function (d) {
+                    var l = (d.locations || [{}])[0];
+                    return { id: d.id, title: d.title, slug: d.slug, region: d.region, type: d.type,
+                        status: d.status, intensity: d.intensity, since: d.tracked_since,
+                        lat: l.lat, lon: l.lon, url: d.url };
+                }));
+            })
+            .catch(function () {});
     })();
     </script>
     <script src="i18n.js"></script>
