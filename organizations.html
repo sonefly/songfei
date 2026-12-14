@@ -6,7 +6,7 @@
     <meta name="description" content="共护世界和平站点的国际板块：介绍联合国、红十字国际委员会、联合国儿童基金会、难民署、无国界医生等国际和平与人道组织，汇总世界和平纪念日、多语言和平词汇与国际和平格言。">
     <meta name="keywords" content="国际组织,联合国,红十字国际委员会,UNICEF,UNHCR,WHO,无国界医生,和平纪念日,国际和平日,多语言和平,Peace For All">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#2d7dcf">
+    <meta name="theme-color" content="#0b3d5c">
     <link rel="canonical" href="https://www.xiangshanforum.com/organizations.html">
     <meta property="og:title" content="国际组织与和平日 · 共护世界和平 Peace For All">
     <meta property="og:description" content="国际和平与人道组织、世界和平纪念日、多语言和平词汇与国际和平格言。">
@@ -14,316 +14,333 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.xiangshanforum.com/organizations.html">
     <meta name="twitter:card" content="summary">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%232d7dcf'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%230b3d5c'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
     <title>国际组织与和平日 · 共护世界和平 | 全球民间和平宣传站</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif; }
+        :root{
+            --bg:#f5f8fb; --surface:#ffffff; --surface-2:#eef4f8; --ink:#1d2b38; --soft:#566777; --line:#e1ebf1;
+            --navy:#0b3d5c; --navy-2:#13537d; --accent:#1286c4; --accent-2:#18a3d6; --amber:#e8a33d;
+            --radius:16px; --shadow:0 10px 30px rgba(11,61,92,.10);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Arial, sans-serif; }
         html { scroll-behavior: smooth; }
-        body { background: linear-gradient(135deg, #e6f4ff, #f0f9ff); min-height: 100vh; padding: 0 16px 60px; color: #222; line-height: 1.75; }
-        .container { max-width: 1000px; margin: 0 auto; text-align: center; }
+        body { background: var(--bg); min-height: 100vh; color: var(--ink); line-height: 1.75; }
+        .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+        a { color: var(--accent); }
 
-        .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid #dbeafe; }
-        .topnav-inner { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: center; padding: 12px 16px; }
-        .topnav a { color: #245b99; text-decoration: none; font-size: 15px; padding: 4px 6px; border-radius: 6px; transition: background .2s, color .2s; }
-        .topnav a:hover { background: #edf6ff; color: #1a4b8c; }
-        .topnav a.active { background: #2d7dcf; color: #fff; }
+        .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+        .topnav-inner { max-width: 1080px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; padding: 14px 24px; }
+        .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; font-weight: 700; font-size: 18px; letter-spacing: .5px; }
+        .brand svg { width: 28px; height: 28px; }
+        .nav-links { display: flex; flex-wrap: wrap; gap: 2px 4px; }
+        .nav-links a { color: var(--soft); text-decoration: none; font-size: 15px; padding: 8px 12px; border-radius: 10px; transition: background .2s, color .2s; }
+        .nav-links a:hover { background: var(--surface-2); color: var(--navy); }
+        .nav-links a.active { background: var(--navy); color: #fff; }
 
-        .page-head { padding: 50px 0 26px; }
-        .peace-icon { font-size: 62px; color: #2d7dcf; margin: 0 0 18px; }
-        h1 { font-size: 38px; color: #1a4b8c; margin-bottom: 16px; line-height: 1.3; font-weight: 600; }
-        .sub-title { font-size: 19px; color: #446896; margin-bottom: 18px; letter-spacing: 2px; }
+        .page-head { padding: 56px 0 24px; }
+        .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: 3px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+        h1 { font-size: 38px; color: var(--navy); margin-bottom: 14px; line-height: 1.3; font-weight: 700; }
+        .sub-title { font-size: 18px; color: var(--soft); letter-spacing: 1px; }
 
-        .content-card { background: rgba(255,255,255,0.92); border-radius: 18px; padding: 40px 36px; margin: 30px 0; box-shadow: 0 6px 24px rgba(45,125,207,0.13); text-align: left; }
-        h2 { color: #245b99; margin-bottom: 20px; font-size: 26px; text-align: center; }
-        h3 { color: #2d7dcf; margin: 0 0 10px; font-size: 20px; }
-        .eng-decor { font-size: 17px; color: #7088a8; font-weight: normal; margin-left: 10px; }
-        p { font-size: 17px; line-height: 1.85; color: #333; margin-bottom: 18px; text-align: justify; }
-        .section-lead { text-align: center; color: #557; font-size: 16px; margin-bottom: 26px; }
+        .section { padding: 40px 0 0; }
+        .content-card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 36px 32px; margin: 28px 0; }
+        h2 { color: var(--navy); font-size: 28px; font-weight: 700; margin-bottom: 18px; }
+        h2 .eng-decor { font-size: 16px; color: var(--soft); font-weight: 500; margin-left: 10px; }
+        h3 { color: var(--navy); margin: 0 0 10px; font-size: 20px; }
+        p { font-size: 17px; line-height: 1.85; color: var(--ink); margin-bottom: 18px; }
+        .lead { color: var(--soft); font-size: 17px; max-width: 740px; margin-bottom: 26px; }
 
-        /* 组织卡片 */
         .org-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
-        .org-card { background: #ffffff; border: 1px solid #dbeafe; border-radius: 16px; padding: 26px 22px; transition: transform .2s, box-shadow .2s, border-color .2s; }
-        .org-card:hover { transform: translateY(-4px); box-shadow: 0 10px 26px rgba(45,125,207,0.18); border-color: #2d7dcf; }
-        .org-card .org-en { font-size: 14px; color: #7088a8; margin-bottom: 8px; letter-spacing: .3px; }
-        .org-card p { font-size: 15px; color: #555; margin: 0; text-align: left; }
+        .org-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px 22px; transition: transform .2s, box-shadow .2s, border-color .2s; }
+        .org-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--accent); }
+        .org-card .org-en { font-size: 14px; color: var(--soft); margin-bottom: 8px; letter-spacing: .3px; }
+        .org-card p { font-size: 15px; color: var(--soft); margin: 0; }
         .org-tags { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
-        .org-tags span { display: inline-block; background: #e8f2fe; color: #205999; border-radius: 8px; padding: 3px 12px; font-size: 13px; }
+        .org-tags span { display: inline-block; background: var(--surface-2); color: var(--accent); border-radius: 8px; padding: 3px 12px; font-size: 13px; }
 
-        /* 纪念日 */
         .day-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-        .day-card { background: #f7fbff; border-left: 4px solid #2d7dcf; border-radius: 12px; padding: 22px 20px; text-align: left; }
-        .day-card .day-date { font-size: 18px; font-weight: 600; color: #1a4b8c; margin-bottom: 6px; }
-        .day-card .day-name { font-size: 16px; color: #2d7dcf; margin-bottom: 8px; }
-        .day-card p { font-size: 15px; color: #555; margin: 0; }
+        .day-card { background: var(--surface-2); border-left: 4px solid var(--accent); border-radius: 14px; padding: 22px 20px; }
+        .day-card .day-date { font-size: 18px; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
+        .day-card .day-name { font-size: 16px; color: var(--accent); margin-bottom: 8px; }
+        .day-card p { font-size: 15px; color: var(--soft); margin: 0; }
 
-        /* 多语言 */
         .lang-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 18px; }
-        .lang-chip { background: #ffffff; border: 1px solid #dbeafe; border-radius: 14px; padding: 22px 14px; }
-        .lang-chip .lang-word { font-size: 24px; color: #1a4b8c; font-weight: 600; margin-bottom: 6px; }
-        .lang-chip .lang-name { font-size: 14px; color: #7088a8; }
-        .lang-chip .lang-note { font-size: 13px; color: #8899aa; margin-top: 4px; }
+        .lang-chip { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px 14px; text-align: center; }
+        .lang-chip .lang-word { font-size: 24px; color: var(--navy); font-weight: 600; margin-bottom: 6px; }
+        .lang-chip .lang-name { font-size: 14px; color: var(--soft); }
+        .lang-chip .lang-note { font-size: 13px; color: var(--soft); margin-top: 4px; }
 
-        .quote { background: #f7fbff; border-left: 4px solid #2d7dcf; border-radius: 12px; padding: 22px 20px; margin: 18px 0; }
-        .quote p { font-size: 17px; color: #333; margin: 0; font-style: italic; text-align: center; }
-        .quote .quote-author { font-size: 14px; color: #6b82a3; text-align: right; margin-top: 8px; }
+        .quote { background: var(--surface-2); border-left: 4px solid var(--accent); border-radius: 14px; padding: 22px 20px; margin: 18px 0; }
+        .quote p { font-size: 17px; color: var(--ink); margin: 0; font-style: italic; text-align: center; }
+        .quote .quote-author { font-size: 14px; color: var(--soft); text-align: right; margin-top: 8px; }
 
-        .nav-row { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
-        .btn { display: inline-block; background: #2d7dcf; color: #fff; text-decoration: none; padding: 11px 24px; border-radius: 10px; font-size: 15px; transition: background .2s, transform .2s; }
-        .btn:hover { background: #1a5fa8; transform: translateY(-2px); }
-        .btn.ghost { background: #fff; color: #2d7dcf; border: 1px solid #b9d8f2; }
+        .nav-row { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; }
+        .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 26px; border-radius: 12px; font-size: 15px; font-weight: 600; transition: background .2s, transform .2s; }
+        .btn:hover { background: var(--navy-2); transform: translateY(-2px); color: #fff; }
+        .btn.light { background: var(--surface); color: var(--accent); border: 1px solid var(--line); }
+        .btn.light:hover { background: var(--surface-2); }
 
-        .footer-text { margin-top: 55px; font-size: 15px; color: #666; line-height: 1.7; }
-        .link-style { color: #2d7dcf; word-break: break-all; text-decoration: underline; }
-        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: #f8f9fa; padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,0.12); color: #333; }
+        .site-footer { background: #0b2536; color: rgba(255,255,255,.82); padding: 36px 24px; margin-top: 56px; text-align: center; font-size: 15px; line-height: 1.8; }
+        .site-footer a { color: var(--accent-2); }
+        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.12); color: var(--ink); }
 
         @media (prefers-color-scheme: dark) {
-            body { background: linear-gradient(135deg, #0f1c2b, #142436); color: #eee; }
-            .topnav { background: rgba(20,36,54,0.92); border-bottom-color: #243b55; }
-            .topnav a { color: #b9d6f2; }
-            .topnav a:hover { background: #1c3048; color: #fff; }
-            .topnav a.active { background: #2d7dcf; color: #fff; }
-            .content-card, .org-card, .lang-chip { background: rgba(30, 48, 70, 0.92); }
-            p, .org-card p, .day-card p, .quote p { color: #e6e6e6; }
-            .day-card, .quote { background: #1c3048; }
-            .org-tags span { background: #1c3048; color: #b9d6f2; }
-            .section-lead { color: #b9cbe0; }
-            #busuanzi_container_site_pv { background: #21303f; color: #ddd; }
+            :root{ --bg:#0c1822; --surface:#152633; --surface-2:#1d3342; --ink:#e7eef3; --soft:#a9bdcb; --line:#243947; --navy:#9fcbe6; --navy-2:#bcdcef; --accent:#4db6e6; --accent-2:#6fc6ec; --shadow:0 10px 30px rgba(0,0,0,.35); }
+            .topnav { background: rgba(12,24,34,.92); border-bottom-color: var(--line); }
+            .nav-links a { color: var(--soft); }
+            .nav-links a:hover { background: var(--surface-2); color: var(--ink); }
+            .nav-links a.active { background: var(--navy); color: #0b2536; }
+            #busuanzi_container_site_pv { background: var(--surface); color: var(--ink); }
         }
         @media (max-width: 640px) {
             h1 { font-size: 28px; }
-            .peace-icon { font-size: 52px; }
-            .content-card { padding: 28px 20px; }
-            .topnav-inner { gap: 2px 12px; }
-            .topnav a { font-size: 14px; }
+            .content-card { padding: 26px 20px; }
+            .topnav-inner { justify-content: center; }
+            .nav-links { justify-content: center; }
+            .nav-links a { font-size: 14px; padding: 7px 10px; }
         }
     </style>
 </head>
 <body>
     <nav class="topnav" aria-label="站点导航">
         <div class="topnav-inner">
-            <a href="index.html">主页</a>
-            <a href="vision.html">和平愿景</a>
-            <a href="initiatives.html">和平倡议</a>
-            <a href="gallery.html">和平影像</a>
-            <a href="news.html">资讯订阅</a>
-            <a href="appeal.html">和平心声</a>
-            <a href="organizations.html" class="active">国际组织</a>
-            <a href="about.html">关于我们</a>
+            <a class="brand" href="index.html">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#0b3d5c"/><path d="M50 18v64M18 50h64M28 28l44 44M72 28L28 72" stroke="white" stroke-width="7" stroke-linecap="round"/></svg>
+                共护世界和平
+            </a>
+            <div class="nav-links">
+                <a href="index.html">主页</a>
+                <a href="vision.html">和平愿景</a>
+                <a href="initiatives.html">和平倡议</a>
+                <a href="gallery.html">和平影像</a>
+                <a href="news.html">和平资讯</a>
+                <a href="appeal.html">和平心声</a>
+                <a href="organizations.html" class="active">国际组织</a>
+                <a href="about.html">关于我们</a>
+            </div>
         </div>
     </nav>
 
     <div class="container">
         <header class="page-head">
-            <div class="peace-icon" aria-hidden="true">🌍</div>
+            <div class="eyebrow">Global Organizations & Peace Days</div>
             <h1>国际组织与和平日</h1>
-            <div class="sub-title">Global Organizations & Peace Days · 跨越国界的人道协作</div>
+            <div class="sub-title">跨越国界的人道协作</div>
         </header>
 
-        <!-- 国际和平与人道组织 -->
-        <section class="content-card">
-            <h2>国际和平与人道组织 <span class="eng-decor">Global Organizations</span></h2>
-            <p class="section-lead">在冲突、灾害与苦难面前，一批跨越国界的国际组织持续提供救援、保护与协作。以下机构按其公开宗旨整理，供了解人道工作的国际脉络。</p>
-            <div class="org-grid">
-                <div class="org-card">
-                    <h3>联合国</h3>
-                    <div class="org-en">United Nations (UN)</div>
-                    <p>由主权国家组成的政府间国际组织，致力于维护国际和平与安全、调解争端、推动国际合作与发展，保障基本人权。</p>
-                    <div class="org-tags"><span>和平安全</span><span>多边外交</span><span>发展与人权</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>红十字国际委员会</h3>
-                    <div class="org-en">International Committee of the Red Cross (ICRC)</div>
-                    <p>在武装冲突中保持中立的人道机构，保护受难平民与战俘的生命尊严，开展战地医疗、探视被俘人员并推动遵守国际人道法。</p>
-                    <div class="org-tags"><span>冲突救援</span><span>战俘保护</span><span>人道法</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>红十字会与红新月会国际联合会</h3>
-                    <div class="org-en">International Federation of Red Cross and Red Crescent Societies (IFRC)</div>
-                    <p>协调各国红会网络，在灾荒、疫病、冲突与人道危机中组织救援，支持社区防灾、复原与弱势群体照护。</p>
-                    <div class="org-tags"><span>灾害响应</span><span>社区复原</span><span>基层援助</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>联合国儿童基金会</h3>
-                    <div class="org-en">UN Children's Fund (UNICEF)</div>
-                    <p>关注全球儿童的权利、健康、教育与保护，尤其援助受战争、流离与贫困影响的儿童，推动儿童获得安全成长的环境。</p>
-                    <div class="org-tags"><span>儿童保护</span><span>健康与教育</span><span>战乱儿童</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>联合国难民署</h3>
-                    <div class="org-en">UN High Commissioner for Refugees (UNHCR)</div>
-                    <p>保护难民与被迫流离失所者，推动庇护、安置与重返家园，协助受灾民众重建生活，呼吁国际社会分担安置责任。</p>
-                    <div class="org-tags"><span>难民保护</span><span>流离安置</span><span>跨国庇护</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>世界卫生组织</h3>
-                    <div class="org-en">World Health Organization (WHO)</div>
-                    <p>主导全球公共卫生协调，应对传染病、疫苗可预防疾病与健康危机，推动各国改善医疗条件与民众健康水平。</p>
-                    <div class="org-tags"><span>公共卫生</span><span>疫病应对</span><span>医疗协调</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>无国界医生</h3>
-                    <div class="org-en">Médecins Sans Frontières (MSF)</div>
-                    <p>向战乱、灾难与医疗资源匮乏地区派遣国际医疗队伍，提供独立、中立的人道救治，并在现场记录被忽视的人道困境。</p>
-                    <div class="org-tags"><span>战地医疗</span><span>人道救援</span><span>独立行动</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>国际特赦组织</h3>
-                    <div class="org-en">Amnesty International</div>
-                    <p>通过公开调查、记录与公众呼吁，推动人权保护，反对酷刑、歧视、任意拘留与基于身份的迫害，维护人的尊严。</p>
-                    <div class="org-tags"><span>人权保护</span><span>反酷刑歧视</span><span>公开呼吁</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>联合国开发计划署</h3>
-                    <div class="org-en">UN Development Programme (UNDP)</div>
-                    <p>协助各国消除贫困、推动可持续发展与社区韧性建设，支持在发展稳固的基础上让和平得以扎根延续。</p>
-                    <div class="org-tags"><span>减贫发展</span><span>韧性建设</span><span>可持续目标</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>联合国教科文组织</h3>
-                    <div class="org-en">UN Educational, Scientific and Cultural Organization (UNESCO)</div>
-                    <p>推动教育、科学与文化领域的国际合作，倡导宽容、文化多样性与和平文化，以理解与对话弥合隔阂。</p>
-                    <div class="org-tags"><span>教育文化</span><span>文化多样</span><span>和平文化</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>国际劳工组织</h3>
-                    <div class="org-en">International Labour Organization (ILO)</div>
-                    <p>促进体面劳动、社会保障与同工同酬，推动经济与社会公平，以机会平等减少不稳定与对立的土壤。</p>
-                    <div class="org-tags"><span>体面劳动</span><span>社会保障</span><span>社会公平</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>联合国妇女署</h3>
-                    <div class="org-en">UN Women</div>
-                    <p>推动性别平等与妇女赋权，主张女性充分参与社会与公共事务；女性的力量被尊重，是和平与发展的重要组成部分。</p>
-                    <div class="org-tags"><span>性别平等</span><span>妇女赋权</span><span>参与治理</span></div>
-                </div>
-                <div class="org-card">
-                    <h3>救助儿童会</h3>
-                    <div class="org-en">Save the Children</div>
-                    <p>在冲突、灾害与贫困中保护儿童权利，提供健康、教育与保护援助，关注最弱势、最年幼群体的处境。</p>
-                    <div class="org-tags"><span>儿童保护</span><span>健康教育</span><span>弱势援助</span></div>
-                </div>
-            </div>
-        </section>
-
-        <!-- 世界和平与人道纪念日 -->
-        <section class="content-card">
-            <h2>和平与人道纪念日 <span class="eng-decor">Days of Peace & Humanity</span></h2>
-            <p class="section-lead">这些由国际社会设立的日子，提醒人们铭记受害者、关注弱势人群，持续为理解、平等与安宁而努力。</p>
-            <div class="day-grid">
-                <div class="day-card">
-                    <div class="day-date">3 月 21 日</div>
-                    <div class="day-name">国际消除种族歧视日</div>
-                    <p>纪念反对种族隔离与种族歧视的抗争，呼吁消除基于肤色、民族与出身的偏见与不公。</p>
-                </div>
-                <div class="day-card">
-                    <div class="day-date">6 月 20 日</div>
-                    <div class="day-name">世界难民日</div>
-                    <p>致敬被迫离开故土的难民与流离失所者，关注他们的尊严、庇护权利与重建生活的机会。</p>
-                </div>
-                <div class="day-card">
-                    <div class="day-date">8 月 19 日</div>
-                    <div class="day-name">国际人道主义日</div>
-                    <p>缅怀在人道救援中付出奉献的人员，表彰在冲突与灾害中守护生命、援助弱者的善意行动。</p>
-                </div>
-                <div class="day-card">
-                    <div class="day-date">9 月 21 日</div>
-                    <div class="day-name">国际和平日</div>
-                    <p>联合国确立的全球和平日，呼吁各方停火止战、摒弃暴力，在对话与理解中守护安宁与发展。</p>
-                </div>
-                <div class="day-card">
-                    <div class="day-date">10 月 11 日</div>
-                    <div class="day-name">国际女童日</div>
-                    <p>关注女童的受教育、健康与安全权利，反对对女童的歧视与伤害，让女孩拥有平等成长的未来。</p>
-                </div>
-                <div class="day-card">
-                    <div class="day-date">10 月 24 日</div>
-                    <div class="day-name">联合国日</div>
-                    <p>纪念联合国宪章生效，回顾国际合作、和平解决争端与共同发展的历程，展望多边协作的未来。</p>
-                </div>
-                <div class="day-card">
-                    <div class="day-date">10 月 17 日</div>
-                    <div class="day-name">国际消除贫困日</div>
-                    <p>关注极端贫困与匮乏对人的尊严和社会安定的侵蚀，呼吁全球共同缩小发展差距，不让任何人掉队。</p>
-                </div>
-                <div class="day-card">
-                    <div class="day-date">11 月 16 日</div>
-                    <div class="day-name">国际宽容日</div>
-                    <p>倡导对文化、观念与生活方式多样性的尊重与接纳，以宽容取代偏见、排斥与对立。</p>
-                </div>
-                <div class="day-card">
-                    <div class="day-date">11 月 20 日</div>
-                    <div class="day-name">世界儿童日</div>
-                    <p>纪念《儿童权利公约》通过，倾听儿童心声，保障儿童在健康、教育与安全中成长的各项权利。</p>
+        <section class="section">
+            <div class="content-card">
+                <div class="eyebrow">Global Organizations</div>
+                <h2>国际和平与人道组织</h2>
+                <p class="lead">在冲突、灾害与苦难面前，一批跨越国界的国际组织持续提供救援、保护与协作。以下机构按其公开宗旨整理，供了解人道工作的国际脉络。</p>
+                <div class="org-grid">
+                    <div class="org-card">
+                        <h3>联合国</h3>
+                        <div class="org-en">United Nations (UN)</div>
+                        <p>由主权国家组成的政府间国际组织，致力于维护国际和平与安全、调解争端、推动国际合作与发展，保障基本人权。</p>
+                        <div class="org-tags"><span>和平安全</span><span>多边外交</span><span>发展与人权</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>红十字国际委员会</h3>
+                        <div class="org-en">International Committee of the Red Cross (ICRC)</div>
+                        <p>在武装冲突中保持中立的人道机构，保护受难平民与战俘的生命尊严，开展战地医疗、探视被俘人员并推动遵守国际人道法。</p>
+                        <div class="org-tags"><span>冲突救援</span><span>战俘保护</span><span>人道法</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>红十字会与红新月会国际联合会</h3>
+                        <div class="org-en">International Federation of Red Cross and Red Crescent Societies (IFRC)</div>
+                        <p>协调各国红会网络，在灾荒、疫病、冲突与人道危机中组织救援，支持社区防灾、复原与弱势群体照护。</p>
+                        <div class="org-tags"><span>灾害响应</span><span>社区复原</span><span>基层援助</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>联合国儿童基金会</h3>
+                        <div class="org-en">UN Children's Fund (UNICEF)</div>
+                        <p>关注全球儿童的权利、健康、教育与保护，尤其援助受战争、流离与贫困影响的儿童，推动儿童获得安全成长的环境。</p>
+                        <div class="org-tags"><span>儿童保护</span><span>健康与教育</span><span>战乱儿童</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>联合国难民署</h3>
+                        <div class="org-en">UN High Commissioner for Refugees (UNHCR)</div>
+                        <p>保护难民与被迫流离失所者，推动庇护、安置与重返家园，协助受灾民众重建生活，呼吁国际社会分担安置责任。</p>
+                        <div class="org-tags"><span>难民保护</span><span>流离安置</span><span>跨国庇护</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>世界卫生组织</h3>
+                        <div class="org-en">World Health Organization (WHO)</div>
+                        <p>主导全球公共卫生协调，应对传染病、疫苗可预防疾病与健康危机，推动各国改善医疗条件与民众健康水平。</p>
+                        <div class="org-tags"><span>公共卫生</span><span>疫病应对</span><span>医疗协调</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>无国界医生</h3>
+                        <div class="org-en">Médecins Sans Frontières (MSF)</div>
+                        <p>向战乱、灾难与医疗资源匮乏地区派遣国际医疗队伍，提供独立、中立的人道救治，并在现场记录被忽视的人道困境。</p>
+                        <div class="org-tags"><span>战地医疗</span><span>人道救援</span><span>独立行动</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>国际特赦组织</h3>
+                        <div class="org-en">Amnesty International</div>
+                        <p>通过公开调查、记录与公众呼吁，推动人权保护，反对酷刑、歧视、任意拘留与基于身份的迫害，维护人的尊严。</p>
+                        <div class="org-tags"><span>人权保护</span><span>反酷刑歧视</span><span>公开呼吁</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>联合国开发计划署</h3>
+                        <div class="org-en">UN Development Programme (UNDP)</div>
+                        <p>协助各国消除贫困、推动可持续发展与社区韧性建设，支持在发展稳固的基础上让和平得以扎根延续。</p>
+                        <div class="org-tags"><span>减贫发展</span><span>韧性建设</span><span>可持续目标</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>联合国教科文组织</h3>
+                        <div class="org-en">UN Educational, Scientific and Cultural Organization (UNESCO)</div>
+                        <p>推动教育、科学与文化领域的国际合作，倡导宽容、文化多样性与和平文化，以理解与对话弥合隔阂。</p>
+                        <div class="org-tags"><span>教育文化</span><span>文化多样</span><span>和平文化</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>国际劳工组织</h3>
+                        <div class="org-en">International Labour Organization (ILO)</div>
+                        <p>促进体面劳动、社会保障与同工同酬，推动经济与社会公平，以机会平等减少不稳定与对立的土壤。</p>
+                        <div class="org-tags"><span>体面劳动</span><span>社会保障</span><span>社会公平</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>联合国妇女署</h3>
+                        <div class="org-en">UN Women</div>
+                        <p>推动性别平等与妇女赋权，主张女性充分参与社会与公共事务；女性的力量被尊重，是和平与发展的重要组成部分。</p>
+                        <div class="org-tags"><span>性别平等</span><span>妇女赋权</span><span>参与治理</span></div>
+                    </div>
+                    <div class="org-card">
+                        <h3>救助儿童会</h3>
+                        <div class="org-en">Save the Children</div>
+                        <p>在冲突、灾害与贫困中保护儿童权利，提供健康、教育与保护援助，关注最弱势、最年幼群体的处境。</p>
+                        <div class="org-tags"><span>儿童保护</span><span>健康教育</span><span>弱势援助</span></div>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- 多语言的和平 -->
-        <section class="content-card">
-            <h2>多种语言说“和平” <span class="eng-decor">Peace in Many Languages</span></h2>
-            <p class="section-lead">“和平”在不同语言中有不同的写法，却指向同一份安宁的心愿。理解彼此的语言，是跨越隔阂的第一步。</p>
-            <div class="lang-grid">
-                <div class="lang-chip"><div class="lang-word">和平</div><div class="lang-name">中文 · Chinese</div><div class="lang-note">Héipíng</div></div>
-                <div class="lang-chip"><div class="lang-word">Peace</div><div class="lang-name">英文 · English</div><div class="lang-note"> /piːs/</div></div>
-                <div class="lang-chip"><div class="lang-word">Paix</div><div class="lang-name">法语 · French</div><div class="lang-note"> /pɛ/</div></div>
-                <div class="lang-chip"><div class="lang-word">Paz</div><div class="lang-name">西班牙语 · Spanish</div><div class="lang-note"> /paθ/</div></div>
-                <div class="lang-chip"><div class="lang-word">Frieden</div><div class="lang-name">德语 · German</div><div class="lang-note"> /ˈfriːdn̩/</div></div>
-                <div class="lang-chip"><div class="lang-word">Мир</div><div class="lang-name">俄语 · Russian</div><div class="lang-note"> Mir</div></div>
-                <div class="lang-chip"><div class="lang-word">平和</div><div class="lang-name">日语 · Japanese</div><div class="lang-note"> Heiwa</div></div>
-                <div class="lang-chip"><div class="lang-word">평화</div><div class="lang-name">韩语 · Korean</div><div class="lang-note"> Pyeonghwa</div></div>
-                <div class="lang-chip"><div class="lang-word">سلام</div><div class="lang-name">阿拉伯语 · Arabic</div><div class="lang-note"> Salām · 安宁</div></div>
-                <div class="lang-chip"><div class="lang-word">Amani</div><div class="lang-name">斯瓦希里语 · Swahili</div><div class="lang-note">East Africa</div></div>
-                <div class="lang-chip"><div class="lang-word">शांति</div><div class="lang-name">印地语 · Hindi</div><div class="lang-note"> Shānti</div></div>
-                <div class="lang-chip"><div class="lang-word">Paz</div><div class="lang-name">葡萄牙语 · Portuguese</div><div class="lang-note"> Portugal / Brasil</div></div>
-                <div class="lang-chip"><div class="lang-word">Pace</div><div class="lang-name">意大利语 · Italian</div><div class="lang-note"> /ˈpatʃe/</div></div>
-                <div class="lang-chip"><div class="lang-word">Damai</div><div class="lang-name">印尼语 · Indonesian</div><div class="lang-note"> Southeast Asia</div></div>
-                <div class="lang-chip"><div class="lang-word">Barış</div><div class="lang-name">土耳其语 · Turkish</div><div class="lang-note"> Barış</div></div>
-                <div class="lang-chip"><div class="lang-word">Hòa bình</div><div class="lang-name">越南语 · Vietnamese</div><div class="lang-note"> Đông Nam Á</div></div>
+        <section class="section">
+            <div class="content-card">
+                <div class="eyebrow">Days of Peace & Humanity</div>
+                <h2>和平与人道纪念日</h2>
+                <p class="lead">这些由国际社会设立的日子，提醒人们铭记受害者、关注弱势人群，持续为理解、平等与安宁而努力。</p>
+                <div class="day-grid">
+                    <div class="day-card">
+                        <div class="day-date">3 月 21 日</div>
+                        <div class="day-name">国际消除种族歧视日</div>
+                        <p>纪念反对种族隔离与种族歧视的抗争，呼吁消除基于肤色、民族与出身的偏见与不公。</p>
+                    </div>
+                    <div class="day-card">
+                        <div class="day-date">6 月 20 日</div>
+                        <div class="day-name">世界难民日</div>
+                        <p>致敬被迫离开故土的难民与流离失所者，关注他们的尊严、庇护权利与重建生活的机会。</p>
+                    </div>
+                    <div class="day-card">
+                        <div class="day-date">8 月 19 日</div>
+                        <div class="day-name">国际人道主义日</div>
+                        <p>缅怀在人道救援中付出奉献的人员，表彰在冲突与灾害中守护生命、援助弱者的善意行动。</p>
+                    </div>
+                    <div class="day-card">
+                        <div class="day-date">9 月 21 日</div>
+                        <div class="day-name">国际和平日</div>
+                        <p>联合国确立的全球和平日，呼吁各方停火止战、摒弃暴力，在对话与理解中守护安宁与发展。</p>
+                    </div>
+                    <div class="day-card">
+                        <div class="day-date">10 月 11 日</div>
+                        <div class="day-name">国际女童日</div>
+                        <p>关注女童的受教育、健康与安全权利，反对对女童的歧视与伤害，让女孩拥有平等成长的未来。</p>
+                    </div>
+                    <div class="day-card">
+                        <div class="day-date">10 月 24 日</div>
+                        <div class="day-name">联合国日</div>
+                        <p>纪念联合国宪章生效，回顾国际合作、和平解决争端与共同发展的历程，展望多边协作的未来。</p>
+                    </div>
+                    <div class="day-card">
+                        <div class="day-date">10 月 17 日</div>
+                        <div class="day-name">国际消除贫困日</div>
+                        <p>关注极端贫困与匮乏对人的尊严和社会安定的侵蚀，呼吁全球共同缩小发展差距，不让任何人掉队。</p>
+                    </div>
+                    <div class="day-card">
+                        <div class="day-date">11 月 16 日</div>
+                        <div class="day-name">国际宽容日</div>
+                        <p>倡导对文化、观念与生活方式多样性的尊重与接纳，以宽容取代偏见、排斥与对立。</p>
+                    </div>
+                    <div class="day-card">
+                        <div class="day-date">11 月 20 日</div>
+                        <div class="day-name">世界儿童日</div>
+                        <p>纪念《儿童权利公约》通过，倾听儿童心声，保障儿童在健康、教育与安全中成长的各项权利。</p>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- 国际和平格言 -->
-        <section class="content-card">
-            <h2>国际和平格言 <span class="eng-decor">Voices on Peace</span></h2>
-            <div class="quote">
-                <p>“黑暗不能驱散黑暗，唯有光明可以；仇恨不能消除仇恨，唯有爱可以。”</p>
-                <div class="quote-author">— 马丁·路德·金箴言 · Darkness cannot drive out darkness; only light can do that.</div>
-            </div>
-            <div class="quote">
-                <p>“教育是我们用来改变世界的最有力的武器。”</p>
-                <div class="quote-author">— 曼德拉箴言 · Education is the most powerful weapon to change the world.</div>
-            </div>
-            <div class="quote">
-                <p>“微笑是和平的起点，它先在人与人之间传递善意。”</p>
-                <div class="quote-author">— 特蕾莎修女箴言 · Peace begins with a smile.</div>
-            </div>
-            <div class="quote">
-                <p>“和平不能靠武力维持，只能通过理解来实现。”</p>
-                <div class="quote-author">— 和平箴言 · Peace cannot be kept by force; it can only be achieved by understanding.</div>
-            </div>
-            <div class="quote">
-                <p>“想象所有人都和平地生活在一起，共享这同一个世界。”</p>
-                <div class="quote-author">— 约翰·列侬《想象》 · Imagine all the people living life in peace.</div>
-            </div>
-            <div class="quote">
-                <p>“和平的建立需要许多人共同努力，而破坏它，有时只需少数人的一次冲动。”</p>
-                <div class="quote-author">— 和平箴言</div>
-            </div>
-            <div class="quote">
-                <p>“当不同国家的人在彼此身上看到共同的人性，和平才有真正坚实的基础。”</p>
-                <div class="quote-author">— 和平箴言</div>
-            </div>
-            <div class="nav-row">
-                <a class="btn" href="appeal.html">聆听和平心声</a>
-                <a class="btn ghost" href="index.html">返回主页</a>
+        <section class="section">
+            <div class="content-card">
+                <div class="eyebrow">Peace in Many Languages</div>
+                <h2>多种语言说“和平”</h2>
+                <p class="lead">“和平”在不同语言中有不同的写法，却指向同一份安宁的心愿。理解彼此的语言，是跨越隔阂的第一步。</p>
+                <div class="lang-grid">
+                    <div class="lang-chip"><div class="lang-word">和平</div><div class="lang-name">中文 · Chinese</div><div class="lang-note">Héipíng</div></div>
+                    <div class="lang-chip"><div class="lang-word">Peace</div><div class="lang-name">英文 · English</div><div class="lang-note"> /piːs/</div></div>
+                    <div class="lang-chip"><div class="lang-word">Paix</div><div class="lang-name">法语 · French</div><div class="lang-note"> /pɛ/</div></div>
+                    <div class="lang-chip"><div class="lang-word">Paz</div><div class="lang-name">西班牙语 · Spanish</div><div class="lang-note"> /paθ/</div></div>
+                    <div class="lang-chip"><div class="lang-word">Frieden</div><div class="lang-name">德语 · German</div><div class="lang-note"> /ˈfriːdn̩/</div></div>
+                    <div class="lang-chip"><div class="lang-word">Мир</div><div class="lang-name">俄语 · Russian</div><div class="lang-note"> Mir</div></div>
+                    <div class="lang-chip"><div class="lang-word">平和</div><div class="lang-name">日语 · Japanese</div><div class="lang-note"> Heiwa</div></div>
+                    <div class="lang-chip"><div class="lang-word">평화</div><div class="lang-name">韩语 · Korean</div><div class="lang-note"> Pyeonghwa</div></div>
+                    <div class="lang-chip"><div class="lang-word">سلام</div><div class="lang-name">阿拉伯语 · Arabic</div><div class="lang-note"> Salām · 安宁</div></div>
+                    <div class="lang-chip"><div class="lang-word">Amani</div><div class="lang-name">斯瓦希里语 · Swahili</div><div class="lang-note">East Africa</div></div>
+                    <div class="lang-chip"><div class="lang-word">शांति</div><div class="lang-name">印地语 · Hindi</div><div class="lang-note"> Shānti</div></div>
+                    <div class="lang-chip"><div class="lang-word">Paz</div><div class="lang-name">葡萄牙语 · Portuguese</div><div class="lang-note"> Portugal / Brasil</div></div>
+                    <div class="lang-chip"><div class="lang-word">Pace</div><div class="lang-name">意大利语 · Italian</div><div class="lang-note"> /ˈpatʃe/</div></div>
+                    <div class="lang-chip"><div class="lang-word">Damai</div><div class="lang-name">印尼语 · Indonesian</div><div class="lang-note"> Southeast Asia</div></div>
+                    <div class="lang-chip"><div class="lang-word">Barış</div><div class="lang-name">土耳其语 · Turkish</div><div class="lang-note"> Barış</div></div>
+                    <div class="lang-chip"><div class="lang-word">Hòa bình</div><div class="lang-name">越南语 · Vietnamese</div><div class="lang-note"> Đông Nam Á</div></div>
+                </div>
             </div>
         </section>
 
-        <footer class="footer-text">
-            © 共护世界和平 Peace For All 全球民间和平宣传站<br>
-            <a class="link-style" href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
-        </footer>
+        <section class="section">
+            <div class="content-card">
+                <div class="eyebrow">Voices on Peace</div>
+                <h2>国际和平格言</h2>
+                <div class="quote">
+                    <p>“黑暗不能驱散黑暗，唯有光明可以；仇恨不能消除仇恨，唯有爱可以。”</p>
+                    <div class="quote-author">— 马丁·路德·金箴言 · Darkness cannot drive out darkness; only light can do that.</div>
+                </div>
+                <div class="quote">
+                    <p>“教育是我们用来改变世界的最有力的武器。”</p>
+                    <div class="quote-author">— 曼德拉箴言 · Education is the most powerful weapon to change the world.</div>
+                </div>
+                <div class="quote">
+                    <p>“微笑是和平的起点，它先在人与人之间传递善意。”</p>
+                    <div class="quote-author">— 特蕾莎修女箴言 · Peace begins with a smile.</div>
+                </div>
+                <div class="quote">
+                    <p>“和平不能靠武力维持，只能通过理解来实现。”</p>
+                    <div class="quote-author">— 和平箴言 · Peace cannot be kept by force; it can only be achieved by understanding.</div>
+                </div>
+                <div class="quote">
+                    <p>“想象所有人都和平地生活在一起，共享这同一个世界。”</p>
+                    <div class="quote-author">— 约翰·列侬《想象》 · Imagine all the people living life in peace.</div>
+                </div>
+                <div class="quote">
+                    <p>“和平的建立需要许多人共同努力，而破坏它，有时只需少数人的一次冲动。”</p>
+                    <div class="quote-author">— 和平箴言</div>
+                </div>
+                <div class="quote">
+                    <p>“当不同国家的人在彼此身上看到共同的人性，和平才有真正坚实的基础。”</p>
+                    <div class="quote-author">— 和平箴言</div>
+                </div>
+                <div class="nav-row">
+                    <a class="btn" href="appeal.html">聆听和平心声</a>
+                    <a class="btn light" href="index.html">返回主页</a>
+                </div>
+            </div>
+        </section>
     </div>
+
+    <footer class="site-footer">
+        © 共护世界和平 Peace For All 全球民间和平宣传站<br>
+        <a href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+    </footer>
 
     <div id="busuanzi_container_site_pv">
         总访问量：<span id="busuanzi_value_site_pv"></span> 次 &nbsp;|&nbsp; 独立访客：<span id="busuanzi_value_site_uv"></span> 人
