@@ -15,7 +15,7 @@
     <meta property="og:url" content="https://www.xiangshanforum.com/gallery.html">
     <meta name="twitter:card" content="summary">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%230b3d5c'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
-    <title>和平影像 · 共护世界和平 | 全球民间和平宣传站</title>
+    <title data-en="Gallery · Peace For All | A Global Grassroots Platform for Peace">和平影像 · 共护世界和平 | 全球民间和平宣传站</title>
     <style>
         :root{
             --bg:#f5f8fb; --surface:#ffffff; --surface-2:#eef4f8; --ink:#1d2b38; --soft:#566777; --line:#e1ebf1;
@@ -83,6 +83,9 @@
             .nav-links { justify-content: center; }
             .nav-links a { font-size: 14px; padding: 7px 10px; }
         }
+    
+        .lang-toggle { margin-left: 6px; background: transparent; color: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 8px 13px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+        .lang-toggle:hover { background: var(--surface-2); color: var(--navy); }
     </style>
 </head>
 <body>
@@ -90,17 +93,17 @@
         <div class="topnav-inner">
             <a class="brand" href="index.html">
                 <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#0b3d5c"/><path d="M50 18v64M18 50h64M28 28l44 44M72 28L28 72" stroke="white" stroke-width="7" stroke-linecap="round"/></svg>
-                共护世界和平
+                <span class="brand-text" data-en="Peace For All">共护世界和平</span>
             </a>
             <div class="nav-links">
-                <a href="index.html">主页</a>
-                <a href="vision.html">和平愿景</a>
-                <a href="initiatives.html">和平倡议</a>
-                <a href="gallery.html" class="active">和平影像</a>
-                <a href="news.html">和平资讯</a>
-                <a href="appeal.html">和平心声</a>
-                <a href="organizations.html">国际组织</a>
-                <a href="about.html">关于我们</a>
+                <a href="index.html" data-en="Home">主页</a>
+                <a href="vision.html" data-en="Vision">和平愿景</a>
+                <a href="initiatives.html" data-en="Initiatives">和平倡议</a>
+                <a href="gallery.html" class="active" data-en="Gallery">和平影像</a>
+                <a href="news.html" data-en="News">和平资讯</a>
+                <a href="appeal.html" data-en="Voices">和平心声</a>
+                <a href="organizations.html" data-en="Organizations">国际组织</a>
+                <a href="about.html" data-en="About">关于我们</a>
             </div>
         </div>
     </nav>
@@ -108,16 +111,16 @@
     <div class="container">
         <header class="page-head">
             <div class="eyebrow">Peace Gallery</div>
-            <h1>和平人文影像</h1>
-            <div class="sub-title">记录对安宁生活的向往</div>
+            <h1 data-en="Images of Peace">和平人文影像</h1>
+            <div class="sub-title" data-en="Recording the longing for a peaceful life">记录对安宁生活的向往</div>
         </header>
 
         <section class="section">
             <div class="content-card">
                 <div class="eyebrow">Gallery</div>
-                <h2>意象画廊</h2>
-                <p class="lead">白鸽、孩童、日出、海岸、大地与地球——这些朴素的意象，承载着人们对和平、友谊与家园的共同向往。</p>
-                <p>画廊中的图形均为本站自绘的简洁示意，不指向某个具体事件、地区或人物。白鸽与橄榄枝、牵手的孩童、日出与桥梁等，是许多文化中通用的和平象征；选择它们，是希望用跨越语言的直观画面，表达安宁、友善、合作与家园这些共通的心愿。</p>
+                <h2 data-en="Symbol Gallery">意象画廊</h2>
+                <p class="lead" data-en="Doves, children, sunrise, coast, land and Earth — these simple symbols carry the shared longing for peace, friendship and home.">白鸽、孩童、日出、海岸、大地与地球——这些朴素的意象，承载着人们对和平、友谊与家园的共同向往。</p>
+                <p data-en="All graphics in the gallery are simple self-drawn illustrations on this site, referring to no specific event, region or person. Doves with olive branches, children holding hands, sunrise and bridges are peace symbols common to many cultures; they are chosen to express, through language-free imagery, the shared wishes for tranquility, kindness, cooperation and home.">画廊中的图形均为本站自绘的简洁示意，不指向某个具体事件、地区或人物。白鸽与橄榄枝、牵手的孩童、日出与桥梁等，是许多文化中通用的和平象征；选择它们，是希望用跨越语言的直观画面，表达安宁、友善、合作与家园这些共通的心愿。</p>
                 <div class="gallery-grid">
                     <div class="g-item">
                         <div class="g-img" role="img" aria-label="白鸽与橄榄枝">
@@ -129,8 +132,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>白鸽与橄榄枝</h3>
-                            <p>白鸽自古以来就是和平的信使，橄榄枝象征放下武器、传递安宁，代表人们对不再冲突、彼此安好的期盼。</p>
+                            <h3 data-en="Dove and Olive Branch">白鸽与橄榄枝</h3>
+                            <p data-en="The dove has long been a messenger of peace, and the olive branch symbolizes laying down arms and passing on tranquility — the wish that conflict end and all may be well.">白鸽自古以来就是和平的信使，橄榄枝象征放下武器、传递安宁，代表人们对不再冲突、彼此安好的期盼。</p>
                         </div>
                     </div>
 
@@ -148,8 +151,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>孩童牵手</h3>
-                            <p>不同肤色、不同背景的孩子手拉手，象征下一代之间天然的友谊与和解。童年的友善，是未来和平的种子。</p>
+                            <h3 data-en="Children Holding Hands">孩童牵手</h3>
+                            <p data-en="Children of different colors and backgrounds holding hands symbolize the natural friendship and reconciliation of the next generation. Kindness in childhood is the seed of future peace.">不同肤色、不同背景的孩子手拉手，象征下一代之间天然的友谊与和解。童年的友善，是未来和平的种子。</p>
                         </div>
                     </div>
 
@@ -163,8 +166,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>日出希望</h3>
-                            <p>每一次黎明都是新的开始。朝阳驱散长夜，寓意即便经历动荡，人们仍有机会重建安宁、迎接希望。</p>
+                            <h3 data-en="Sunrise Hope">日出希望</h3>
+                            <p data-en="Every dawn is a new beginning. The morning sun dispels the long night, implying that even after turmoil, people still have the chance to rebuild peace and welcome hope.">每一次黎明都是新的开始。朝阳驱散长夜，寓意即便经历动荡，人们仍有机会重建安宁、迎接希望。</p>
                         </div>
                     </div>
 
@@ -178,8 +181,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>海边安宁</h3>
-                            <p>平静辽阔的海面与柔和天光，代表人们向往的安稳生活：没有惊扰，没有恐惧，只有平和与从容。</p>
+                            <h3 data-en="Seaside Tranquility">海边安宁</h3>
+                            <p data-en="The calm vast sea and soft daylight represent the steady life people long for: no disturbance, no fear, only peace and composure.">平静辽阔的海面与柔和天光，代表人们向往的安稳生活：没有惊扰，没有恐惧，只有平和与从容。</p>
                         </div>
                     </div>
 
@@ -192,8 +195,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>大地光影</h3>
-                            <p>家园与土地承载着普通人的日常。温暖的光影落在田野之上，象征对故土、家庭与安居乐业的珍视。</p>
+                            <h3 data-en="Light on the Land">大地光影</h3>
+                            <p data-en="Home and land carry the everyday lives of ordinary people. Warm light falling over the fields symbolizes the value placed on one&#x27;s homeland, family and settled livelihood.">家园与土地承载着普通人的日常。温暖的光影落在田野之上，象征对故土、家庭与安居乐业的珍视。</p>
                         </div>
                     </div>
 
@@ -206,8 +209,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>地球与和平</h3>
-                            <p>地球是全体人类共同的家园。和平关乎每一个大陆、每一座岛屿，需要不同国家的人相互守望、共同守护。</p>
+                            <h3 data-en="Earth and Peace">地球与和平</h3>
+                            <p data-en="The Earth is the shared home of all humankind. Peace touches every continent and island, and requires people of different nations to watch over and safeguard it together.">地球是全体人类共同的家园。和平关乎每一个大陆、每一座岛屿，需要不同国家的人相互守望、共同守护。</p>
                         </div>
                     </div>
 
@@ -222,8 +225,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>握手与合作</h3>
-                            <p>跨越国界与立场的握手，代表以协商、合作取代对立对抗。共同的善意让分歧回到谈判桌前。</p>
+                            <h3 data-en="Handshake and Cooperation">握手与合作</h3>
+                            <p data-en="A handshake crossing borders and positions stands for replacing confrontation with negotiation and cooperation. Shared goodwill brings differences back to the negotiating table.">跨越国界与立场的握手，代表以协商、合作取代对立对抗。共同的善意让分歧回到谈判桌前。</p>
                         </div>
                     </div>
 
@@ -238,8 +241,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>文明之桥</h3>
-                            <p>桥梁连接此岸与彼岸，象征不同文明、语言与群体之间的理解与往来。对话架起桥梁，隔阂由此消解。</p>
+                            <h3 data-en="Bridge Between Civilizations">文明之桥</h3>
+                            <p data-en="A bridge links one shore to the other, symbolizing understanding and exchange between civilizations, languages and communities. Dialogue builds the bridge, and estrangement dissolves.">桥梁连接此岸与彼岸，象征不同文明、语言与群体之间的理解与往来。对话架起桥梁，隔阂由此消解。</p>
                         </div>
                     </div>
 
@@ -257,8 +260,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>多元并肩</h3>
-                            <p>不同肤色、不同背景的人并肩而立，象征多元社会中的相互接纳。差异不应把人分开，而能让彼此站在一起。</p>
+                            <h3 data-en="Standing Together in Diversity">多元并肩</h3>
+                            <p data-en="People of different colors and backgrounds standing side by side symbolize mutual acceptance in a diverse society. Difference should not divide people but let them stand together.">不同肤色、不同背景的人并肩而立，象征多元社会中的相互接纳。差异不应把人分开，而能让彼此站在一起。</p>
                         </div>
                     </div>
 
@@ -277,8 +280,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>橄榄枝新芽</h3>
-                            <p>折断后重新抽芽的枝条，象征和平需要耐心培育。哪怕经历创伤，善意与和解仍能慢慢生长、重回枝头。</p>
+                            <h3 data-en="New Olive Shoot">橄榄枝新芽</h3>
+                            <p data-en="A branch sprouting again after being broken symbolizes that peace needs patient cultivation. Even after trauma, goodwill and reconciliation can slowly grow back to the branch.">折断后重新抽芽的枝条，象征和平需要耐心培育。哪怕经历创伤，善意与和解仍能慢慢生长、重回枝头。</p>
                         </div>
                     </div>
 
@@ -294,8 +297,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>书信与纸飞机</h3>
-                            <p>一架纸飞机载着朴素的心声飞向远方，象征沟通与善意的传递。一句问候、一份理解，都可能跨越隔阂抵达他人。</p>
+                            <h3 data-en="Letter and Paper Plane">书信与纸飞机</h3>
+                            <p data-en="A paper plane carrying a simple heartfelt wish flies far away, symbolizing the passing on of communication and goodwill. A greeting, a measure of understanding, may cross barriers to reach another person.">一架纸飞机载着朴素的心声飞向远方，象征沟通与善意的传递。一句问候、一份理解，都可能跨越隔阂抵达他人。</p>
                         </div>
                     </div>
 
@@ -309,8 +312,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>播种与耕耘</h3>
-                            <p>和平之后的重建，离不开日复一日的劳作。耕耘象征对发展、教育与家园的投入，安宁的土地上才能长出长远的希望。</p>
+                            <h3 data-en="Sowing and Tilling">播种与耕耘</h3>
+                            <p data-en="Rebuilding after peace depends on daily toil. Tilling symbolizes investment in development, education and home; lasting hope grows only on settled land.">和平之后的重建，离不开日复一日的劳作。耕耘象征对发展、教育与家园的投入，安宁的土地上才能长出长远的希望。</p>
                         </div>
                     </div>
 
@@ -328,8 +331,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>篝火与围坐</h3>
-                            <p>人们围坐篝火旁分享食物与故事，象征邻里之间的互助与陪伴。善意在围坐与倾听中积累，隔阂在相处中慢慢消融。</p>
+                            <h3 data-en="Campfire Circle">篝火与围坐</h3>
+                            <p data-en="People sitting around a campfire sharing food and stories symbolize mutual aid and companionship among neighbors. Goodwill accumulates in gathering and listening; barriers melt away in shared life.">人们围坐篝火旁分享食物与故事，象征邻里之间的互助与陪伴。善意在围坐与倾听中积累，隔阂在相处中慢慢消融。</p>
                         </div>
                     </div>
 
@@ -343,8 +346,8 @@
                             </svg>
                         </div>
                         <div class="g-body">
-                            <h3>共有的家园</h3>
-                            <p>山川、大地与天空属于所有人。不同群体生活在同一颗星球上，守护共同的家园，也就是守护彼此的未来与安宁。</p>
+                            <h3 data-en="Shared Home">共有的家园</h3>
+                            <p data-en="Mountains, land and sky belong to everyone. Different communities live on one planet; safeguarding the shared home means safeguarding one another&#x27;s future and peace.">山川、大地与天空属于所有人。不同群体生活在同一颗星球上，守护共同的家园，也就是守护彼此的未来与安宁。</p>
                         </div>
                     </div>
                 </div>
@@ -354,23 +357,21 @@
         <section class="section">
             <div class="content-card">
                 <div class="eyebrow">The Wish Behind</div>
-                <h2>影像背后的心愿</h2>
-                <p>这些意象不指向某个具体事件，而是表达一种朴素而普遍的心愿：愿世界少一些冲突与仇恨，多一些理解与善意；愿每一个孩子都能在和平中长大，愿每一片土地都能安享宁静。</p>
-                <p>和平需要被看见、被讲述、被传递。如果这些画面触动了您，欢迎把这份对安宁的向往分享给身边更多人。</p>
+                <h2 data-en="Wishes Behind the Images">影像背后的心愿</h2>
+                <p data-en="These images refer to no specific event but express a simple, universal wish: may the world have less conflict and hatred, more understanding and goodwill; may every child grow up in peace, and may every land enjoy tranquility.">这些意象不指向某个具体事件，而是表达一种朴素而普遍的心愿：愿世界少一些冲突与仇恨，多一些理解与善意；愿每一个孩子都能在和平中长大，愿每一片土地都能安享宁静。</p>
+                <p data-en="Peace needs to be seen, told and passed on. If these images move you, you are welcome to share this longing for tranquility with more people around you.">和平需要被看见、被讲述、被传递。如果这些画面触动了您，欢迎把这份对安宁的向往分享给身边更多人。</p>
                 <div class="nav-row">
-                    <a class="btn" href="news.html">查看和平资讯</a>
-                    <a class="btn light" href="index.html">返回主页</a>
+                    <a class="btn" href="news.html" data-en="View peace news">查看和平资讯</a>
+                    <a class="btn light" href="index.html" data-en="Back to Home">返回主页</a>
                 </div>
             </div>
         </section>
     </div>
 
-    <footer class="site-footer">
-        © 共护世界和平 Peace For All 全球民间和平宣传站
-    </footer>
+    <footer class="site-footer" data-en="© Peace For All — a global grassroots platform for peace">© 共护世界和平 Peace For All 全球民间和平宣传站</footer>
 
     <div id="site_counter">
-        总访问量：<span id="site_pv">—</span> 次 &nbsp;|&nbsp; 今日访客：<span id="site_today">—</span> 人
+        <span id="label_pv">总访问量</span>：<span id="site_pv">—</span> <span id="unit_pv">次</span> &nbsp;|&nbsp; <span id="label_today">今日访客</span>：<span id="site_today">—</span> <span id="unit_today">人</span>
     </div>
     <script>
     (function () {
@@ -383,5 +384,6 @@
             }).catch(function () {});
     })();
     </script>
+    <script src="i18n.js"></script>
 </body>
 </html>
