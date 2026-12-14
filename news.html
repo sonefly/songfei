@@ -49,6 +49,7 @@
         .rss-link { word-break: break-all; color: #2d7dcf; text-decoration: underline; font-size: 14px; }
         .copy-btn { background: #2d7dcf; color: #fff; border: none; padding: 6px 14px; border-radius: 8px; font-size: 14px; cursor: pointer; white-space: nowrap; transition: background .2s; }
         .copy-btn:hover { background: #1a5fa8; }
+        .src-tag { display: inline-block; background: #e8f2fe; color: #205999; border-radius: 8px; padding: 3px 12px; font-size: 13px; white-space: nowrap; }
 
         .note-box { margin-top: 24px; padding: 18px; background: #fff; border-radius: 12px; font-size: 15px; color: #555; }
         .note-box p { margin-bottom: 10px; font-size: 15px; }
@@ -71,6 +72,7 @@
             .topnav a.active { background: #2d7dcf; color: #fff; }
             .rss-block { background: #182839; }
             .rss-item, .note-box { background: rgba(30, 48, 70, 0.92); }
+            .src-tag { background: #1c3048; color: #b9d6f2; }
             p, .rss-desc, .note-box { color: #e6e6e6; }
             .section-lead { color: #b9cbe0; }
             #busuanzi_container_site_pv { background: #21303f; color: #ddd; }
@@ -107,95 +109,76 @@
 
         <section class="rss-block">
             <h2>权威资讯源 <span class="eng-decor">Authoritative Feeds</span></h2>
-            <p class="section-lead">您可以复制下方 RSS 源链接，导入 RSS 阅读器，持续关注全球冲突、人道主义、和平外交与儿童保护相关资讯。</p>
+            <p class="section-lead">下方整理了两类了解全球和平与人道动态的入口：标注「RSS」的源可复制链接导入 RSS 阅读器自动更新；标注「官网」的为机构官方新闻主页，可直接在浏览器中阅读。</p>
 
             <div class="rss-category">
-                <h3>人道救援与难民保护</h3>
+                <h3>人道救援与难民保护 · 官网入口</h3>
                 <div class="rss-item">
-                    <h4>联合国人道主义新闻（UN Humanitarian）</h4>
-                    <div class="rss-desc">全球难民、战乱救援、人道危机官方实时资讯，覆盖全世界冲突地区动态。</div>
+                    <h4>联合国难民署 UNHCR 新闻与故事</h4>
+                    <div class="rss-desc">难民与被迫流离失所者处境、跨国庇护、安置与重建生活的最新动态。</div>
                     <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://news.un.org/feed/subscription/en/news/humanitarian/rss.xml">https://news.un.org/feed/subscription/en/news/humanitarian/rss.xml</a>
-                        <button class="copy-btn" data-copy="https://news.un.org/feed/subscription/en/news/humanitarian/rss.xml" type="button">复制</button>
+                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.unhcr.org/news-and-stories">https://www.unhcr.org/news-and-stories</a>
+                        <span class="src-tag">官网</span>
                     </div>
                 </div>
                 <div class="rss-item">
-                    <h4>红十字国际委员会 ICRC 人道资讯</h4>
-                    <div class="rss-desc">战争平民保护、战地医疗、战俘与人道法相关报道。</div>
+                    <h4>红十字国际委员会 ICRC</h4>
+                    <div class="rss-desc">武装冲突中平民保护、战地医疗、被俘人员探视与国际人道法相关报道。</div>
                     <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.icrc.org/en/rss/all">https://www.icrc.org/en/rss/all</a>
-                        <button class="copy-btn" data-copy="https://www.icrc.org/en/rss/all" type="button">复制</button>
+                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.icrc.org/en">https://www.icrc.org/en</a>
+                        <span class="src-tag">官网</span>
                     </div>
                 </div>
                 <div class="rss-item">
-                    <h4>联合国难民署 UNHCR 新闻</h4>
-                    <div class="rss-desc">难民与流离失所者处境、跨国庇护与人道援助相关动态。</div>
+                    <h4>无国界医生 MSF</h4>
+                    <div class="rss-desc">向战乱、灾难与医疗资源匮乏地区提供独立医疗救援的国际行动与现场记录。</div>
                     <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.unhcr.org/feeds/news.xml">https://www.unhcr.org/feeds/news.xml</a>
-                        <button class="copy-btn" data-copy="https://www.unhcr.org/feeds/news.xml" type="button">复制</button>
+                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.msf.org/">https://www.msf.org/</a>
+                        <span class="src-tag">官网</span>
                     </div>
                 </div>
             </div>
 
             <div class="rss-category">
-                <h3>和平外交与安全议题</h3>
+                <h3>和平外交与多边协作 · 官网入口</h3>
                 <div class="rss-item">
-                    <h4>联合国和平与安全议题</h4>
-                    <div class="rss-desc">安理会、全球冲突调解、维和行动、外交和解相关官方报道。</div>
+                    <h4>联合国新闻 UN News（英文）</h4>
+                    <div class="rss-desc">安理会与全球冲突调解、维和行动、外交和解、多边合作与发展议题的综合报道。</div>
                     <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://news.un.org/feed/subscription/en/news/peace-security/rss.xml">https://news.un.org/feed/subscription/en/news/peace-security/rss.xml</a>
-                        <button class="copy-btn" data-copy="https://news.un.org/feed/subscription/en/news/peace-security/rss.xml" type="button">复制</button>
-                    </div>
-                </div>
-                <div class="rss-item">
-                    <h4>联合国新闻综合头条</h4>
-                    <div class="rss-desc">联合国官网综合新闻头条，覆盖全球发展、人道事务与多边合作。</div>
-                    <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://news.un.org/feed/subscription/en/news/frontpage/rss.xml">https://news.un.org/feed/subscription/en/news/frontpage/rss.xml</a>
-                        <button class="copy-btn" data-copy="https://news.un.org/feed/subscription/en/news/frontpage/rss.xml" type="button">复制</button>
+                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://news.un.org/en/">https://news.un.org/en/</a>
+                        <span class="src-tag">官网</span>
                     </div>
                 </div>
             </div>
 
             <div class="rss-category">
-                <h3>全球公共卫生与人道医疗</h3>
+                <h3>全球公共卫生与人道医疗 · RSS 订阅</h3>
                 <div class="rss-item">
                     <h4>世界卫生组织 WHO 英文新闻</h4>
                     <div class="rss-desc">全球公共卫生、疫病应对、疫苗与弱势群体健康相关官方动态，关注战乱与灾害地区的医疗处境。</div>
                     <div class="rss-link-row">
                         <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.who.int/rss-feeds/news-english.xml">https://www.who.int/rss-feeds/news-english.xml</a>
                         <button class="copy-btn" data-copy="https://www.who.int/rss-feeds/news-english.xml" type="button">复制</button>
+                        <span class="src-tag">RSS</span>
                     </div>
                 </div>
             </div>
 
             <div class="rss-category">
-                <h3>儿童保护与成长</h3>
+                <h3>儿童保护与成长 · 官网入口</h3>
                 <div class="rss-item">
-                    <h4>全球儿童和平教育资讯（UNICEF）</h4>
-                    <div class="rss-desc">战区儿童保护、反战教育、青少年跨文化交流内容。</div>
+                    <h4>联合国儿童基金会 UNICEF</h4>
+                    <div class="rss-desc">战区儿童保护、健康与教育、儿童权利与青少年跨文化交流相关内容。</div>
                     <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.unicef.org/media/rss.xml">https://www.unicef.org/media/rss.xml</a>
-                        <button class="copy-btn" data-copy="https://www.unicef.org/media/rss.xml" type="button">复制</button>
-                    </div>
-                </div>
-            </div>
-
-            <div class="rss-category">
-                <h3>时事与综合资讯</h3>
-                <div class="rss-item">
-                    <h4>国内国际和平与全球时事资讯</h4>
-                    <div class="rss-desc">中文视角国际冲突、多边外交、全球包容发展资讯。</div>
-                    <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.rssboard.org/china-world-news-rss">https://www.rssboard.org/china-world-news-rss</a>
-                        <button class="copy-btn" data-copy="https://www.rssboard.org/china-world-news-rss" type="button">复制</button>
+                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.unicef.org/">https://www.unicef.org/</a>
+                        <span class="src-tag">官网</span>
                     </div>
                 </div>
             </div>
 
             <div class="note-box">
-                <p>提示：RSS 源由对应机构提供，内容与更新频率以官方页面为准；本站仅做整理与导航，不代表对具体报道立场的背书。</p>
-                <p>如果某个链接无法订阅，可复制源地址后在阅读器中手动添加，或访问对应机构官网获取最新订阅入口。</p>
+                <p>提示：资讯由对应机构发布，内容与更新频率以官方页面为准；本站仅做整理与导航，不代表对具体报道立场的背书。</p>
+                <p>标注「官网」的入口为机构新闻主页，直接在浏览器打开即可阅读；标注「RSS」的源可复制后粘贴到 RSS 阅读器中持续订阅。</p>
             </div>
         </section>
 
