@@ -63,6 +63,11 @@
         .note-box p { margin-bottom: 10px; font-size: 15px; color: var(--soft); }
         .note-box p:last-child { margin-bottom: 0; }
 
+        .tips { list-style: none; margin: 18px 0 6px; }
+        .tips li { line-height: 1.75; margin: 12px 0; padding-left: 24px; position: relative; font-size: 16px; color: var(--ink); }
+        .tips li::before { content: ""; position: absolute; left: 0; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+        .tips li strong { color: var(--navy); }
+
         .nav-row { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; }
         .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 26px; border-radius: 12px; font-size: 15px; font-weight: 600; transition: background .2s, transform .2s; }
         .btn:hover { background: var(--navy-2); transform: translateY(-2px); color: #fff; }
@@ -122,6 +127,7 @@
                 <div class="eyebrow">Authoritative Sources</div>
                 <h2>权威资讯入口</h2>
                 <p class="lead">下方整理了了解全球和平与人道动态的机构官方网站，按关注领域分类，可直接在浏览器中打开阅读。</p>
+                <p>在冲突、灾害与流离失所等议题上，单一来源的叙述往往带有视角局限。本站优先收录联合国系统、国际红十字与独立医疗救援等具有中立或独立定位的权威机构官网，帮助读者从相对完整、可追溯的信息入手，了解平民、难民与儿童的真实处境。本站不转载具体报道，也不对各机构的具体立场作背书。</p>
 
                 <div class="news-category">
                     <h3>人道救援与难民保护</h3>
@@ -186,7 +192,14 @@
             <div class="content-card">
                 <div class="eyebrow">Stay Informed</div>
                 <h2>如何持续了解世界局势</h2>
-                <p>建议从权威机构发布的信息入手，多角度了解同一议题，避免被片面或情绪化的内容带偏判断。关注战乱地区平民、难民与儿童的处境，在尊重各机构中立与独立原则的前提下，保持基本的同情与关切。</p>
+                <p>了解世界局势需要稳定的信息来源与审慎的判断习惯。以下几点可供日常阅读时参考，帮助自己在纷繁信息中保持基本的客观与同情。</p>
+                <ul class="tips">
+                    <li><strong>优先查看一手权威来源：</strong>先阅读联合国、红十字国际委员会、专门救援机构等官方发布，再参考其他报道，留意信息发布的时间、地点与署名。</li>
+                    <li><strong>多角度核对同一议题：</strong>对同一事件尽量比较不同机构的叙述，注意统计口径、现场条件与立场差异，避免被单一视角或情绪化表达带偏。</li>
+                    <li><strong>关注平民与弱势群体：</strong>把目光放在冲突中的平民、流离失所者、儿童与老人身上，理解他们在战火、迁徙与匮乏中面对的真实困难。</li>
+                    <li><strong>尊重机构的中立与独立：</strong>人道救援机构通常在各方之间保持中立以接近受难者，阅读其报道时应理解这一工作原则，不把救援行动等同于立场站队。</li>
+                    <li><strong>辨别煽动与对立内容：</strong>对刻意制造仇恨、渲染族群对立、号召暴力的信息保持警惕；理性讨论与事实核查，本身就是维护和平的一部分。</li>
+                </ul>
                 <div class="nav-row">
                     <a class="btn" href="appeal.html">聆听和平心声</a>
                     <a class="btn light" href="index.html">返回主页</a>
@@ -196,8 +209,7 @@
     </div>
 
     <footer class="site-footer">
-        © 共护世界和平 Peace For All 全球民间和平宣传站<br>
-        <a href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+        © 共护世界和平 Peace For All 全球民间和平宣传站
     </footer>
 
     <div id="busuanzi_container_site_pv">

@@ -81,6 +81,23 @@
         .principle h3 { color: var(--navy); font-size: 18px; margin-bottom: 10px; }
         .principle p { font-size: 15px; color: var(--soft); margin: 0; }
 
+        /* ===== 新访客导读 ===== */
+        .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+        .guide-step { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px 22px; }
+        .guide-step .step-no { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; margin-bottom: 14px; }
+        .guide-step h3 { color: var(--navy); font-size: 18px; margin-bottom: 8px; }
+        .guide-step p { font-size: 15px; color: var(--soft); margin: 0; }
+
+        /* ===== 时间线（里程碑） ===== */
+        .timeline { position: relative; margin-top: 10px; padding-left: 28px; }
+        .timeline::before { content: ""; position: absolute; left: 8px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+        .tl-item { position: relative; padding: 0 0 26px 12px; }
+        .tl-item:last-child { padding-bottom: 0; }
+        .tl-item::before { content: ""; position: absolute; left: -26px; top: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); border: 3px solid var(--surface); }
+        .tl-year { color: var(--accent); font-weight: 700; font-size: 15px; letter-spacing: .5px; }
+        .tl-item h3 { color: var(--navy); font-size: 18px; margin: 4px 0 6px; }
+        .tl-item p { font-size: 15px; color: var(--soft); margin: 0; }
+
         /* ===== 格言 ===== */
         .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
         .quote { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 14px; padding: 22px 20px; }
@@ -93,6 +110,23 @@
         .lang-chip .lang-word { font-size: 22px; color: var(--navy); font-weight: 600; }
         .lang-chip .lang-name { font-size: 13px; color: var(--soft); margin-top: 4px; }
 
+        /* ===== 资助区块（深色） ===== */
+        .support { background: #0b2536; border-radius: 20px; padding: 44px 34px; margin-top: 56px; color: rgba(255,255,255,.9); }
+        .support .eyebrow { color: var(--accent-2); }
+        .support h2 { color: #fff; }
+        .support .support-sub { color: rgba(255,255,255,.7); font-size: 15px; letter-spacing: 1px; margin: -6px 0 20px; }
+        .support p { color: rgba(255,255,255,.86); }
+        .support .support-actions { display: flex; flex-wrap: wrap; gap: 14px; margin: 22px 0 28px; }
+        .bank-table { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 8px 22px; margin: 18px 0; }
+        .bank-row { display: grid; grid-template-columns: minmax(180px, 260px) 1fr; gap: 10px 18px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.1); }
+        .bank-row:last-child { border-bottom: none; }
+        .bank-label { color: rgba(255,255,255,.62); font-size: 15px; }
+        .bank-label .en { display: block; font-size: 12px; letter-spacing: .5px; color: rgba(255,255,255,.42); }
+        .bank-value { color: #fff; font-size: 16px; word-break: break-all; }
+        .support-note { margin-top: 22px; padding-top: 18px; border-top: 1px dashed rgba(255,255,255,.18); }
+        .support-note p { font-size: 14px; color: rgba(255,255,255,.62); margin-bottom: 8px; }
+        .support-note .en { font-size: 13px; color: rgba(255,255,255,.5); }
+
         /* ===== CTA 横幅 ===== */
         .cta { background: linear-gradient(135deg, #0b3d5c, #13537d); border-radius: 20px; padding: 44px 32px; text-align: center; color: #fff; margin-top: 56px; }
         .cta h2 { color: #fff; margin-bottom: 12px; }
@@ -100,7 +134,6 @@
 
         /* ===== 页脚 ===== */
         .site-footer { background: #0b2536; color: rgba(255,255,255,.82); padding: 36px 24px; margin-top: 56px; text-align: center; font-size: 15px; line-height: 1.8; }
-        .site-footer a { color: var(--accent-2); }
         .link-style { color: var(--accent); word-break: break-all; text-decoration: underline; }
 
         /* ===== 计数器 ===== */
@@ -121,8 +154,9 @@
             .hero { padding: 64px 20px 52px; }
             .hero h1 { font-size: 30px; }
             .hero .sub-title { font-size: 16px; }
-    h2 { font-size: 24px; }
-            .content-card { padding: 26px 20px; }
+            h2 { font-size: 24px; }
+            .content-card, .support { padding: 26px 20px; }
+            .bank-row { grid-template-columns: 1fr; gap: 4px; }
             .topnav-inner { justify-content: center; }
             .nav-links { justify-content: center; }
             .nav-links a { font-size: 14px; padding: 7px 10px; }
@@ -171,7 +205,32 @@
                 <div class="eyebrow">About This Site</div>
                 <h2>关于本站</h2>
                 <p>本站是一个免费的民间和平理念宣传平台，面向世界所有人民分享反战、包容、尊重与平等对话的思想。我们相信，和平不是少数人的责任，而是全体地球人共同的期盼；一份善意无论大小，跨越山海抵达任何一片土地，都能为平息冲突、守护安宁增添力量。</p>
-                <p>作为一个国际性站点，我们以开放的眼光看待不同文明、语言与地域的差异，关注全球共同面对的人道议题：冲突中的平民、流离的难民、受战争波及的儿童，以及那些在灾害与苦难中守望相助的人们。站内内容分为愿景、倡议、影像、资讯、心声与国际组织几个部分，您可以通过顶部导航逐页浏览。本站不提供任何付费服务，也不构成慈善募捐；相关说明与运维资助渠道详见「关于我们」页面。</p>
+                <p>作为一个国际性站点，我们以开放、中立的视角看待不同文明、语言与地域的差异，关注全球共同面对的人道议题：冲突中的平民、流离的难民、受战争波及的儿童，以及那些在灾害与苦难中守望相助的人们。站点不隶属于任何政府、机构或商业组织，内容以理念传播与人文分享为主，不代表特定政治立场，也不追随任何阵营。</p>
+                <p>站内内容分为愿景、倡议、影像、资讯、心声与国际组织几个部分，通过顶部导航逐页浏览即可。本站不提供任何付费服务，也不构成慈善募捐；相关说明、内容边界与运维资助渠道详见「关于我们」页面。</p>
+            </div>
+        </section>
+
+        <!-- 新访客阅读导读 -->
+        <section class="section">
+            <div class="eyebrow">Start Here</div>
+            <h2>新访客阅读导读</h2>
+            <p class="lead">如果这是您第一次来到本站，不妨按下面的顺序浏览，逐步了解我们对和平的理解与主张。</p>
+            <div class="guide-grid">
+                <div class="guide-step">
+                    <div class="step-no">1</div>
+                    <h3>先理解和平愿景</h3>
+                    <p>从「和平愿景」了解本站对安宁世界的期盼、和平的真实含义，以及不同文明为何能够彼此尊重、共处相容。</p>
+                </div>
+                <div class="guide-step">
+                    <div class="step-no">2</div>
+                    <h3>聆听倡议与心声</h3>
+                    <p>浏览「和平倡议」与「和平心声」，看看面向全球的和平主张有哪些，普通人又可以从哪些小事做起。</p>
+                </div>
+                <div class="guide-step">
+                    <div class="step-no">3</div>
+                    <h3>关注世界与人道组织</h3>
+                    <p>通过「和平资讯」与「国际组织」，了解权威人道机构的动态、多边协作机制，以及多种语言里的和平之声。</p>
+                </div>
             </div>
         </section>
 
@@ -179,48 +238,48 @@
         <section class="section" id="sections">
             <div class="eyebrow">Sections</div>
             <h2>内容导航</h2>
-            <p class="lead">从下方任一板块进入，了解本站对和平的理解、主张与记录。</p>
+            <p class="lead">下方各板块分别从理念、行动、意象、资讯、心声与国际协作等角度，呈现本站对和平的理解与记录。</p>
             <div class="cards-grid">
                 <a class="card" href="vision.html">
                     <div class="card-icon" aria-hidden="true">🕊</div>
                     <h3>和平愿景</h3>
-                    <p>我们对安宁世界的期盼、和平的真实含义，以及不同国度的人为何能共处相容。</p>
+                    <p>梳理我们看到的世界处境，解释和平的真实含义，汇集不同文明传统中珍视友善、克制暴力的共同智慧，并描绘一个安宁、有尊严、可发展的向往世界。</p>
                     <span class="card-link">进入愿景 →</span>
                 </a>
                 <a class="card" href="initiatives.html">
                     <div class="card-icon" aria-hidden="true">🤝</div>
                     <h3>和平倡议</h3>
-                    <p>面向全球的三项和平主张：关注人道困境、推广包容教育、推动文明平等交流。</p>
+                    <p>面向全球的三项和平主张：关注人道困境、推广包容教育、推动文明平等交流；并列出普通人在日常中可以身体力行的和平小事。</p>
                     <span class="card-link">查看倡议 →</span>
                 </a>
                 <a class="card" href="gallery.html">
                     <div class="card-icon" aria-hidden="true">🌅</div>
                     <h3>和平影像</h3>
-                    <p>以白鸽、孩童、日出、海岸、大地与地球等意象，记录对和平生活的向往。</p>
+                    <p>以白鸽橄榄枝、孩童牵手、日出海岸、大地地球、握手桥梁等朴素意象，用图文方式记录人们对友谊、家园与安宁生活的共同向往。</p>
                     <span class="card-link">浏览画廊 →</span>
                 </a>
                 <a class="card" href="news.html">
                     <div class="card-icon" aria-hidden="true">📰</div>
                     <h3>和平资讯</h3>
-                    <p>整理联合国、红十字国际委员会、儿童基金会等权威机构的人道与和平资讯入口。</p>
+                    <p>整理联合国难民署、红十字国际委员会、无国界医生、联合国新闻、儿童基金会等权威机构的官网入口，按人道救援、多边外交、儿童保护分类。</p>
                     <span class="card-link">查看资讯 →</span>
                 </a>
                 <a class="card" href="appeal.html">
                     <div class="card-icon" aria-hidden="true">💬</div>
                     <h3>和平心声</h3>
-                    <p>致全世界人民的和平呼吁、寄语与格言，愿枪炮沉寂，孩童自由欢笑。</p>
+                    <p>收录致全世界人民的和平呼吁、寄语、双语短句与格言，愿枪炮沉寂、偏见消散，让每一个孩子都能在安全与友善中长大。</p>
                     <span class="card-link">聆听心声 →</span>
                 </a>
                 <a class="card" href="organizations.html">
                     <div class="card-icon" aria-hidden="true">🌍</div>
                     <h3>国际组织</h3>
-                    <p>联合国、红十字国际委员会、儿童基金会、难民署等国际人道机构，和平纪念日与多语言和平之声。</p>
+                    <p>介绍联合国、红十字国际委员会、难民署、儿童基金会、教科文组织等国际人道机构，汇集和平纪念日与十余种语言里的和平词汇。</p>
                     <span class="card-link">了解国际协作 →</span>
                 </a>
                 <a class="card" href="about.html">
                     <div class="card-icon" aria-hidden="true">📖</div>
                     <h3>关于我们</h3>
-                    <p>站点定位、非营利与合规免责说明，以及维持站点日常运维的自愿资助渠道。</p>
+                    <p>说明站点定位、非营利性质与内容边界，列明合规免责声明，以及维持站点日常运维的自愿资助渠道与国际汇款方式。</p>
                     <span class="card-link">了解详情 →</span>
                 </a>
             </div>
@@ -287,6 +346,57 @@
             </div>
         </section>
 
+        <!-- 和平里程碑 -->
+        <section class="section">
+            <div class="content-card">
+                <div class="eyebrow">Milestones for Peace</div>
+                <h2>迈向和平的历史节点</h2>
+                <p class="lead">现代国际社会为维护和平、保护弱者、促进合作留下了若干具有标志意义的节点。回顾它们，可以理解和平并非自然到来，而是持续协商、订立规则与共同努力的结果。</p>
+                <div class="timeline">
+                    <div class="tl-item">
+                        <div class="tl-year">1945</div>
+                        <h3>联合国成立</h3>
+                        <p>《联合国宪章》生效，主权国家以维护国际和平与安全、调解争端、推动国际合作为目标，组建起最具普遍性的政府间国际组织。</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-year">1948</div>
+                        <h3>《世界人权宣言》</h3>
+                        <p>联合国大会通过《世界人权宣言》，确认人人平等享有的基本权利与尊严，为包容、反歧视与平等对待提供了重要的思想与规范基础。</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-year">1949</div>
+                        <h3>《日内瓦公约》修订</h3>
+                        <p>确立武装冲突中保护平民、伤病员与被俘人员的基本准则，推动国际人道法发展，即便在敌对状态下也要守住人的尊严底线。</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-year">1959</div>
+                        <h3>《南极条约》</h3>
+                        <p>将南极专门用于和平与科学目的，确立非军事化、冻结领土主张与国际合作的安排，是不同国家共享空白地带、以协商替代争夺的示范。</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-year">1963</div>
+                        <h3>《部分禁止核试验条约》</h3>
+                        <p>限制在大气层、外层空间与水下进行核武器试验，是国际社会约束军备竞赛、降低核对抗风险的早期努力之一。</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-year">1981</div>
+                        <h3>国际和平日</h3>
+                        <p>联合国大会确立每年 9 月 21 日为国际和平日，呼吁全球停火止战、摒弃暴力，在对话与理解中倡导和平文化。</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-year">1989</div>
+                        <h3>《儿童权利公约》</h3>
+                        <p>联合国大会通过《儿童权利公约》，系统保障儿童在生存、健康、教育、保护与参与方面的权利，让成长免于战争与忽视。</p>
+                    </div>
+                    <div class="tl-item">
+                        <div class="tl-year">2015</div>
+                        <h3>可持续发展目标</h3>
+                        <p>联合国通过《2030 年可持续发展议程》，以消除贫困、促进平等、改善健康与教育为方向；发展稳固、机会公平，和平才有长久根基。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- 多语言和平之声 -->
         <section class="section">
             <div class="content-card">
@@ -346,6 +456,52 @@
             </div>
         </section>
 
+        <!-- 站点运维自愿资助 -->
+        <section class="support" id="support">
+            <div class="eyebrow">Voluntary Site Support</div>
+            <h2>站点运维自愿资助</h2>
+            <div class="support-sub">Voluntary Contributions for Domain, Hosting & Upkeep</div>
+            <p>本站为免费的民间理念展示页面，不提供任何付费服务。长期线上展示需要持续承担域名年费、海外服务器租赁与图文素材更新等固定成本。如您认可本站免费分享和平思想的行为，可自愿小额资助站点日常运维；所有资助完全自愿，无任何实物、服务回报。</p>
+            <div class="support-actions">
+                <a class="btn" href="https://wise.com/pay/me/feis151" target="_blank" rel="noopener noreferrer">Wise 转账入口</a>
+                <a class="btn ghost" href="about.html#support">查看完整说明与合规声明</a>
+            </div>
+            <div class="bank-table">
+                <div class="bank-row">
+                    <div class="bank-label">账户名称 <span class="en">Account name</span></div>
+                    <div class="bank-value">Fei Song</div>
+                </div>
+                <div class="bank-row">
+                    <div class="bank-label">IBAN 号码 <span class="en">IBAN</span></div>
+                    <div class="bank-value">GB03EZYR04000100371583</div>
+                </div>
+                <div class="bank-row">
+                    <div class="bank-label">账号 <span class="en">Account no.</span></div>
+                    <div class="bank-value">00371583</div>
+                </div>
+                <div class="bank-row">
+                    <div class="bank-label">BIC / SWIFT</div>
+                    <div class="bank-value">EZYRGB2LDPB</div>
+                </div>
+                <div class="bank-row">
+                    <div class="bank-label">银行名称 <span class="en">Bank</span></div>
+                    <div class="bank-value">IFAST GLOBAL BANK LIMITED</div>
+                </div>
+                <div class="bank-row">
+                    <div class="bank-label">银行地址 <span class="en">Bank address</span></div>
+                    <div class="bank-value">iFAST Global Bank Limited, SQB, 77 Marsh Wall, London E14 9SH</div>
+                </div>
+                <div class="bank-row">
+                    <div class="bank-label">转账备注 <span class="en">Reference</span></div>
+                    <div class="bank-value">Site Server Cost</div>
+                </div>
+            </div>
+            <div class="support-note">
+                <p>资助仅用于域名年费、服务器与图文素材更新，完全自愿，不作任何承诺与对价。Wise 个人账户仅允许私人亲友转账，公开页面仅作渠道告知。</p>
+                <p class="en">Contributions are voluntary and cover domain, hosting and image upkeep only; no goods or services are promised in return. If you wish to provide humanitarian aid to conflict-affected areas, please use the official licensed charity channels of your country.</p>
+            </div>
+        </section>
+
         <!-- CTA -->
         <section class="cta">
             <h2>愿枪炮沉寂，孩童欢笑</h2>
@@ -358,8 +514,7 @@
     </div>
 
     <footer class="site-footer">
-        © 共护世界和平 Peace For All 全球民间和平宣传站<br>
-        <a href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+        © 共护世界和平 Peace For All 全球民间和平宣传站
     </footer>
 
     <div id="busuanzi_container_site_pv">
