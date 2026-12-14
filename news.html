@@ -3,219 +3,206 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="共护世界和平站点的资讯订阅：整理联合国人道事务、和平安全、红十字国际委员会、儿童基金会、难民署等权威机构的和平与人道资讯 RSS 源，可一键复制。">
-    <meta name="keywords" content="和平资讯,RSS订阅,人道救援,联合国新闻,ICRC,UNICEF,UNHCR,Peace For All">
+    <meta name="description" content="共护世界和平站点的和平资讯：整理联合国难民署、红十字国际委员会、儿童基金会、无国界医生、联合国新闻等权威机构的人道与和平资讯官网入口。">
+    <meta name="keywords" content="和平资讯,人道救援,联合国新闻,ICRC,UNICEF,UNHCR,MSF,Peace For All">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#2d7dcf">
+    <meta name="theme-color" content="#0b3d5c">
     <link rel="canonical" href="https://www.xiangshanforum.com/news.html">
-    <meta property="og:title" content="资讯订阅 · 共护世界和平 Peace For All">
-    <meta property="og:description" content="联合国、红十字国际委员会、儿童基金会、难民署等权威机构的人道与和平资讯 RSS。">
+    <meta property="og:title" content="和平资讯 · 共护世界和平 Peace For All">
+    <meta property="og:description" content="联合国、红十字国际委员会、儿童基金会、难民署等权威机构的人道与和平资讯官网入口。">
     <meta property="og:locale" content="zh_CN">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.xiangshanforum.com/news.html">
     <meta name="twitter:card" content="summary">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%232d7dcf'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
-    <title>资讯订阅 · 共护世界和平 | 全球民间和平宣传站</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%230b3d5c'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+    <title>和平资讯 · 共护世界和平 | 全球民间和平宣传站</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif; }
+        :root{
+            --bg:#f5f8fb; --surface:#ffffff; --surface-2:#eef4f8; --ink:#1d2b38; --soft:#566777; --line:#e1ebf1;
+            --navy:#0b3d5c; --navy-2:#13537d; --accent:#1286c4; --accent-2:#18a3d6; --amber:#e8a33d;
+            --radius:16px; --shadow:0 10px 30px rgba(11,61,92,.10);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Arial, sans-serif; }
         html { scroll-behavior: smooth; }
-        body { background: linear-gradient(135deg, #e6f4ff, #f0f9ff); min-height: 100vh; padding: 0 16px 60px; color: #222; line-height: 1.75; }
-        .container { max-width: 1000px; margin: 0 auto; text-align: center; }
+        body { background: var(--bg); min-height: 100vh; color: var(--ink); line-height: 1.75; }
+        .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+        a { color: var(--accent); }
 
-        .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid #dbeafe; }
-        .topnav-inner { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: center; padding: 12px 16px; }
-        .topnav a { color: #245b99; text-decoration: none; font-size: 15px; padding: 4px 6px; border-radius: 6px; transition: background .2s, color .2s; }
-        .topnav a:hover { background: #edf6ff; color: #1a4b8c; }
-        .topnav a.active { background: #2d7dcf; color: #fff; }
+        .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+        .topnav-inner { max-width: 1080px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; padding: 14px 24px; }
+        .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; font-weight: 700; font-size: 18px; letter-spacing: .5px; }
+        .brand svg { width: 28px; height: 28px; }
+        .nav-links { display: flex; flex-wrap: wrap; gap: 2px 4px; }
+        .nav-links a { color: var(--soft); text-decoration: none; font-size: 15px; padding: 8px 12px; border-radius: 10px; transition: background .2s, color .2s; }
+        .nav-links a:hover { background: var(--surface-2); color: var(--navy); }
+        .nav-links a.active { background: var(--navy); color: #fff; }
 
-        .page-head { padding: 50px 0 26px; }
-        .peace-icon { font-size: 62px; color: #2d7dcf; margin: 0 0 18px; }
-        h1 { font-size: 38px; color: #1a4b8c; margin-bottom: 16px; line-height: 1.3; font-weight: 600; }
-        .sub-title { font-size: 19px; color: #446896; margin-bottom: 18px; letter-spacing: 2px; }
+        .page-head { padding: 56px 0 24px; }
+        .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: 3px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+        h1 { font-size: 38px; color: var(--navy); margin-bottom: 14px; line-height: 1.3; font-weight: 700; }
+        .sub-title { font-size: 18px; color: var(--soft); letter-spacing: 1px; }
 
-        .rss-block { background: #f0f7ff; padding: 40px 36px; border-radius: 18px; margin: 30px 0; text-align: left; }
-        h2 { color: #245b99; margin-bottom: 20px; font-size: 26px; text-align: center; }
-        .eng-decor { font-size: 17px; color: #7088a8; font-weight: normal; margin-left: 10px; }
-        p { font-size: 17px; line-height: 1.85; color: #333; margin-bottom: 18px; text-align: justify; }
-        .section-lead { text-align: center; color: #557; font-size: 16px; margin-bottom: 26px; }
+        .section { padding: 40px 0 0; }
+        .content-card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 36px 32px; margin: 28px 0; }
+        h2 { color: var(--navy); font-size: 28px; font-weight: 700; margin-bottom: 18px; }
+        h2 .eng-decor { font-size: 16px; color: var(--soft); font-weight: 500; margin-left: 10px; }
+        p { font-size: 17px; line-height: 1.85; color: var(--ink); margin-bottom: 18px; }
+        .lead { color: var(--soft); font-size: 17px; max-width: 740px; margin-bottom: 26px; }
 
-        .rss-category { margin-bottom: 30px; }
-        .rss-category:last-child { margin-bottom: 0; }
-        .rss-category h3 { color: #205999; font-size: 20px; margin-bottom: 16px; padding-left: 12px; border-left: 4px solid #2d7dcf; }
-        .rss-item { padding: 18px; background: #ffffff; border-radius: 12px; margin-bottom: 16px; box-shadow: 0 2px 10px rgba(45, 125, 207, 0.08); }
-        .rss-item h4 { color: #205999; font-size: 18px; margin-bottom: 8px; }
-        .rss-desc { font-size: 15px; color: #444; margin-bottom: 12px; }
-        .rss-link-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-        .rss-link { word-break: break-all; color: #2d7dcf; text-decoration: underline; font-size: 14px; }
-        .copy-btn { background: #2d7dcf; color: #fff; border: none; padding: 6px 14px; border-radius: 8px; font-size: 14px; cursor: pointer; white-space: nowrap; transition: background .2s; }
-        .copy-btn:hover { background: #1a5fa8; }
-        .src-tag { display: inline-block; background: #e8f2fe; color: #205999; border-radius: 8px; padding: 3px 12px; font-size: 13px; white-space: nowrap; }
+        .news-category { margin-bottom: 30px; }
+        .news-category:last-child { margin-bottom: 0; }
+        .news-category h3 { color: var(--navy); font-size: 19px; margin-bottom: 16px; padding-left: 12px; border-left: 4px solid var(--accent); }
+        .entry { padding: 20px; background: var(--surface-2); border-radius: 14px; margin-bottom: 16px; }
+        .entry h4 { color: var(--navy); font-size: 18px; margin-bottom: 8px; }
+        .entry-desc { font-size: 15px; color: var(--soft); margin-bottom: 12px; }
+        .entry-link-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+        .entry-link { word-break: break-all; color: var(--accent); text-decoration: underline; font-size: 14px; }
+        .src-tag { display: inline-block; background: var(--surface); color: var(--accent); border: 1px solid var(--line); border-radius: 8px; padding: 3px 12px; font-size: 13px; font-weight: 600; white-space: nowrap; }
 
-        .note-box { margin-top: 24px; padding: 18px; background: #fff; border-radius: 12px; font-size: 15px; color: #555; }
-        .note-box p { margin-bottom: 10px; font-size: 15px; }
+        .note-box { margin-top: 24px; padding: 18px; background: var(--surface-2); border-radius: 12px; }
+        .note-box p { margin-bottom: 10px; font-size: 15px; color: var(--soft); }
         .note-box p:last-child { margin-bottom: 0; }
 
-        .nav-row { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
-        .btn { display: inline-block; background: #2d7dcf; color: #fff; text-decoration: none; padding: 11px 24px; border-radius: 10px; font-size: 15px; transition: background .2s, transform .2s; }
-        .btn:hover { background: #1a5fa8; transform: translateY(-2px); }
-        .btn.ghost { background: #fff; color: #2d7dcf; border: 1px solid #b9d8f2; }
+        .nav-row { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; }
+        .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 26px; border-radius: 12px; font-size: 15px; font-weight: 600; transition: background .2s, transform .2s; }
+        .btn:hover { background: var(--navy-2); transform: translateY(-2px); color: #fff; }
+        .btn.light { background: var(--surface); color: var(--accent); border: 1px solid var(--line); }
+        .btn.light:hover { background: var(--surface-2); }
 
-        .footer-text { margin-top: 55px; font-size: 15px; color: #666; line-height: 1.7; }
-        .link-style { color: #2d7dcf; word-break: break-all; text-decoration: underline; }
-        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: #f8f9fa; padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,0.12); color: #333; }
+        .site-footer { background: #0b2536; color: rgba(255,255,255,.82); padding: 36px 24px; margin-top: 56px; text-align: center; font-size: 15px; line-height: 1.8; }
+        .site-footer a { color: var(--accent-2); }
+        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.12); color: var(--ink); }
 
         @media (prefers-color-scheme: dark) {
-            body { background: linear-gradient(135deg, #0f1c2b, #142436); color: #eee; }
-            .topnav { background: rgba(20,36,54,0.92); border-bottom-color: #243b55; }
-            .topnav a { color: #b9d6f2; }
-            .topnav a:hover { background: #1c3048; color: #fff; }
-            .topnav a.active { background: #2d7dcf; color: #fff; }
-            .rss-block { background: #182839; }
-            .rss-item, .note-box { background: rgba(30, 48, 70, 0.92); }
-            .src-tag { background: #1c3048; color: #b9d6f2; }
-            p, .rss-desc, .note-box { color: #e6e6e6; }
-            .section-lead { color: #b9cbe0; }
-            #busuanzi_container_site_pv { background: #21303f; color: #ddd; }
+            :root{ --bg:#0c1822; --surface:#152633; --surface-2:#1d3342; --ink:#e7eef3; --soft:#a9bdcb; --line:#243947; --navy:#9fcbe6; --navy-2:#bcdcef; --accent:#4db6e6; --accent-2:#6fc6ec; --shadow:0 10px 30px rgba(0,0,0,.35); }
+            .topnav { background: rgba(12,24,34,.92); border-bottom-color: var(--line); }
+            .nav-links a { color: var(--soft); }
+            .nav-links a:hover { background: var(--surface-2); color: var(--ink); }
+            .nav-links a.active { background: var(--navy); color: #0b2536; }
+            #busuanzi_container_site_pv { background: var(--surface); color: var(--ink); }
         }
         @media (max-width: 640px) {
             h1 { font-size: 28px; }
-            .peace-icon { font-size: 52px; }
-            .rss-block { padding: 28px 20px; }
-            .topnav-inner { gap: 2px 12px; }
-            .topnav a { font-size: 14px; }
+            .content-card { padding: 26px 20px; }
+            .topnav-inner { justify-content: center; }
+            .nav-links { justify-content: center; }
+            .nav-links a { font-size: 14px; padding: 7px 10px; }
         }
     </style>
 </head>
 <body>
     <nav class="topnav" aria-label="站点导航">
         <div class="topnav-inner">
-            <a href="index.html">主页</a>
-            <a href="vision.html">和平愿景</a>
-            <a href="initiatives.html">和平倡议</a>
-            <a href="gallery.html">和平影像</a>
-            <a href="news.html" class="active">资讯订阅</a>
-            <a href="appeal.html">和平心声</a>
-            <a href="organizations.html">国际组织</a>
-            <a href="about.html">关于我们</a>
+            <a class="brand" href="index.html">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#0b3d5c"/><path d="M50 18v64M18 50h64M28 28l44 44M72 28L28 72" stroke="white" stroke-width="7" stroke-linecap="round"/></svg>
+                共护世界和平
+            </a>
+            <div class="nav-links">
+                <a href="index.html">主页</a>
+                <a href="vision.html">和平愿景</a>
+                <a href="initiatives.html">和平倡议</a>
+                <a href="gallery.html">和平影像</a>
+                <a href="news.html" class="active">和平资讯</a>
+                <a href="appeal.html">和平心声</a>
+                <a href="organizations.html">国际组织</a>
+                <a href="about.html">关于我们</a>
+            </div>
         </div>
     </nav>
 
     <div class="container">
         <header class="page-head">
-            <div class="peace-icon" aria-hidden="true">📰</div>
-            <h1>和平与人道资讯订阅</h1>
-            <div class="sub-title">Peace News RSS Feeds · 持续了解全球和平发展现状</div>
+            <div class="eyebrow">Peace News & Sources</div>
+            <h1>和平与人道资讯</h1>
+            <div class="sub-title">了解全球和平发展与人道动态的权威机构入口</div>
         </header>
 
-        <section class="rss-block">
-            <h2>权威资讯源 <span class="eng-decor">Authoritative Feeds</span></h2>
-            <p class="section-lead">下方整理了两类了解全球和平与人道动态的入口：标注「RSS」的源可复制链接导入 RSS 阅读器自动更新；标注「官网」的为机构官方新闻主页，可直接在浏览器中阅读。</p>
+        <section class="section">
+            <div class="content-card">
+                <div class="eyebrow">Authoritative Sources</div>
+                <h2>权威资讯入口</h2>
+                <p class="lead">下方整理了了解全球和平与人道动态的机构官方网站，按关注领域分类，可直接在浏览器中打开阅读。</p>
 
-            <div class="rss-category">
-                <h3>人道救援与难民保护 · 官网入口</h3>
-                <div class="rss-item">
-                    <h4>联合国难民署 UNHCR 新闻与故事</h4>
-                    <div class="rss-desc">难民与被迫流离失所者处境、跨国庇护、安置与重建生活的最新动态。</div>
-                    <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.unhcr.org/news-and-stories">https://www.unhcr.org/news-and-stories</a>
-                        <span class="src-tag">官网</span>
+                <div class="news-category">
+                    <h3>人道救援与难民保护</h3>
+                    <div class="entry">
+                        <h4>联合国难民署 UNHCR 新闻与故事</h4>
+                        <div class="entry-desc">难民与被迫流离失所者处境、跨国庇护、安置与重建生活的最新动态。</div>
+                        <div class="entry-link-row">
+                            <a class="entry-link" target="_blank" rel="noopener noreferrer" href="https://www.unhcr.org/news-and-stories">https://www.unhcr.org/news-and-stories</a>
+                            <span class="src-tag">官网</span>
+                        </div>
+                    </div>
+                    <div class="entry">
+                        <h4>红十字国际委员会 ICRC</h4>
+                        <div class="entry-desc">武装冲突中平民保护、战地医疗、被俘人员探视与国际人道法相关报道。</div>
+                        <div class="entry-link-row">
+                            <a class="entry-link" target="_blank" rel="noopener noreferrer" href="https://www.icrc.org/en">https://www.icrc.org/en</a>
+                            <span class="src-tag">官网</span>
+                        </div>
+                    </div>
+                    <div class="entry">
+                        <h4>无国界医生 MSF</h4>
+                        <div class="entry-desc">向战乱、灾难与医疗资源匮乏地区提供独立医疗救援的国际行动与现场记录。</div>
+                        <div class="entry-link-row">
+                            <a class="entry-link" target="_blank" rel="noopener noreferrer" href="https://www.msf.org/">https://www.msf.org/</a>
+                            <span class="src-tag">官网</span>
+                        </div>
                     </div>
                 </div>
-                <div class="rss-item">
-                    <h4>红十字国际委员会 ICRC</h4>
-                    <div class="rss-desc">武装冲突中平民保护、战地医疗、被俘人员探视与国际人道法相关报道。</div>
-                    <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.icrc.org/en">https://www.icrc.org/en</a>
-                        <span class="src-tag">官网</span>
-                    </div>
-                </div>
-                <div class="rss-item">
-                    <h4>无国界医生 MSF</h4>
-                    <div class="rss-desc">向战乱、灾难与医疗资源匮乏地区提供独立医疗救援的国际行动与现场记录。</div>
-                    <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.msf.org/">https://www.msf.org/</a>
-                        <span class="src-tag">官网</span>
-                    </div>
-                </div>
-            </div>
 
-            <div class="rss-category">
-                <h3>和平外交与多边协作 · 官网入口</h3>
-                <div class="rss-item">
-                    <h4>联合国新闻 UN News（英文）</h4>
-                    <div class="rss-desc">安理会与全球冲突调解、维和行动、外交和解、多边合作与发展议题的综合报道。</div>
-                    <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://news.un.org/en/">https://news.un.org/en/</a>
-                        <span class="src-tag">官网</span>
+                <div class="news-category">
+                    <h3>和平外交与多边协作</h3>
+                    <div class="entry">
+                        <h4>联合国新闻 UN News（英文）</h4>
+                        <div class="entry-desc">安理会与全球冲突调解、维和行动、外交和解、多边合作与发展议题的综合报道。</div>
+                        <div class="entry-link-row">
+                            <a class="entry-link" target="_blank" rel="noopener noreferrer" href="https://news.un.org/en/">https://news.un.org/en/</a>
+                            <span class="src-tag">官网</span>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="rss-category">
-                <h3>全球公共卫生与人道医疗 · RSS 订阅</h3>
-                <div class="rss-item">
-                    <h4>世界卫生组织 WHO 英文新闻</h4>
-                    <div class="rss-desc">全球公共卫生、疫病应对、疫苗与弱势群体健康相关官方动态，关注战乱与灾害地区的医疗处境。</div>
-                    <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.who.int/rss-feeds/news-english.xml">https://www.who.int/rss-feeds/news-english.xml</a>
-                        <button class="copy-btn" data-copy="https://www.who.int/rss-feeds/news-english.xml" type="button">复制</button>
-                        <span class="src-tag">RSS</span>
+                <div class="news-category">
+                    <h3>儿童保护与成长</h3>
+                    <div class="entry">
+                        <h4>联合国儿童基金会 UNICEF</h4>
+                        <div class="entry-desc">战区儿童保护、健康与教育、儿童权利与青少年跨文化交流相关内容。</div>
+                        <div class="entry-link-row">
+                            <a class="entry-link" target="_blank" rel="noopener noreferrer" href="https://www.unicef.org/">https://www.unicef.org/</a>
+                            <span class="src-tag">官网</span>
+                        </div>
                     </div>
                 </div>
-            </div>
 
-            <div class="rss-category">
-                <h3>儿童保护与成长 · 官网入口</h3>
-                <div class="rss-item">
-                    <h4>联合国儿童基金会 UNICEF</h4>
-                    <div class="rss-desc">战区儿童保护、健康与教育、儿童权利与青少年跨文化交流相关内容。</div>
-                    <div class="rss-link-row">
-                        <a class="rss-link" target="_blank" rel="noopener noreferrer" href="https://www.unicef.org/">https://www.unicef.org/</a>
-                        <span class="src-tag">官网</span>
-                    </div>
+                <div class="note-box">
+                    <p>提示：资讯由对应机构发布，内容与更新频率以官方页面为准；本站仅做整理与导航，不代表对具体报道立场的背书。</p>
+                    <p>以上入口均为机构官方网站，点击后在浏览器中直接打开即可阅读相关报道。</p>
                 </div>
-            </div>
-
-            <div class="note-box">
-                <p>提示：资讯由对应机构发布，内容与更新频率以官方页面为准；本站仅做整理与导航，不代表对具体报道立场的背书。</p>
-                <p>标注「官网」的入口为机构新闻主页，直接在浏览器打开即可阅读；标注「RSS」的源可复制后粘贴到 RSS 阅读器中持续订阅。</p>
             </div>
         </section>
 
-        <section class="rss-block">
-            <h2>如何使用 RSS <span class="eng-decor">How to Use</span></h2>
-            <p>RSS 是一种订阅资讯的方式：把源链接加入 RSS 阅读器后，相关机构发布的新内容会自动汇总到阅读器中，无需逐个访问网站。</p>
-            <p>常见步骤：选择一款 RSS 阅读器（网页版或客户端）→ 添加订阅 → 粘贴上方任一源链接 → 保存后即可持续阅读。多个来源可以分类管理，方便您从不同角度了解世界局势与人道动态。</p>
-            <div class="nav-row">
-                <a class="btn" href="appeal.html">聆听和平心声</a>
-                <a class="btn ghost" href="index.html">返回主页</a>
+        <section class="section">
+            <div class="content-card">
+                <div class="eyebrow">Stay Informed</div>
+                <h2>如何持续了解世界局势</h2>
+                <p>建议从权威机构发布的信息入手，多角度了解同一议题，避免被片面或情绪化的内容带偏判断。关注战乱地区平民、难民与儿童的处境，在尊重各机构中立与独立原则的前提下，保持基本的同情与关切。</p>
+                <div class="nav-row">
+                    <a class="btn" href="appeal.html">聆听和平心声</a>
+                    <a class="btn light" href="index.html">返回主页</a>
+                </div>
             </div>
         </section>
-
-        <footer class="footer-text">
-            © 共护世界和平 Peace For All 全球民间和平宣传站<br>
-            <a class="link-style" href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
-        </footer>
     </div>
+
+    <footer class="site-footer">
+        © 共护世界和平 Peace For All 全球民间和平宣传站<br>
+        <a href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+    </footer>
 
     <div id="busuanzi_container_site_pv">
         总访问量：<span id="busuanzi_value_site_pv"></span> 次 &nbsp;|&nbsp; 独立访客：<span id="busuanzi_value_site_uv"></span> 人
     </div>
     <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-    <script>
-        document.querySelectorAll('.copy-btn').forEach((el) => {
-            el.addEventListener('click', async () => {
-                const text = el.getAttribute('data-copy');
-                try {
-                    await navigator.clipboard.writeText(text);
-                    const old = el.innerText;
-                    el.innerText = '✅ 已复制';
-                    setTimeout(() => { el.innerText = old; }, 1500);
-                } catch (err) {
-                    alert('复制失败，请手动选中复制');
-                }
-            });
-        });
-    </script>
 </body>
 </html>

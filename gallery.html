@@ -6,7 +6,7 @@
     <meta name="description" content="共护世界和平站点的和平影像画廊：白鸽橄榄枝、孩童牵手、日出希望、海边安宁、大地光影与地球和平等意象，记录对和平生活的向往。">
     <meta name="keywords" content="和平影像,和平画廊,白鸽,反战意象,Peace Gallery,Peace For All,人文纪实">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#2d7dcf">
+    <meta name="theme-color" content="#0b3d5c">
     <link rel="canonical" href="https://www.xiangshanforum.com/gallery.html">
     <meta property="og:title" content="和平影像 · 共护世界和平 Peace For All">
     <meta property="og:description" content="以白鸽、孩童、日出、海岸、大地与地球等意象，记录对和平生活的向往。">
@@ -14,295 +14,311 @@
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.xiangshanforum.com/gallery.html">
     <meta name="twitter:card" content="summary">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%232d7dcf'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%230b3d5c'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
     <title>和平影像 · 共护世界和平 | 全球民间和平宣传站</title>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Helvetica, Arial, sans-serif; }
+        :root{
+            --bg:#f5f8fb; --surface:#ffffff; --surface-2:#eef4f8; --ink:#1d2b38; --soft:#566777; --line:#e1ebf1;
+            --navy:#0b3d5c; --navy-2:#13537d; --accent:#1286c4; --accent-2:#18a3d6; --amber:#e8a33d;
+            --radius:16px; --shadow:0 10px 30px rgba(11,61,92,.10);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Arial, sans-serif; }
         html { scroll-behavior: smooth; }
-        body { background: linear-gradient(135deg, #e6f4ff, #f0f9ff); min-height: 100vh; padding: 0 16px 60px; color: #222; line-height: 1.75; }
-        .container { max-width: 1000px; margin: 0 auto; text-align: center; }
+        body { background: var(--bg); min-height: 100vh; color: var(--ink); line-height: 1.75; }
+        .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+        a { color: var(--accent); }
 
-        .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid #dbeafe; }
-        .topnav-inner { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: center; padding: 12px 16px; }
-        .topnav a { color: #245b99; text-decoration: none; font-size: 15px; padding: 4px 6px; border-radius: 6px; transition: background .2s, color .2s; }
-        .topnav a:hover { background: #edf6ff; color: #1a4b8c; }
-        .topnav a.active { background: #2d7dcf; color: #fff; }
+        .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+        .topnav-inner { max-width: 1080px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; padding: 14px 24px; }
+        .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; font-weight: 700; font-size: 18px; letter-spacing: .5px; }
+        .brand svg { width: 28px; height: 28px; }
+        .nav-links { display: flex; flex-wrap: wrap; gap: 2px 4px; }
+        .nav-links a { color: var(--soft); text-decoration: none; font-size: 15px; padding: 8px 12px; border-radius: 10px; transition: background .2s, color .2s; }
+        .nav-links a:hover { background: var(--surface-2); color: var(--navy); }
+        .nav-links a.active { background: var(--navy); color: #fff; }
 
-        .page-head { padding: 50px 0 26px; }
-        .peace-icon { font-size: 62px; color: #2d7dcf; margin: 0 0 18px; }
-        h1 { font-size: 38px; color: #1a4b8c; margin-bottom: 16px; line-height: 1.3; font-weight: 600; }
-        .sub-title { font-size: 19px; color: #446896; margin-bottom: 18px; letter-spacing: 2px; }
+        .page-head { padding: 56px 0 24px; }
+        .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: 3px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+        h1 { font-size: 38px; color: var(--navy); margin-bottom: 14px; line-height: 1.3; font-weight: 700; }
+        .sub-title { font-size: 18px; color: var(--soft); letter-spacing: 1px; }
 
-        .content-card { background: rgba(255,255,255,0.92); border-radius: 18px; padding: 40px 36px; margin: 30px 0; box-shadow: 0 6px 24px rgba(45,125,207,0.13); text-align: left; }
-        h2 { color: #245b99; margin-bottom: 20px; font-size: 26px; text-align: center; }
-        .eng-decor { font-size: 17px; color: #7088a8; font-weight: normal; margin-left: 10px; }
-        p { font-size: 17px; line-height: 1.85; color: #333; margin-bottom: 18px; text-align: justify; }
-        .section-lead { text-align: center; color: #557; font-size: 16px; margin-bottom: 26px; }
-
-        .banner { width: 100%; border-radius: 14px; margin: 0 0 26px; display: block; }
-        .banner svg { width: 100%; height: auto; display: block; border-radius: 14px; }
+        .section { padding: 40px 0 0; }
+        .content-card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 36px 32px; margin: 28px 0; }
+        h2 { color: var(--navy); font-size: 28px; font-weight: 700; margin-bottom: 18px; }
+        h2 .eng-decor { font-size: 16px; color: var(--soft); font-weight: 500; margin-left: 10px; }
+        p { font-size: 17px; line-height: 1.85; color: var(--ink); margin-bottom: 18px; }
+        .lead { color: var(--soft); font-size: 17px; max-width: 740px; margin-bottom: 26px; }
 
         .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
-        .g-item { background: #fff; border: 1px solid #dbeafe; border-radius: 16px; overflow: hidden; transition: transform .2s, box-shadow .2s; }
-        .g-item:hover { transform: translateY(-4px); box-shadow: 0 10px 26px rgba(45,125,207,0.18); }
+        .g-item { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; transition: transform .2s, box-shadow .2s, border-color .2s; }
+        .g-item:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--accent); }
         .g-item .g-img { width: 100%; height: 190px; overflow: hidden; }
         .g-item .g-img svg { width: 100%; height: 100%; display: block; }
         .g-body { padding: 20px 22px; }
-        .g-body h3 { color: #1a4b8c; font-size: 19px; margin-bottom: 8px; }
-        .g-body p { font-size: 15px; color: #555; margin: 0; text-align: left; }
+        .g-body h3 { color: var(--navy); font-size: 19px; margin-bottom: 8px; }
+        .g-body p { font-size: 15px; color: var(--soft); margin: 0; }
 
-        .nav-row { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
-        .btn { display: inline-block; background: #2d7dcf; color: #fff; text-decoration: none; padding: 11px 24px; border-radius: 10px; font-size: 15px; transition: background .2s, transform .2s; }
-        .btn:hover { background: #1a5fa8; transform: translateY(-2px); }
-        .btn.ghost { background: #fff; color: #2d7dcf; border: 1px solid #b9d8f2; }
+        .nav-row { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; }
+        .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 26px; border-radius: 12px; font-size: 15px; font-weight: 600; transition: background .2s, transform .2s; }
+        .btn:hover { background: var(--navy-2); transform: translateY(-2px); color: #fff; }
+        .btn.light { background: var(--surface); color: var(--accent); border: 1px solid var(--line); }
+        .btn.light:hover { background: var(--surface-2); }
 
-        .footer-text { margin-top: 55px; font-size: 15px; color: #666; line-height: 1.7; }
-        .link-style { color: #2d7dcf; word-break: break-all; text-decoration: underline; }
-        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: #f8f9fa; padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,0.12); color: #333; }
+        .site-footer { background: #0b2536; color: rgba(255,255,255,.82); padding: 36px 24px; margin-top: 56px; text-align: center; font-size: 15px; line-height: 1.8; }
+        .site-footer a { color: var(--accent-2); }
+        #busuanzi_container_site_pv { position: fixed; right: 20px; bottom: 20px; background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.12); color: var(--ink); }
 
         @media (prefers-color-scheme: dark) {
-            body { background: linear-gradient(135deg, #0f1c2b, #142436); color: #eee; }
-            .topnav { background: rgba(20,36,54,0.92); border-bottom-color: #243b55; }
-            .topnav a { color: #b9d6f2; }
-            .topnav a:hover { background: #1c3048; color: #fff; }
-            .topnav a.active { background: #2d7dcf; color: #fff; }
-            .content-card { background: rgba(30, 48, 70, 0.92); }
-            p, .g-body p { color: #e6e6e6; }
-            .g-item { background: rgba(30, 48, 70, 0.92); }
-            .section-lead { color: #b9cbe0; }
-            #busuanzi_container_site_pv { background: #21303f; color: #ddd; }
+            :root{ --bg:#0c1822; --surface:#152633; --surface-2:#1d3342; --ink:#e7eef3; --soft:#a9bdcb; --line:#243947; --navy:#9fcbe6; --navy-2:#bcdcef; --accent:#4db6e6; --accent-2:#6fc6ec; --shadow:0 10px 30px rgba(0,0,0,.35); }
+            .topnav { background: rgba(12,24,34,.92); border-bottom-color: var(--line); }
+            .nav-links a { color: var(--soft); }
+            .nav-links a:hover { background: var(--surface-2); color: var(--ink); }
+            .nav-links a.active { background: var(--navy); color: #0b2536; }
+            #busuanzi_container_site_pv { background: var(--surface); color: var(--ink); }
         }
         @media (max-width: 640px) {
             h1 { font-size: 28px; }
-            .peace-icon { font-size: 52px; }
-            .content-card { padding: 28px 20px; }
-            .topnav-inner { gap: 2px 12px; }
-            .topnav a { font-size: 14px; }
+            .content-card { padding: 26px 20px; }
+            .topnav-inner { justify-content: center; }
+            .nav-links { justify-content: center; }
+            .nav-links a { font-size: 14px; padding: 7px 10px; }
         }
     </style>
 </head>
 <body>
     <nav class="topnav" aria-label="站点导航">
         <div class="topnav-inner">
-            <a href="index.html">主页</a>
-            <a href="vision.html">和平愿景</a>
-            <a href="initiatives.html">和平倡议</a>
-            <a href="gallery.html" class="active">和平影像</a>
-            <a href="news.html">资讯订阅</a>
-            <a href="appeal.html">和平心声</a>
-            <a href="organizations.html">国际组织</a>
-            <a href="about.html">关于我们</a>
+            <a class="brand" href="index.html">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#0b3d5c"/><path d="M50 18v64M18 50h64M28 28l44 44M72 28L28 72" stroke="white" stroke-width="7" stroke-linecap="round"/></svg>
+                共护世界和平
+            </a>
+            <div class="nav-links">
+                <a href="index.html">主页</a>
+                <a href="vision.html">和平愿景</a>
+                <a href="initiatives.html">和平倡议</a>
+                <a href="gallery.html" class="active">和平影像</a>
+                <a href="news.html">和平资讯</a>
+                <a href="appeal.html">和平心声</a>
+                <a href="organizations.html">国际组织</a>
+                <a href="about.html">关于我们</a>
+            </div>
         </div>
     </nav>
 
     <div class="container">
         <header class="page-head">
-            <div class="peace-icon" aria-hidden="true">🌅</div>
+            <div class="eyebrow">Peace Gallery</div>
             <h1>和平人文影像</h1>
-            <div class="sub-title">Peace Gallery · 记录对安宁生活的向往</div>
+            <div class="sub-title">记录对安宁生活的向往</div>
         </header>
 
-        <section class="content-card">
-            <h2>意象画廊 <span class="eng-decor">Gallery</span></h2>
-            <p class="section-lead">白鸽、孩童、日出、海岸、大地与地球——这些朴素的意象，承载着人们对和平、友谊与家园的共同向往。</p>
-            <div class="gallery-grid">
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="白鸽与橄榄枝">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="600" height="380" fill="#dbeeff"/>
-                            <circle cx="300" cy="180" r="90" fill="#ffffff" opacity="0.6"/>
-                            <path d="M300 110c14 0 24 10 28 22 18-5 32 5 36 20 16 3 24 18 20 30-5 15-20 20-34 16-8 11-24 15-38 11-12 10-30 8-40-5-16 1-28-10-26-26-12-8-12-24 0-32 3-14 18-22 32-17 5-11 16-19 32-19z" fill="#ffffff"/>
-                            <path d="M270 210l-56 24 58-5 14 20 12-24 56-12-58 3z" fill="#f2f7fc"/>
-                        </svg>
+        <section class="section">
+            <div class="content-card">
+                <div class="eyebrow">Gallery</div>
+                <h2>意象画廊</h2>
+                <p class="lead">白鸽、孩童、日出、海岸、大地与地球——这些朴素的意象，承载着人们对和平、友谊与家园的共同向往。</p>
+                <div class="gallery-grid">
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="白鸽与橄榄枝">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="380" fill="#dbeeff"/>
+                                <circle cx="300" cy="180" r="90" fill="#ffffff" opacity="0.6"/>
+                                <path d="M300 110c14 0 24 10 28 22 18-5 32 5 36 20 16 3 24 18 20 30-5 15-20 20-34 16-8 11-24 15-38 11-12 10-30 8-40-5-16 1-28-10-26-26-12-8-12-24 0-32 3-14 18-22 32-17 5-11 16-19 32-19z" fill="#ffffff"/>
+                                <path d="M270 210l-56 24 58-5 14 20 12-24 56-12-58 3z" fill="#f2f7fc"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>白鸽与橄榄枝</h3>
+                            <p>白鸽自古以来就是和平的信使，橄榄枝象征放下武器、传递安宁，代表人们对不再冲突、彼此安好的期盼。</p>
+                        </div>
                     </div>
-                    <div class="g-body">
-                        <h3>白鸽与橄榄枝</h3>
-                        <p>白鸽自古以来就是和平的信使，橄榄枝象征放下武器、传递安宁，代表人们对不再冲突、彼此安好的期盼。</p>
-                    </div>
-                </div>
 
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="孩童牵手">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="600" height="380" fill="#fbe3c2"/>
-                            <circle cx="300" cy="150" r="60" fill="#fff4d6" opacity="0.85"/>
-                            <g fill="#8a5a6b">
-                                <circle cx="220" cy="210" r="22"/><path d="M220 232l-26 78h52z"/>
-                                <circle cx="300" cy="198" r="26"/><path d="M300 224l-30 86h60z"/>
-                                <circle cx="380" cy="210" r="22"/><path d="M380 232l-26 78h52z"/>
-                            </g>
-                            <path d="M200 262 Q300 296 400 262" stroke="#8a5a6b" stroke-width="8" fill="none" stroke-linecap="round"/>
-                        </svg>
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="孩童牵手">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="380" fill="#fbe3c2"/>
+                                <circle cx="300" cy="150" r="60" fill="#fff4d6" opacity="0.85"/>
+                                <g fill="#8a5a6b">
+                                    <circle cx="220" cy="210" r="22"/><path d="M220 232l-26 78h52z"/>
+                                    <circle cx="300" cy="198" r="26"/><path d="M300 224l-30 86h60z"/>
+                                    <circle cx="380" cy="210" r="22"/><path d="M380 232l-26 78h52z"/>
+                                </g>
+                                <path d="M200 262 Q300 296 400 262" stroke="#8a5a6b" stroke-width="8" fill="none" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>孩童牵手</h3>
+                            <p>不同肤色、不同背景的孩子手拉手，象征下一代之间天然的友谊与和解。童年的友善，是未来和平的种子。</p>
+                        </div>
                     </div>
-                    <div class="g-body">
-                        <h3>孩童牵手</h3>
-                        <p>不同肤色、不同背景的孩子手拉手，象征下一代之间天然的友谊与和解。童年的友善，是未来和平的种子。</p>
-                    </div>
-                </div>
 
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="日出希望">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset="1" stop-color="#ff9d76"/></linearGradient></defs>
-                            <rect width="600" height="380" fill="url(#sun)"/>
-                            <circle cx="300" cy="220" r="70" fill="#fff3d0"/>
-                            <path d="M0 300 Q300 260 600 300 L600 380 L0 380 Z" fill="#e8856b" opacity="0.6"/>
-                        </svg>
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="日出希望">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <defs><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd98a"/><stop offset="1" stop-color="#ff9d76"/></linearGradient></defs>
+                                <rect width="600" height="380" fill="url(#sun)"/>
+                                <circle cx="300" cy="220" r="70" fill="#fff3d0"/>
+                                <path d="M0 300 Q300 260 600 300 L600 380 L0 380 Z" fill="#e8856b" opacity="0.6"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>日出希望</h3>
+                            <p>每一次黎明都是新的开始。朝阳驱散长夜，寓意即便经历动荡，人们仍有机会重建安宁、迎接希望。</p>
+                        </div>
                     </div>
-                    <div class="g-body">
-                        <h3>日出希望</h3>
-                        <p>每一次黎明都是新的开始。朝阳驱散长夜，寓意即便经历动荡，人们仍有机会重建安宁、迎接希望。</p>
-                    </div>
-                </div>
 
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="海边安宁">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="600" height="380" fill="#cfe8f5"/>
-                            <rect y="220" width="600" height="160" fill="#8fc7e0"/>
-                            <path d="M0 240 Q150 225 300 240 T600 240" stroke="#ffffff" stroke-width="5" fill="none" opacity="0.7"/>
-                            <circle cx="470" cy="110" r="42" fill="#fff6d8"/>
-                        </svg>
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="海边安宁">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="380" fill="#cfe8f5"/>
+                                <rect y="220" width="600" height="160" fill="#8fc7e0"/>
+                                <path d="M0 240 Q150 225 300 240 T600 240" stroke="#ffffff" stroke-width="5" fill="none" opacity="0.7"/>
+                                <circle cx="470" cy="110" r="42" fill="#fff6d8"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>海边安宁</h3>
+                            <p>平静辽阔的海面与柔和天光，代表人们向往的安稳生活：没有惊扰，没有恐惧，只有平和与从容。</p>
+                        </div>
                     </div>
-                    <div class="g-body">
-                        <h3>海边安宁</h3>
-                        <p>平静辽阔的海面与柔和天光，代表人们向往的安稳生活：没有惊扰，没有恐惧，只有平和与从容。</p>
-                    </div>
-                </div>
 
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="大地温柔光影">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="600" height="380" fill="#e6f0d8"/>
-                            <path d="M0 280 Q180 220 360 275 T600 265 L600 380 L0 380 Z" fill="#b9d49a"/>
-                            <circle cx="150" cy="110" r="48" fill="#fff2c2"/>
-                        </svg>
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="大地温柔光影">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="380" fill="#e6f0d8"/>
+                                <path d="M0 280 Q180 220 360 275 T600 265 L600 380 L0 380 Z" fill="#b9d49a"/>
+                                <circle cx="150" cy="110" r="48" fill="#fff2c2"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>大地光影</h3>
+                            <p>家园与土地承载着普通人的日常。温暖的光影落在田野之上，象征对故土、家庭与安居乐业的珍视。</p>
+                        </div>
                     </div>
-                    <div class="g-body">
-                        <h3>大地光影</h3>
-                        <p>家园与土地承载着普通人的日常。温暖的光影落在田野之上，象征对故土、家庭与安居乐业的珍视。</p>
-                    </div>
-                </div>
 
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="地球与和平">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="600" height="380" fill="#d9ecf7"/>
-                            <circle cx="300" cy="190" r="100" fill="#7fb8d8"/>
-                            <path d="M240 150q30-20 60 0t60 0M230 210q40 25 80 0t80 0" stroke="#eaf4ea" stroke-width="10" fill="none" opacity="0.8"/>
-                        </svg>
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="地球与和平">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="380" fill="#d9ecf7"/>
+                                <circle cx="300" cy="190" r="100" fill="#7fb8d8"/>
+                                <path d="M240 150q30-20 60 0t60 0M230 210q40 25 80 0t80 0" stroke="#eaf4ea" stroke-width="10" fill="none" opacity="0.8"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>地球与和平</h3>
+                            <p>地球是全体人类共同的家园。和平关乎每一个大陆、每一座岛屿，需要不同国家的人相互守望、共同守护。</p>
+                        </div>
                     </div>
-                    <div class="g-body">
-                        <h3>地球与和平</h3>
-                        <p>地球是全体人类共同的家园。和平关乎每一个大陆、每一座岛屿，需要不同国家的人相互守望、共同守护。</p>
-                    </div>
-                </div>
 
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="跨越国界的握手">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="600" height="380" fill="#e6f1fb"/>
-                            <circle cx="300" cy="180" r="90" fill="#ffffff" opacity="0.55"/>
-                            <path d="M150 200q60-50 120-10l30 20-28 24-30-18q-42-26-92-16z" fill="#f4c9a8"/>
-                            <path d="M450 200q-60-50-120-10l-30 20 28 24 30-18q42-26 92-16z" fill="#e8b893"/>
-                            <path d="M270 200l30 22 30-22" stroke="#8a6a55" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="跨越国界的握手">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="380" fill="#e6f1fb"/>
+                                <circle cx="300" cy="180" r="90" fill="#ffffff" opacity="0.55"/>
+                                <path d="M150 200q60-50 120-10l30 20-28 24-30-18q-42-26-92-16z" fill="#f4c9a8"/>
+                                <path d="M450 200q-60-50-120-10l-30 20 28 24 30-18q42-26 92-16z" fill="#e8b893"/>
+                                <path d="M270 200l30 22 30-22" stroke="#8a6a55" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>握手与合作</h3>
+                            <p>跨越国界与立场的握手，代表以协商、合作取代对立对抗。共同的善意让分歧回到谈判桌前。</p>
+                        </div>
                     </div>
-                    <div class="g-body">
-                        <h3>握手与合作</h3>
-                        <p>跨越国界与立场的握手，代表以协商、合作取代对立对抗。共同的善意让分歧回到谈判桌前。</p>
-                    </div>
-                </div>
 
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="连接两岸的桥梁">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="600" height="380" fill="#dceef7"/>
-                            <rect y="230" width="600" height="150" fill="#9ccce0"/>
-                            <path d="M80 230 Q300 120 520 230" stroke="#b98a5e" stroke-width="16" fill="none"/>
-                            <path d="M80 230 L520 230" stroke="#b98a5e" stroke-width="10"/>
-                            <circle cx="470" cy="100" r="38" fill="#fff6d8"/>
-                        </svg>
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="连接两岸的桥梁">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="380" fill="#dceef7"/>
+                                <rect y="230" width="600" height="150" fill="#9ccce0"/>
+                                <path d="M80 230 Q300 120 520 230" stroke="#b98a5e" stroke-width="16" fill="none"/>
+                                <path d="M80 230 L520 230" stroke="#b98a5e" stroke-width="10"/>
+                                <circle cx="470" cy="100" r="38" fill="#fff6d8"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>文明之桥</h3>
+                            <p>桥梁连接此岸与彼岸，象征不同文明、语言与群体之间的理解与往来。对话架起桥梁，隔阂由此消解。</p>
+                        </div>
                     </div>
-                    <div class="g-body">
-                        <h3>文明之桥</h3>
-                        <p>桥梁连接此岸与彼岸，象征不同文明、语言与群体之间的理解与往来。对话架起桥梁，隔阂由此消解。</p>
-                    </div>
-                </div>
 
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="不同肤色的人们并肩站立">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="600" height="380" fill="#e6f1fb"/>
-                            <circle cx="300" cy="150" r="70" fill="#ffffff" opacity="0.55"/>
-                            <g>
-                                <circle cx="190" cy="200" r="24" fill="#c98a5e"/><path d="M190 224l-28 84h56z" fill="#c98a5e"/>
-                                <circle cx="300" cy="188" r="28" fill="#8a5a3b"/><path d="M300 216l-32 92h64z" fill="#8a5a3b"/>
-                                <circle cx="410" cy="200" r="24" fill="#5e4636"/><path d="M410 224l-28 84h56z" fill="#5e4636"/>
-                            </g>
-                            <path d="M162 258 Q300 292 438 258" stroke="#2d7dcf" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.6"/>
-                        </svg>
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="不同肤色的人们并肩站立">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="380" fill="#e6f1fb"/>
+                                <circle cx="300" cy="150" r="70" fill="#ffffff" opacity="0.55"/>
+                                <g>
+                                    <circle cx="190" cy="200" r="24" fill="#c98a5e"/><path d="M190 224l-28 84h56z" fill="#c98a5e"/>
+                                    <circle cx="300" cy="188" r="28" fill="#8a5a3b"/><path d="M300 216l-32 92h64z" fill="#8a5a3b"/>
+                                    <circle cx="410" cy="200" r="24" fill="#5e4636"/><path d="M410 224l-28 84h56z" fill="#5e4636"/>
+                                </g>
+                                <path d="M162 258 Q300 292 438 258" stroke="#1286c4" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.6"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>多元并肩</h3>
+                            <p>不同肤色、不同背景的人并肩而立，象征多元社会中的相互接纳。差异不应把人分开，而能让彼此站在一起。</p>
+                        </div>
                     </div>
-                    <div class="g-body">
-                        <h3>多元并肩</h3>
-                        <p>不同肤色、不同背景的人并肩而立，象征多元社会中的相互接纳。差异不应把人分开，而能让彼此站在一起。</p>
-                    </div>
-                </div>
 
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="长出新芽的橄榄枝">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="600" height="380" fill="#e6f0d8"/>
-                            <circle cx="300" cy="180" r="90" fill="#ffffff" opacity="0.5"/>
-                            <path d="M170 260 Q300 180 430 120" stroke="#7fa86a" stroke-width="10" fill="none" stroke-linecap="round"/>
-                            <g fill="#9cc484">
-                                <ellipse cx="250" cy="205" rx="26" ry="12" transform="rotate(-30 250 205)"/>
-                                <ellipse cx="320" cy="170" rx="26" ry="12" transform="rotate(-25 320 170)"/>
-                                <ellipse cx="385" cy="140" rx="24" ry="11" transform="rotate(-20 385 140)"/>
-                            </g>
-                            <circle cx="180" cy="120" r="34" fill="#fff2c2" opacity="0.85"/>
-                        </svg>
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="长出新芽的橄榄枝">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="380" fill="#e6f0d8"/>
+                                <circle cx="300" cy="180" r="90" fill="#ffffff" opacity="0.5"/>
+                                <path d="M170 260 Q300 180 430 120" stroke="#7fa86a" stroke-width="10" fill="none" stroke-linecap="round"/>
+                                <g fill="#9cc484">
+                                    <ellipse cx="250" cy="205" rx="26" ry="12" transform="rotate(-30 250 205)"/>
+                                    <ellipse cx="320" cy="170" rx="26" ry="12" transform="rotate(-25 320 170)"/>
+                                    <ellipse cx="385" cy="140" rx="24" ry="11" transform="rotate(-20 385 140)"/>
+                                </g>
+                                <circle cx="180" cy="120" r="34" fill="#fff2c2" opacity="0.85"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>橄榄枝新芽</h3>
+                            <p>折断后重新抽芽的枝条，象征和平需要耐心培育。哪怕经历创伤，善意与和解仍能慢慢生长、重回枝头。</p>
+                        </div>
                     </div>
-                    <div class="g-body">
-                        <h3>橄榄枝新芽</h3>
-                        <p>折断后重新抽芽的枝条，象征和平需要耐心培育。哪怕经历创伤，善意与和解仍能慢慢生长、重回枝头。</p>
-                    </div>
-                </div>
 
-                <div class="g-item">
-                    <div class="g-img" role="img" aria-label="纸飞机飞向远方">
-                        <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="600" height="380" fill="#d9ecf7"/>
-                            <path d="M120 260 Q300 120 480 170" stroke="#9cc3de" stroke-width="4" fill="none" stroke-dasharray="10 10"/>
-                            <path d="M420 130l90 40-92 34 20-32z" fill="#ffffff"/>
-                            <path d="M420 130l18 42 72 22z" fill="#eaf4fb"/>
-                            <ellipse cx="170" cy="290" rx="46" ry="18" fill="#ffffff" opacity="0.7"/>
-                            <ellipse cx="260" cy="300" rx="36" ry="15" fill="#ffffff" opacity="0.6"/>
-                        </svg>
-                    </div>
-                    <div class="g-body">
-                        <h3>书信与纸飞机</h3>
-                        <p>一架纸飞机载着朴素的心声飞向远方，象征沟通与善意的传递。一句问候、一份理解，都可能跨越隔阂抵达他人。</p>
+                    <div class="g-item">
+                        <div class="g-img" role="img" aria-label="纸飞机飞向远方">
+                            <svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="600" height="380" fill="#d9ecf7"/>
+                                <path d="M120 260 Q300 120 480 170" stroke="#9cc3de" stroke-width="4" fill="none" stroke-dasharray="10 10"/>
+                                <path d="M420 130l90 40-92 34 20-32z" fill="#ffffff"/>
+                                <path d="M420 130l18 42 72 22z" fill="#eaf4fb"/>
+                                <ellipse cx="170" cy="290" rx="46" ry="18" fill="#ffffff" opacity="0.7"/>
+                                <ellipse cx="260" cy="300" rx="36" ry="15" fill="#ffffff" opacity="0.6"/>
+                            </svg>
+                        </div>
+                        <div class="g-body">
+                            <h3>书信与纸飞机</h3>
+                            <p>一架纸飞机载着朴素的心声飞向远方，象征沟通与善意的传递。一句问候、一份理解，都可能跨越隔阂抵达他人。</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="content-card">
-            <h2>影像背后的心愿 <span class="eng-decor">The Wish Behind</span></h2>
-            <p>这些意象不指向某个具体事件，而是表达一种朴素而普遍的心愿：愿世界少一些冲突与仇恨，多一些理解与善意；愿每一个孩子都能在和平中长大，愿每一片土地都能安享宁静。</p>
-            <p>和平需要被看见、被讲述、被传递。如果这些画面触动了您，欢迎把这份对安宁的向往分享给身边更多人。</p>
-            <div class="nav-row">
-                <a class="btn" href="news.html">查看和平资讯</a>
-                <a class="btn ghost" href="index.html">返回主页</a>
+        <section class="section">
+            <div class="content-card">
+                <div class="eyebrow">The Wish Behind</div>
+                <h2>影像背后的心愿</h2>
+                <p>这些意象不指向某个具体事件，而是表达一种朴素而普遍的心愿：愿世界少一些冲突与仇恨，多一些理解与善意；愿每一个孩子都能在和平中长大，愿每一片土地都能安享宁静。</p>
+                <p>和平需要被看见、被讲述、被传递。如果这些画面触动了您，欢迎把这份对安宁的向往分享给身边更多人。</p>
+                <div class="nav-row">
+                    <a class="btn" href="news.html">查看和平资讯</a>
+                    <a class="btn light" href="index.html">返回主页</a>
+                </div>
             </div>
         </section>
-
-        <footer class="footer-text">
-            © 共护世界和平 Peace For All 全球民间和平宣传站<br>
-            <a class="link-style" href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
-        </footer>
     </div>
+
+    <footer class="site-footer">
+        © 共护世界和平 Peace For All 全球民间和平宣传站<br>
+        <a href="https://github.com/sonefly/songfei" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+    </footer>
 
     <div id="busuanzi_container_site_pv">
         总访问量：<span id="busuanzi_value_site_pv"></span> 次 &nbsp;|&nbsp; 独立访客：<span id="busuanzi_value_site_uv"></span> 人
