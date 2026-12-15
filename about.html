@@ -175,17 +175,17 @@
         </section>
 
         <section class="support-block" id="support">
-            <h3>站点运维自愿资助 <span class="eng-decor">Voluntary Site Support</span></h3>
+            <h3 data-en="Voluntary Support for Site Upkeep">站点运维自愿资助</h3>
             <p data-en="This free grassroots page offers no paid service. Keeping it online requires ongoing fixed costs for the domain, overseas hosting and visual updates. If you value this free sharing of peace ideas, you may contribute a small voluntary amount to daily upkeep; all support is entirely voluntary, with no goods or services in return.">本站为免费民间理念分享页面，无任何付费服务。长期线上展示需要持续承担域名年费、海外服务器租赁、图文素材更新等固定成本。如您认可本站免费分享和平思想的行为，可自愿小额资助站点日常运维；所有资助完全自愿，无任何实物、服务回报。</p>
-            <p>运维资助渠道：<a href="https://wise.com/pay/me/feis151" target="_blank" rel="noopener noreferrer" class="link-style">https://wise.com/pay/me/feis151</a></p>
+            <p><span data-en="Support channels:">运维资助渠道：</span><a href="https://wise.com/pay/me/feis151" target="_blank" rel="noopener noreferrer" class="link-style">https://wise.com/pay/me/feis151</a></p>
             <div class="qr-grid">
                 <figure class="qr-card">
                     <img src="qr_alipay.webp" alt="支付宝收款二维码 Alipay QR code" width="820" height="939" loading="eager">
-                    <figcaption>支付宝 · Alipay<em data-en="Scan or press and hold to identify">长按或扫码识别</em></figcaption>
+                    <figcaption><span data-en="Alipay">支付宝 · Alipay</span><em data-en="Scan or long-press to identify">长按或扫码识别</em></figcaption>
                 </figure>
                 <figure class="qr-card">
                     <img src="qr_wechat.webp" alt="微信收款二维码 WeChat QR code" width="820" height="939" loading="eager">
-                    <figcaption>微信 · WeChat<em data-en="Scan or press and hold to identify">长按或扫码识别</em></figcaption>
+                    <figcaption><span data-en="WeChat">微信 · WeChat</span><em data-en="Scan or long-press to identify">长按或扫码识别</em></figcaption>
                 </figure>
             </div>
             <p style="margin-top:14px;">
@@ -261,12 +261,15 @@ BIC/SWIFT: EZYRGB2LDPB
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.style.display = 'none'; });
 
         copyBtn.addEventListener('click', async () => {
+            var en = document.documentElement.getAttribute('lang') === 'en';
+            var zhLabel = copyBtn.getAttribute('data-zh') || '一键复制全部信息';
+            var enLabel = copyBtn.getAttribute('data-en') || 'Copy all details';
             try {
                 await navigator.clipboard.writeText(bankText);
-                copyBtn.innerText = '✅ 已复制';
-                setTimeout(() => { copyBtn.innerText = '一键复制全部信息'; }, 1500);
+                copyBtn.innerText = en ? '✅ Copied' : '✅ 已复制';
+                setTimeout(() => { copyBtn.innerText = en ? enLabel : zhLabel; }, 1500);
             } catch (err) {
-                alert('复制失败，请手动选中复制');
+                alert(en ? 'Copy failed. Please select and copy manually.' : '复制失败，请手动选中复制');
             }
         });
     </script>
