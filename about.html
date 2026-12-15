@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="关于共护世界和平站点：站点定位、非营利与内容边界说明、合规免责声明，以及维持站点日常运维的自愿资助渠道与银行汇款信息。">
-    <meta name="keywords" content="关于我们,站点说明,非营利,合规免责,运维资助,和平宣传站,Peace For All">
+    <meta name="description" content="关于共护世界和平站点：站点定位、非营利与内容边界说明，以及维持站点日常运维的自愿资助渠道与银行汇款信息。">
+    <meta name="keywords" content="关于我们,站点说明,非营利,运维资助,和平宣传站,Peace For All">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#0b3d5c">
     <link rel="canonical" href="https://www.xiangshanforum.com/about.html">
     <meta property="og:title" content="关于我们 · 共护世界和平 Peace For All">
-    <meta property="og:description" content="站点定位、非营利与合规免责说明，以及维持站点日常运维的自愿资助渠道。">
+    <meta property="og:description" content="站点定位、非营利说明，以及维持站点日常运维的自愿资助渠道。">
     <meta property="og:locale" content="zh_CN">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://www.xiangshanforum.com/about.html">
@@ -19,7 +19,7 @@
     <style>
         :root{
             --bg:#f5f8fb; --surface:#ffffff; --surface-2:#eef4f8; --ink:#1d2b38; --soft:#566777; --line:#e1ebf1;
-            --navy:#0b3d5c; --navy-2:#13537d; --accent:#1286c4; --accent-2:#18a3d6; --amber:#e8a33d;
+            --navy:#0b3d5c; --navy-2:#13537d; --accent:#1286c4; --accent-2:#18a3d6; --amber:#e8a33d,
             --radius:16px; --shadow:0 10px 30px rgba(11,61,92,.10);
         }
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Arial, sans-serif; }
@@ -27,7 +27,6 @@
         body { background: var(--bg); min-height: 100vh; color: var(--ink); line-height: 1.75; }
         .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
         a { color: var(--accent); }
-
         .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
         .topnav-inner { max-width: 1080px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; padding: 14px 24px; }
         .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; font-weight: 700; font-size: 18px; letter-spacing: .5px; }
@@ -36,70 +35,64 @@
         .nav-links a { color: var(--soft); text-decoration: none; font-size: 15px; padding: 8px 12px; border-radius: 10px; transition: background .2s, color .2s; }
         .nav-links a:hover { background: var(--surface-2); color: var(--navy); }
         .nav-links a.active { background: var(--navy); color: #fff; }
-
         .page-head { padding: 56px 0 24px; }
         .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: 3px; font-size: 13px; font-weight: 700; margin-bottom: 10px; }
         h1 { font-size: 38px; color: var(--navy); margin-bottom: 14px; line-height: 1.3; font-weight: 700; }
         .sub-title { font-size: 18px; color: var(--soft); letter-spacing: 1px; }
-
         .section { padding: 40px 0 0; }
         .content-card { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 36px 32px; margin: 28px 0; }
         h2 { color: var(--navy); font-size: 28px; font-weight: 700; margin-bottom: 18px; }
-        h2 .eng-decor { font-size: 16px; color: var(--soft); font-weight: 500; margin-left: 10px; }
         h3 { color: var(--navy); margin: 0 0 10px; font-size: 20px; }
         p { font-size: 17px; line-height: 1.85; color: var(--ink); margin-bottom: 18px; }
-
         .list-box ul { list-style: none; }
         .list-box li { line-height: 1.75; margin: 10px 0; padding-left: 22px; position: relative; font-size: 16px; color: var(--ink); }
         .list-box li::before { content: ""; position: absolute; left: 0; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
-
         .support-block { margin-top: 28px; padding: 28px; background: var(--surface-2); border-radius: 16px; }
         .support-block h3 { color: var(--navy); margin-bottom: 18px; text-align: center; font-size: 23px; }
         .link-style { color: var(--accent); word-break: break-all; text-decoration: underline; }
-        .qr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 220px)); gap: 18px; margin: 22px 0; }
-        .qr-card { background: #f3ead6; border-radius: 16px; padding: 18px 16px 14px; text-align: center; }
-        .qr-card img { width: 100%; max-width: 180px; height: auto; border-radius: 10px; display: block; margin: 0 auto 10px; }
-        .qr-card figcaption { color: #5a4a2a; font-size: 14px; font-weight: 600; }
-        .qr-card figcaption em { display: block; font-style: normal; font-size: 12px; color: #8a7a55; margin-top: 2px; }
-        .notice-box { margin-top: 24px; padding: 18px; background: #fbeaea; border-radius: 12px; }
-        .warn-text { color: #c83232; font-weight: 500; }
-        .warn-text p { color: inherit; margin-bottom: 8px; font-size: 15px; }
-
-        #ifastBtn { background: var(--accent); color: #fff; border: none; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 15px; }
-        #ifastModal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5); z-index: 10000; align-items: center; justify-content: center; padding: 16px; }
-        #ifastBox { background: var(--surface); padding: 22px; border-radius: 12px; width: 100%; max-width: 460px; line-height: 1.9; font-family: Arial, "Microsoft YaHei", sans-serif; white-space: pre-wrap; color: var(--ink); }
-        #ifastClose, #copyBtn { margin-top: 14px; padding: 6px 14px; border: none; border-radius: 6px; cursor: pointer; }
-        #copyBtn { background: var(--accent); color: #fff; margin-right: 8px; }
-        #ifastClose { background: #666; color: #fff; }
-
+        .support-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 24px; margin-top: 22px; align-items: start; }
+        .qr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px; }
+        .qr-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px 16px 14px; text-align: center; }
+        .qr-card img { width: 100%; max-width: 172px; height: auto; border-radius: 10px; display: block; margin: 0 auto 10px; }
+        .qr-card figcaption { color: var(--navy); font-size: 14px; font-weight: 600; }
+        .qr-card figcaption em { display: block; font-style: normal; font-size: 12px; color: var(--soft); margin-top: 2px; }
+        .bank-table { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 6px 22px; }
+        .bank-row { display: grid; grid-template-columns: minmax(150px, 190px) 1fr; gap: 8px 18px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+        .bank-row:last-child { border-bottom: none; }
+        .bank-label { color: var(--soft); font-size: 14px; }
+        .bank-label .en { display: block; font-size: 12px; letter-spacing: .5px; color: var(--soft); }
+        .bank-value { color: var(--ink); font-size: 15px; word-break: break-all; }
+        .bank-note { margin-top: 14px; font-size: 14px; color: var(--soft); }
+        .mail-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 20px 0; }
+        .mail-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; }
+        .mail-card .mail-label { color: var(--soft); font-size: 13px; margin-bottom: 6px; }
+        .mail-card a { color: var(--accent); font-size: 17px; font-weight: 600; text-decoration: none; word-break: break-all; }
+        .mail-card a:hover { text-decoration: underline; }
         .nav-row { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 14px; }
         .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 26px; border-radius: 12px; font-size: 15px; font-weight: 600; transition: background .2s, transform .2s; }
         .btn:hover { background: var(--navy-2); transform: translateY(-2px); color: #fff; }
         .btn.light { background: var(--surface); color: var(--accent); border: 1px solid var(--line); }
         .btn.light:hover { background: var(--surface-2); }
-
         .site-footer { background: #0b2536; color: rgba(255,255,255,.82); padding: 36px 24px; margin-top: 56px; text-align: center; font-size: 15px; line-height: 1.8; }
         .site-footer a { color: var(--accent-2); }
         #site_counter { position: fixed; right: 20px; bottom: 20px; background: var(--surface); border: 1px solid var(--line); padding: 8px 14px; border-radius: 20px; font-size: 14px; z-index: 9999; box-shadow: 0 2px 8px rgba(0,0,0,.12); color: var(--ink); }
-
         @media (prefers-color-scheme: dark) {
             :root{ --bg:#0c1822; --surface:#152633; --surface-2:#1d3342; --ink:#e7eef3; --soft:#a9bdcb; --line:#243947; --navy:#9fcbe6; --navy-2:#bcdcef; --accent:#4db6e6; --accent-2:#6fc6ec; --shadow:0 10px 30px rgba(0,0,0,.35); }
             .topnav { background: rgba(12,24,34,.92); border-bottom-color: var(--line); }
             .nav-links a { color: var(--soft); }
             .nav-links a:hover { background: var(--surface-2); color: var(--ink); }
             .nav-links a.active { background: var(--navy); color: #0b2536; }
-            #ifastBox { background: var(--surface); color: var(--ink); }
-            .notice-box { background: #3a2226; }
             #site_counter { background: var(--surface); color: var(--ink); }
         }
         @media (max-width: 640px) {
             h1 { font-size: 28px; }
             .content-card, .support-block { padding: 26px 20px; }
+            .support-grid { grid-template-columns: 1fr; gap: 20px; }
+            .bank-row { grid-template-columns: 1fr; gap: 4px; }
             .topnav-inner { justify-content: center; }
             .nav-links { justify-content: center; }
             .nav-links a { font-size: 14px; padding: 7px 10px; }
         }
-    
         .lang-toggle { margin-left: 6px; background: transparent; color: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 8px 13px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
         .lang-toggle:hover { background: var(--surface-2); color: var(--navy); }
     </style>
@@ -123,14 +116,12 @@
             </div>
         </div>
     </nav>
-
     <div class="container">
         <header class="page-head">
             <div class="eyebrow">About Us</div>
             <h1 data-en="About This Site">关于本站</h1>
             <div class="sub-title" data-en="A free grassroots platform for sharing peace ideas">一个免费的民间和平理念分享平台</div>
         </header>
-
         <section class="section">
             <div class="content-card">
                 <div class="eyebrow">Who We Are</div>
@@ -140,7 +131,6 @@
                 <p data-en="We believe peace needs to be seen, told and passed on. Whatever one&#x27;s country or faith, everyone can contribute goodwill to a peaceful world by understanding others, treating them well and resolving differences through dialogue.">我们相信，和平需要被看见、被讲述、被传递。无论来自哪个国家、拥有何种信仰，每个人都可以在理解他人、善待他人、以对话化解分歧的过程中，为安宁世界贡献一份善意。</p>
             </div>
         </section>
-
         <section class="section">
             <div class="content-card">
                 <div class="eyebrow">Purpose & Scope</div>
@@ -156,7 +146,6 @@
                 <p style="margin-top:18px;" data-en="News sources are provided by the respective agencies; this site only organizes and links to them. The views and stances in reports follow the official originals.">站内资讯源由对应机构提供，本站仅做整理与导航；相关报道的观点与立场以官方原文为准。</p>
             </div>
         </section>
-
         <section class="section">
             <div class="content-card">
                 <div class="eyebrow">Our Commitment</div>
@@ -173,62 +162,76 @@
                 </div>
             </div>
         </section>
-
         <section class="support-block" id="support">
             <h3 data-en="Voluntary Support for Site Upkeep">站点运维自愿资助</h3>
             <p data-en="This free grassroots page offers no paid service. Keeping it online requires ongoing fixed costs for the domain, overseas hosting and visual updates. If you value this free sharing of peace ideas, you may contribute a small voluntary amount to daily upkeep; all support is entirely voluntary, with no goods or services in return.">本站为免费民间理念分享页面，无任何付费服务。长期线上展示需要持续承担域名年费、海外服务器租赁、图文素材更新等固定成本。如您认可本站免费分享和平思想的行为，可自愿小额资助站点日常运维；所有资助完全自愿，无任何实物、服务回报。</p>
             <p><span data-en="Support channels:">运维资助渠道：</span><a href="https://wise.com/pay/me/feis151" target="_blank" rel="noopener noreferrer" class="link-style">https://wise.com/pay/me/feis151</a></p>
-            <div class="qr-grid">
-                <figure class="qr-card">
-                    <img src="qr_alipay.webp" alt="支付宝收款二维码 Alipay QR code" width="820" height="939" loading="eager">
-                    <figcaption><span data-en="Alipay">支付宝 · Alipay</span><em data-en="Scan or long-press to identify">长按或扫码识别</em></figcaption>
-                </figure>
-                <figure class="qr-card">
-                    <img src="qr_wechat.webp" alt="微信收款二维码 WeChat QR code" width="820" height="939" loading="eager">
-                    <figcaption><span data-en="WeChat">微信 · WeChat</span><em data-en="Scan or long-press to identify">长按或扫码识别</em></figcaption>
-                </figure>
+            <div class="support-grid">
+                <div class="qr-grid">
+                    <figure class="qr-card">
+                        <img src="qr_alipay.webp" alt="支付宝收款二维码 Alipay QR code" width="820" height="939" loading="eager">
+                        <figcaption><span data-en="Alipay">支付宝 · Alipay</span><em data-en="Scan or long-press to identify">长按或扫码识别</em></figcaption>
+                    </figure>
+                    <figure class="qr-card">
+                        <img src="qr_wechat.webp" alt="微信收款二维码 WeChat QR code" width="820" height="939" loading="eager">
+                        <figcaption><span data-en="WeChat">微信 · WeChat</span><em data-en="Scan or long-press to identify">长按或扫码识别</em></figcaption>
+                    </figure>
+                </div>
+                <div class="bank-table">
+                    <div class="bank-row">
+                        <div class="bank-label">账户名称 <span class="en">Account name</span></div>
+                        <div class="bank-value">Fei Song</div>
+                    </div>
+                    <div class="bank-row">
+                        <div class="bank-label">IBAN 号码 <span class="en">IBAN</span></div>
+                        <div class="bank-value">GB03EZYR04000100371583</div>
+                    </div>
+                    <div class="bank-row">
+                        <div class="bank-label">账号 <span class="en">Account no.</span></div>
+                        <div class="bank-value">00371583</div>
+                    </div>
+                    <div class="bank-row">
+                        <div class="bank-label">BIC / SWIFT</div>
+                        <div class="bank-value">EZYRGB2LDPB</div>
+                    </div>
+                    <div class="bank-row">
+                        <div class="bank-label">银行名称 <span class="en">Bank</span></div>
+                        <div class="bank-value">IFAST GLOBAL BANK LIMITED</div>
+                    </div>
+                    <div class="bank-row">
+                        <div class="bank-label">银行地址 <span class="en">Bank address</span></div>
+                        <div class="bank-value">iFAST Global Bank Limited, SQB, 77 Marsh Wall, London E14 9SH</div>
+                    </div>
+                    <div class="bank-row">
+                        <div class="bank-label">转账备注 <span class="en">Reference</span></div>
+                        <div class="bank-value">Site Server Cost</div>
+                    </div>
+                </div>
             </div>
-            <p style="margin-top:14px;">
-                <button id="ifastBtn" type="button" data-en="Bank transfer">银行汇款</button>
-            </p>
-            <p data-en="Payment reference: Site Server Cost">转账备注统一填写：Site Server Cost</p>
-            <div class="notice-box warn-text">
-                <p data-en="⚠ Global Compliance Disclaimer:">⚠ 全球合规免责声明：</p>
-                <p data-en="1. Funds through this channel are used only for the domain and server upkeep of the website;">1. 本渠道资金仅用于网站域名、服务器运维支出；</p>
-                <p data-en="2. The Wise personal account is intended only for private transfers among friends and family; this public page lists the channel for information only;">2. Wise 个人账户仅允许私人亲友转账，公开页面仅作渠道告知；</p>
-                <p data-en="3. If you wish to provide humanitarian aid to war-torn areas, be sure to use the official, licensed public channels of recognized charities.">3. 若您有意向战乱地区提供人道救助，请务必选择各国官方持证慈善组织对公渠道。</p>
-            </div>
+            <p class="bank-note" data-en="Contributions are voluntary and cover only the domain, hosting and image upkeep of this site; no goods or services are promised in return. If you wish to provide humanitarian aid to conflict-affected areas, please use the official licensed charity channels of your country.">资助仅用于域名年费、服务器与图文素材更新，完全自愿，不作任何承诺与对价。若您希望直接援助受冲突影响地区的民众，请通过所在国正规持牌的人道慈善渠道办理。</p>
         </section>
-
         <section class="section">
             <div class="content-card">
                 <div class="eyebrow">Contact</div>
                 <h2 data-en="Contact &amp; Feedback">联系与反馈</h2>
-                <p data-en="This static grassroots page has no public message board or social accounts at present. Its content focuses on sharing peace ideas and does not represent any government, agency or commercial organization. Thank you for your understanding and support.">本站为静态的民间理念展示页面，暂未设置公开留言板与社交账号渠道。站内内容以和平理念传播为主，不代表任何政府、机构或商业组织立场；感谢您的理解与支持。</p>
+                <p data-en="This static grassroots page has no public message board or social accounts at present. If you have suggestions, ideas or feedback, you are welcome to write to either of the domain mailboxes below. Its content focuses on sharing peace ideas and does not represent any government, agency or commercial organization. Thank you for your understanding and support.">本站为静态的民间理念展示页面，暂未设置公开留言板与社交账号渠道。如您有建议、想法或反馈，欢迎通过下方任一域名邮箱来信；站内内容以和平理念传播为主，不代表任何政府、机构或商业组织立场，感谢您的理解与支持。</p>
+                <div class="mail-list">
+                    <div class="mail-card">
+                        <div class="mail-label">obenno.com</div>
+                        <a href="mailto:hello@obenno.com" data-en="hello@obenno.com">hello@obenno.com</a>
+                    </div>
+                    <div class="mail-card">
+                        <div class="mail-label">xiangshanforum.com</div>
+                        <a href="mailto:hello@xiangshanforum.com" data-en="hello@xiangshanforum.com">hello@xiangshanforum.com</a>
+                    </div>
+                </div>
                 <div class="nav-row">
                     <a class="btn light" href="index.html" data-en="Back to Home">返回主页</a>
                 </div>
             </div>
         </section>
     </div>
-
     <footer class="site-footer" data-en="© Peace For All — a global grassroots platform for peace">© 共护世界和平 Peace For All 全球民间和平宣传站</footer>
-
-    <!-- 银行汇款信息弹窗 -->
-    <div id="ifastModal" role="dialog" aria-modal="true" aria-label="银行汇款信息">
-        <div id="ifastBox">账户名称: Fei Song
-IBAN号码: GB03EZYR04000100371583
-账号: 00371583
-BIC/SWIFT: EZYRGB2LDPB
-银行名称: IFAST GLOBAL BANK LIMITED
-银行地址: iFAST Global Bank Limited, SQB, 77 Marsh Wall, London E14 9SH
-<div>
-<button id="copyBtn" type="button" data-en="Copy all details">一键复制全部信息</button>
-<button id="ifastClose" type="button" data-en="Close">关闭</button>
-</div>
-        </div>
-    </div>
-
     <div id="site_counter">
         <span id="label_pv">总访问量</span>：<span id="site_pv">—</span> <span id="unit_pv">次</span> &nbsp;|&nbsp; <span id="label_today">今日访客</span>：<span id="site_today">—</span> <span id="unit_today">人</span>
     </div>
@@ -242,36 +245,6 @@ BIC/SWIFT: EZYRGB2LDPB
                 if (t && d.today != null) t.textContent = d.today;
             }).catch(function () {});
     })();
-    </script>
-    <script>
-        const btn = document.getElementById('ifastBtn');
-        const modal = document.getElementById('ifastModal');
-        const close = document.getElementById('ifastClose');
-        const copyBtn = document.getElementById('copyBtn');
-        const bankText = `账户名称: Fei Song
-IBAN号码: GB03EZYR04000100371583
-账号: 00371583
-BIC/SWIFT: EZYRGB2LDPB
-银行名称: IFAST GLOBAL BANK LIMITED
-银行地址: iFAST Global Bank Limited, SQB, 77 Marsh Wall, London E14 9SH`;
-
-        btn.addEventListener('click', () => { modal.style.display = 'flex'; });
-        close.addEventListener('click', () => { modal.style.display = 'none'; });
-        modal.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
-        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') modal.style.display = 'none'; });
-
-        copyBtn.addEventListener('click', async () => {
-            var en = document.documentElement.getAttribute('lang') === 'en';
-            var zhLabel = copyBtn.getAttribute('data-zh') || '一键复制全部信息';
-            var enLabel = copyBtn.getAttribute('data-en') || 'Copy all details';
-            try {
-                await navigator.clipboard.writeText(bankText);
-                copyBtn.innerText = en ? '✅ Copied' : '✅ 已复制';
-                setTimeout(() => { copyBtn.innerText = en ? enLabel : zhLabel; }, 1500);
-            } catch (err) {
-                alert(en ? 'Copy failed. Please select and copy manually.' : '复制失败，请手动选中复制');
-            }
-        });
     </script>
     <script src="i18n.js"></script>
 </body>
