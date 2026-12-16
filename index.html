@@ -3,17 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="面向全球民众的民间和平理念宣传站，涵盖和平愿景、和平倡议、人文影像、和平资讯与和平心声，不分国籍、种族、肤色与信仰。">
-    <meta name="keywords" content="世界和平,反战,人文理念,Peace For All,人道主义,包容,平等对话">
+    <meta name="description" content="全球冲突与动荡地区态势地图：汇总当前仍在持续的主要战争与动荡地区，按冲突强度与持续时间标注点位，并列出战区状态、强度与起始年份，供中立了解全球和平与人道局势。">
+    <meta name="keywords" content="世界和平,冲突地图,战争地区,人道局势,反战,Peace For All,人道主义,包容,平等对话">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#0b3d5c">
     <link rel="canonical" href="https://www.xiangshanforum.com/">
-    <meta property="og:title" content="共护世界和平 Peace For All">
-    <meta property="og:description" content="面向全球民众的民间和平理念宣传站，仅作思想传播，无慈善募捐资质">
+    <meta property="og:title" content="共护世界和平 Peace For All · 全球冲突与动荡态势地图">
+    <meta property="og:description" content="一张汇总当前主要战争与动荡地区的中立态势地图：标注冲突强度与持续时间，列出战区状态、强度与起始年份。">
     <meta property="og:locale" content="zh_CN">
+    <meta property="og:locale:alternate" content="en_US">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.xiangshanforum.com/">
     <meta name="twitter:card" content="summary">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "共护世界和平 Peace For All",
+          "alternateName": "Peace For All",
+          "url": "https://www.xiangshanforum.com/",
+          "inLanguage": ["zh-CN", "en"],
+          "description": "全球民间和平理念宣传站与冲突动荡态势地图。"
+        },
+        {
+          "@type": "Organization",
+          "name": "Peace For All",
+          "alternateName": "共护世界和平",
+          "url": "https://www.xiangshanforum.com/",
+          "email": "hello@xiangshanforum.com",
+          "description": "由民间自愿维护的和平理念分享平台，不隶属于任何政府、机构或商业组织。"
+        }
+      ]
+    }
+    </script>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%230b3d5c'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
     <title data-en="Peace For All | A Global Grassroots Platform for Peace">共护世界和平 · Peace For All | 全球民间和平宣传站</title>
     <style>
@@ -59,7 +83,7 @@
 
         /* ===== 通用区块 ===== */
         .section { padding: 56px 0 0; }
-        h2 { color: var(--navy); font-size: 30px; font-weight: 700; margin-bottom: 14px; }
+        h1, h2 { color: var(--navy); font-size: 30px; font-weight: 700; margin-bottom: 14px; }
         h2 .eng-decor { font-size: 16px; color: var(--soft); font-weight: 500; margin-left: 10px; letter-spacing: .5px; }
         .lead { color: var(--soft); font-size: 17px; max-width: 740px; margin-bottom: 26px; }
         p { font-size: 17px; line-height: 1.85; color: var(--ink); margin-bottom: 18px; }
@@ -203,7 +227,7 @@
             .hero { padding: 64px 20px 52px; }
             .hero h1 { font-size: 30px; }
             .hero .sub-title { font-size: 16px; }
-            h2 { font-size: 24px; }
+            h1, h2 { font-size: 24px; }
             .content-card, .support { padding: 26px 20px; }
             .bank-row { grid-template-columns: 1fr; gap: 4px; }
             .topnav-inner { justify-content: center; }
@@ -239,7 +263,7 @@
         <!-- 全球冲突与动荡地图 -->
         <section class="section" id="conflict-map">
             <div class="eyebrow">World Conflicts</div>
-            <h2 data-en="Conflicts &amp; Tensions Worldwide">全球冲突与动荡一览</h2>
+            <h1 data-en="Conflicts &amp; Tensions Worldwide">全球冲突与动荡一览</h1>
             <p class="lead" data-en="The map below lists the main wars and unrest zones still ongoing. Marker color reflects conflict intensity; the longer a conflict has lasted, the larger its outer halo. Below the map is the full list of theaters with their status, intensity and start year.">下图汇总当前仍在持续的主要战争与动荡地区。点位颜色反映冲突强度，持续时间越久，外圈光晕越明显；下方列出全部战区及其状态、强度与起始年份。</p>
             <div class="conflict-map-wrap content-card">
                 <svg id="conflict-svg" viewBox="0 0 1000 520" role="img" aria-label="世界冲突与动荡地区分布图">
@@ -257,7 +281,7 @@
             </div>
             <p class="conflict-updated"><span data-en="Last updated:">数据更新于：</span><span id="conflict-updated">—</span></p>
             <div class="conflict-list" id="conflict-list"></div>
-            <p class="conflict-note" data-en="Data compiled from an open conflict roster (armedconflicts.org; underlying sources: UCDP / ACLED / CFR). This page presents neutral information only; it does not aggregate or estimate casualties. Figures are periodically compiled, not real-time battle updates. Follow the source link in each entry for details.">数据整理自开放冲突名册（armedconflicts.org， underlying sources: UCDP / ACLED / CFR）；本页仅作中立资讯呈现，不汇总、不估算伤亡人数，数据为阶段性整理，非实时战况。各战区详情请点击条目中的来源链接查阅。</p>
+            <p class="conflict-note" data-en="Data compiled from an open conflict roster (armedconflicts.org; underlying sources: UCDP / ACLED / CFR). This page presents neutral information only; it does not aggregate or estimate casualties. Figures are periodically compiled, not real-time battle updates. Follow the source link in each entry for details.">数据整理自开放冲突名册（armedconflicts.org，底层来源：UCDP / ACLED / CFR）；本页仅作中立资讯呈现，不汇总、不估算伤亡人数，数据为阶段性整理，非实时战况。各战区详情请点击条目中的来源链接查阅。</p>
         </section>
 
     </div>
