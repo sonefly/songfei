@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, follow">
+    <meta name="description" content="共护世界和平站点：页面未找到，可返回首页继续了解和平愿景、倡议与全球冲突与人道局势。">
+    <meta name="theme-color" content="#0b3d5c">
+    <title data-en="Page Not Found · Peace For All">页面未找到 · 共护世界和平</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%230b3d5c'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+    <style>
+        :root{
+            --bg:#f5f8fb; --surface:#ffffff; --surface-2:#eef4f8; --ink:#1d2b38; --soft:#566777; --line:#e1ebf1;
+            --navy:#0b3d5c; --navy-2:#13537d; --accent:#1286c4; --accent-2:#18a3d6;
+            --radius:16px; --shadow:0 10px 30px rgba(11,61,92,.10);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Arial, sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { background: var(--bg); min-height: 100vh; color: var(--ink); line-height: 1.75; display: flex; flex-direction: column; }
+        a { color: var(--accent); }
+
+        .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+        .topnav-inner { max-width: 1080px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; padding: 14px 24px; }
+        .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; font-weight: 700; font-size: 18px; letter-spacing: .5px; }
+        .brand svg { width: 28px; height: 28px; }
+        .nav-links { display: flex; flex-wrap: wrap; gap: 2px 4px; }
+        .nav-links a { color: var(--soft); text-decoration: none; font-size: 15px; padding: 8px 12px; border-radius: 10px; transition: background .2s, color .2s; }
+        .nav-links a:hover { background: var(--surface-2); color: var(--navy); }
+
+        .notfound { flex: 1; display: flex; align-items: center; justify-content: center; padding: 64px 24px; }
+        .notfound-inner { text-align: center; max-width: 560px; }
+        .code { font-size: 84px; font-weight: 700; color: var(--navy); line-height: 1; letter-spacing: 4px; }
+        .eyebrow { color: var(--accent-2); text-transform: uppercase; letter-spacing: 3px; font-size: 13px; font-weight: 700; margin: 18px 0 10px; }
+        h1 { font-size: 30px; color: var(--navy); margin-bottom: 14px; }
+        .sub-title { font-size: 17px; color: var(--soft); margin-bottom: 28px; }
+        .actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+        .btn { display: inline-flex; align-items: center; gap: 8px; background: var(--accent); color: #fff; text-decoration: none; padding: 12px 26px; border-radius: 12px; font-size: 15px; font-weight: 600; border: 1px solid transparent; cursor: pointer; transition: background .2s, transform .2s; }
+        .btn:hover { background: var(--navy-2); transform: translateY(-2px); color: #fff; }
+        .btn.light { background: var(--surface); color: var(--accent); border: 1px solid var(--line); }
+        .btn.light:hover { background: var(--surface-2); }
+
+        .site-footer { background: #0b2536; color: rgba(255,255,255,.82); padding: 30px 24px; text-align: center; font-size: 15px; line-height: 1.8; }
+        .lang-toggle { margin-left: 6px; background: transparent; color: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 8px 13px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+        .lang-toggle:hover { background: var(--surface-2); color: var(--navy); }
+
+        @media (prefers-color-scheme: dark) {
+            :root{ --bg:#0c1822; --surface:#152633; --surface-2:#1d3342; --ink:#e7eef3; --soft:#a9bdcb; --line:#243947; --navy:#9fcbe6; --navy-2:#bcdcef; --accent:#4db6e6; --accent-2:#6fc6ec; }
+            .topnav { background: rgba(12,24,34,.92); border-bottom-color: var(--line); }
+            .nav-links a { color: var(--soft); }
+            .nav-links a:hover { background: var(--surface-2); color: var(--ink); }
+        }
+        @media (max-width: 640px) {
+            .code { font-size: 60px; }
+            h1 { font-size: 24px; }
+            .topnav-inner { justify-content: center; }
+            .nav-links { justify-content: center; }
+            .nav-links a { font-size: 14px; padding: 7px 10px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="topnav" aria-label="站点导航">
+        <div class="topnav-inner">
+            <a class="brand" href="index.html">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#0b3d5c"/><path d="M50 18v64M18 50h64M28 28l44 44M72 28L28 72" stroke="white" stroke-width="7" stroke-linecap="round"/></svg>
+                <span class="brand-text" data-en="Peace For All">共护世界和平</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html" data-en="Home">主页</a>
+                <a href="vision.html" data-en="Vision">和平愿景</a>
+                <a href="initiatives.html" data-en="Initiatives">和平倡议</a>
+                <a href="gallery.html" data-en="Gallery">和平影像</a>
+                <a href="news.html" data-en="News">和平资讯</a>
+                <a href="appeal.html" data-en="Voices">和平心声</a>
+                <a href="organizations.html" data-en="Organizations">国际组织</a>
+                <a href="about.html" data-en="About">关于我们</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="notfound">
+        <div class="notfound-inner">
+            <div class="code">404</div>
+            <div class="eyebrow">Peace For All</div>
+            <h1 data-en="This page could not be found">页面没有找到</h1>
+            <p class="sub-title" data-en="The page you are looking for may have been moved or no longer exists. You can return to the home page to continue exploring peace ideas and humanitarian situations.">您要访问的页面可能已被移动或已不存在。您可以返回首页，继续了解和平理念与人道局势。</p>
+            <div class="actions">
+                <a class="btn" href="index.html" data-en="Back to Home">返回主页</a>
+                <button type="button" class="btn light" id="goBack" data-en="Go back">返回上一页</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer" data-en="© Peace For All — a global grassroots platform for peace">© 共护世界和平 Peace For All 全球民间和平宣传站</footer>
+
+    <script>
+    document.getElementById('goBack').addEventListener('click', function () {
+        if (window.history.length > 1) { history.back(); }
+        else { window.location.href = 'index.html'; }
+    });
+    </script>
+    <script src="i18n.js"></script>
+</body>
+</html>

@@ -67,7 +67,7 @@
         .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px 300px at 20% 10%, rgba(24,163,214,.25), transparent 60%), radial-gradient(500px 280px at 85% 20%, rgba(232,163,61,.16), transparent 60%); }
         .hero-inner { position: relative; max-width: 820px; margin: 0 auto; }
         .eyebrow { color: var(--accent-2); text-transform: uppercase; letter-spacing: 3px; font-size: 13px; font-weight: 700; }
-        .hero h1 { font-size: 46px; line-height: 1.2; font-weight: 700; margin: 18px 0 16px; }
+        .hero h1 { font-size: 46px; line-height: 1.2; font-weight: 700; margin: 18px 0 16px; color: #fff; }
         .hero .sub-title { font-size: 19px; color: rgba(255,255,255,.9); margin-bottom: 22px; letter-spacing: 1px; }
         .hero-tip { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); border-radius: 14px; padding: 16px 22px; max-width: 720px; margin: 0 auto 26px; }
         .hero-tip p { color: rgba(255,255,255,.92); margin: 0; }
@@ -99,81 +99,12 @@
         .card p { font-size: 15px; color: var(--soft); margin: 0; }
         .card .card-link { display: inline-flex; gap: 6px; margin-top: 14px; font-size: 14px; color: var(--accent); font-weight: 600; }
 
-        /* ===== 原则 / 议题 ===== */
-        .principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
-        .principle { background: var(--surface-2); border-radius: 16px; padding: 24px 20px; }
-        .principle h3 { color: var(--navy); font-size: 18px; margin-bottom: 10px; }
-        .principle p { font-size: 15px; color: var(--soft); margin: 0; }
-
         /* ===== 新访客导读 ===== */
         .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
         .guide-step { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px 22px; }
         .guide-step .step-no { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; margin-bottom: 14px; }
         .guide-step h3 { color: var(--navy); font-size: 18px; margin-bottom: 8px; }
         .guide-step p { font-size: 15px; color: var(--soft); margin: 0; }
-
-        /* ===== 时间线（里程碑） ===== */
-        .timeline { position: relative; margin-top: 10px; padding-left: 28px; }
-        .timeline::before { content: ""; position: absolute; left: 8px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
-        .tl-item { position: relative; padding: 0 0 26px 12px; }
-        .tl-item:last-child { padding-bottom: 0; }
-        .tl-item::before { content: ""; position: absolute; left: -26px; top: 8px; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); border: 3px solid var(--surface); }
-        .tl-year { color: var(--accent); font-weight: 700; font-size: 15px; letter-spacing: .5px; }
-        .tl-item h3 { color: var(--navy); font-size: 18px; margin: 4px 0 6px; }
-        .tl-item p { font-size: 15px; color: var(--soft); margin: 0; }
-
-        /* ===== 格言 ===== */
-        .quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-        .quote { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 14px; padding: 22px 20px; }
-        .quote p { font-size: 16px; color: var(--ink); margin: 0 0 10px; font-style: italic; }
-        .quote-author { font-size: 14px; color: var(--soft); text-align: right; }
-
-        /* ===== 多语言 ===== */
-        .lang-strip { display: flex; flex-wrap: wrap; gap: 14px; }
-        .lang-chip { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 16px; min-width: 132px; text-align: center; }
-        .lang-chip .lang-word { font-size: 22px; color: var(--navy); font-weight: 600; }
-        .lang-chip .lang-name { font-size: 13px; color: var(--soft); margin-top: 4px; }
-
-        /* ===== 事实概览 ===== */
-        .facts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
-        .fact { background: var(--surface-2); border-radius: 16px; padding: 24px 20px; }
-        .fact .fact-num { font-size: 28px; font-weight: 700; color: var(--accent); letter-spacing: .5px; }
-        .fact h3 { color: var(--navy); font-size: 18px; margin: 8px 0 8px; }
-        .fact p { font-size: 15px; color: var(--soft); margin: 0; }
-
-        /* ===== 常见问题 ===== */
-        .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 22px; margin: 14px 0; }
-        .faq summary { cursor: pointer; font-weight: 600; color: var(--navy); font-size: 17px; list-style: none; }
-        .faq summary::before { content: "+"; color: var(--accent); font-weight: 700; margin-right: 10px; }
-        .faq details[open] summary::before { content: "–"; }
-        .faq details p { margin: 12px 0 0; color: var(--soft); font-size: 15.5px; }
-
-        /* ===== 资助区块（深色） ===== */
-        .support { background: #0b2536; border-radius: 20px; padding: 44px 34px; margin-top: 56px; color: rgba(255,255,255,.9); }
-        .support .eyebrow { color: var(--accent-2); }
-        .support h2 { color: #fff; }
-        .support .support-sub { color: rgba(255,255,255,.7); font-size: 15px; letter-spacing: 1px; margin: -6px 0 20px; }
-        .support p { color: rgba(255,255,255,.86); }
-        .support .support-actions { display: flex; flex-wrap: wrap; gap: 14px; margin: 22px 0 28px; }
-        .bank-table { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 16px; padding: 8px 22px; margin: 18px 0; }
-        .bank-row { display: grid; grid-template-columns: minmax(180px, 260px) 1fr; gap: 10px 18px; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.1); }
-        .bank-row:last-child { border-bottom: none; }
-        .bank-label { color: rgba(255,255,255,.62); font-size: 15px; }
-        .bank-label .en { display: block; font-size: 12px; letter-spacing: .5px; color: rgba(255,255,255,.42); }
-        .bank-value { color: #fff; font-size: 16px; word-break: break-all; }
-        .support-note { margin-top: 22px; padding-top: 18px; border-top: 1px dashed rgba(255,255,255,.18); }
-        .support-note p { font-size: 14px; color: rgba(255,255,255,.62); margin-bottom: 8px; }
-        .support-note .en { font-size: 13px; color: rgba(255,255,255,.5); }
-        .qr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 220px)); gap: 18px; margin: 22px 0; }
-        .qr-card { background: #f3ead6; border-radius: 16px; padding: 18px 16px 14px; text-align: center; }
-        .qr-card img { width: 100%; max-width: 180px; height: auto; border-radius: 10px; display: block; margin: 0 auto 10px; }
-        .qr-card figcaption { color: #5a4a2a; font-size: 14px; font-weight: 600; }
-        .qr-card figcaption em { display: block; font-style: normal; font-size: 12px; color: #8a7a55; margin-top: 2px; }
-
-        /* ===== CTA 横幅 ===== */
-        .cta { background: linear-gradient(135deg, #0b3d5c, #13537d); border-radius: 20px; padding: 44px 32px; text-align: center; color: #fff; margin-top: 56px; }
-        .cta h2 { color: #fff; margin-bottom: 12px; }
-        .cta p { color: rgba(255,255,255,.88); max-width: 640px; margin: 0 auto 24px; }
 
         /* ===== 页脚 ===== */
         .site-footer { background: #0b2536; color: rgba(255,255,255,.82); padding: 36px 24px; margin-top: 56px; text-align: center; font-size: 15px; line-height: 1.8; }
@@ -228,8 +159,7 @@
             .hero h1 { font-size: 30px; }
             .hero .sub-title { font-size: 16px; }
             h1, h2 { font-size: 24px; }
-            .content-card, .support { padding: 26px 20px; }
-            .bank-row { grid-template-columns: 1fr; gap: 4px; }
+            .content-card { padding: 26px 20px; }
             .topnav-inner { justify-content: center; }
             .nav-links { justify-content: center; }
             .nav-links a { font-size: 14px; padding: 7px 10px; }
@@ -259,11 +189,23 @@
         </div>
     </nav>
 
+    <header class="hero">
+        <div class="hero-inner">
+            <div class="eyebrow" data-en="Global Grassroots Platform for Peace">全球民间和平理念平台</div>
+            <h1 data-en="Replacing confrontation with understanding, safeguarding peace through dialogue">以理解替代对立，以对话守护安宁</h1>
+            <p class="sub-title" data-en="A neutral view of ongoing conflicts and humanitarian situations, together with peace visions, initiatives, voices and imagery.">以中立视角呈现全球冲突与人道局势，汇集和平愿景、行动倡议、影像与心声。</p>
+            <div class="hero-actions">
+                <a class="btn" href="vision.html" data-en="Read our peace vision">了解和平愿景</a>
+                <a class="btn ghost" href="initiatives.html" data-en="See our peace initiatives">浏览和平倡议</a>
+            </div>
+        </div>
+    </header>
+
     <div class="container">
         <!-- 全球冲突与动荡地图 -->
         <section class="section" id="conflict-map">
             <div class="eyebrow">World Conflicts</div>
-            <h1 data-en="Conflicts &amp; Tensions Worldwide">全球冲突与动荡一览</h1>
+            <h2 data-en="Conflicts &amp; Tensions Worldwide">全球冲突与动荡一览</h2>
             <p class="lead" data-en="The map below lists the main wars and unrest zones still ongoing. Marker color reflects conflict intensity; the longer a conflict has lasted, the larger its outer halo. Below the map is the full list of theaters with their status, intensity and start year.">下图汇总当前仍在持续的主要战争与动荡地区。点位颜色反映冲突强度，持续时间越久，外圈光晕越明显；下方列出全部战区及其状态、强度与起始年份。</p>
             <div class="conflict-map-wrap content-card">
                 <svg id="conflict-svg" viewBox="0 0 1000 520" role="img" aria-label="世界冲突与动荡地区分布图">
@@ -395,6 +337,17 @@
         function colorOf(i) { return i === 'High' ? '#c0392b' : i === 'Medium' ? '#e67e22' : '#d4ac0d'; }
         function badgeCls(i) { return i === 'High' ? 'high' : i === 'Medium' ? 'medium' : 'elevated'; }
 
+        // 当前语言：跟随 <html lang>，与 i18n.js 保持一致
+        function curLang() { return (document.documentElement.getAttribute('lang') || '').indexOf('en') === 0 ? 'en' : 'zh'; }
+        var I18N = {
+            zh: { High: '高强度', Medium: '中等强度', Elevated: '紧张对峙', since: '始于', src: '来源详情 ↗',
+                status: { 'Active': '持续中', 'Ceasefire': '停火', 'Ceasefire (fragile)': '脆弱停火', 'Inactive': '已平息', 'Dormant': '蛰伏', 'Post-conflict': '冲突后' } },
+            en: { High: 'High', Medium: 'Medium', Elevated: 'Elevated', since: 'Since', src: 'Source details ↗', status: {} }
+        };
+        function t(key) { var l = I18N[curLang()] || I18N.zh; return (l[key] || key); }
+        function intensityText(i) { return curLang() === 'zh' ? (I18N.zh[i] || i) : (I18N.en[i] || i); }
+        function statusText(s) { if (!s) return ''; return curLang() === 'zh' ? (I18N.zh.status[s] || s) : s; }
+
         function drawGrid() {
             var g = document.getElementById('grid-layer');
             if (!g) return;
@@ -416,7 +369,7 @@
             if (!tip) return;
             tip.innerHTML = '<b></b><span></span>';
             tip.querySelector('b').textContent = c.title;
-            tip.querySelector('span').textContent = [c.region, c.type, c.status, c.since ? ('Since ' + c.since) : ''].filter(Boolean).join(' · ');
+            tip.querySelector('span').textContent = [c.region, c.type, statusText(c.status), c.since ? (t('since') + ' ' + c.since) : ''].filter(Boolean).join(' · ');
             tip.hidden = false;
             var wrap = tip.parentElement.getBoundingClientRect();
             var x = evt.clientX - wrap.left, y = evt.clientY - wrap.top;
@@ -425,15 +378,18 @@
         }
         function hideTip() { if (tip) tip.hidden = true; }
 
+        var currentList = [];
         function render(list) {
+            currentList = list || [];
             var pts = document.getElementById('points-layer');
             var listEl = document.getElementById('conflict-list');
             if (!pts || !listEl) return;
             pts.innerHTML = ''; listEl.innerHTML = '';
-            (list || []).forEach(function (c) {
+            var thisYear = new Date().getFullYear();
+            currentList.forEach(function (c) {
                 if (c.lat == null || c.lon == null) return;
                 var xy = proj(c.lon, c.lat);
-                var age = 2026 - parseInt(c.since, 10); if (isNaN(age)) age = 0;
+                var age = thisYear - parseInt(c.since, 10); if (isNaN(age)) age = 0;
                 var haloR = 7 + Math.min(Math.max(age, 0), 20) * 0.55;
                 var g = document.createElementNS(NS, 'g');
                 g.setAttribute('class', 'map-point');
@@ -453,17 +409,23 @@
                 var h3 = document.createElement('h3'); h3.textContent = c.title; item.appendChild(h3);
                 var meta = document.createElement('div'); meta.className = 'meta';
                 meta.innerHTML = '<span class="badge ' + badgeCls(c.intensity) + '"></span>';
-                meta.querySelector('.badge').textContent = c.intensity || '—';
-                var line = [c.region, c.type, c.since ? ('Since ' + c.since) : ''].filter(Boolean).join(' · ');
+                meta.querySelector('.badge').textContent = intensityText(c.intensity) || '—';
+                var line = [c.region, c.type, statusText(c.status), c.since ? (t('since') + ' ' + c.since) : ''].filter(Boolean).join(' · ');
                 meta.appendChild(document.createTextNode(line));
                 item.appendChild(meta);
                 if (c.url) {
                     var a = document.createElement('a'); a.className = 'src-link'; a.href = c.url;
-                    a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = '来源详情 ↗';
+                    a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = t('src');
                     item.appendChild(a);
                 }
                 listEl.appendChild(item);
             });
+        }
+
+        // 语言切换后按当前语言重渲染地图条目与提示
+        if (typeof MutationObserver !== 'undefined') {
+            new MutationObserver(function () { render(currentList); })
+                .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
         }
 
         drawGrid();
@@ -487,29 +449,38 @@
             });
         }
 
-        // 1) 首屏使用本地快照兜底
-        fetch(SNAP).then(function (r) { return r.json(); })
-            .then(function (d) { render(d.conflicts); if (d.updated) setUpdated(d.updated); })
-            .catch(function () {});
-
-        // 2) 命中未过期缓存则直接使用
+        // 先读取本地缓存
         var cache = null;
         try { cache = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null'); } catch (e) {}
         var cacheValid = cache && cache.list && (Date.now() - cache.ts < TTL);
+
+        // 1) 本地快照兜底：仅在无有效缓存时作为初始数据，避免覆盖已命中的缓存
+        fetch(SNAP).then(function (r) { return r.json(); })
+            .then(function (d) {
+                if (cacheValid) return;
+                render(d.conflicts); if (d.updated) setUpdated(d.updated);
+            }).catch(function () {});
+
+        // 2) 命中未过期缓存则直接使用
         if (cacheValid) {
             render(cache.list); setUpdated(fmtTime(cache.ts));
         }
 
         // 3) 仅当缓存缺失或已过期，才后台静默拉取最新名册并写入缓存
+        //    逐条容错（Promise.allSettled）：单条 JSON 跨域/失败不影响其余条目合并
         if (!cacheValid) {
             fetch(API + 'index.json').then(function (r) { return r.json(); })
                 .then(function (idx) {
-                    return Promise.all(idx.records.map(function (rec) {
+                    return Promise.allSettled((idx.records || []).map(function (rec) {
                         return fetch(API + rec.slug + '.json').then(function (x) { return x.json(); });
                     }));
                 })
-                .then(function (fresh) {
+                .then(function (results) {
+                    var fresh = results.filter(function (r) { return r.status === 'fulfilled'; })
+                        .map(function (r) { return r.value; }).filter(Boolean);
+                    if (!fresh.length) return; // 远程一条都未取得，保留本地快照兜底
                     var list = normalize(fresh);
+                    if (!list.length) return;
                     render(list);
                     var ts = Date.now();
                     try { localStorage.setItem(CACHE_KEY, JSON.stringify({ ts: ts, list: list })); } catch (e) {}
