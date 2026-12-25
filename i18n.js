@@ -8,6 +8,9 @@
 
     var STORE_KEY = 'xff-lang';
 
+    // 华语区：这些地区按 IP 默认显示中文，其余默认英文
+    var ZH_COUNTRIES = { CN: 1, TW: 1, HK: 1, MO: 1 };
+
     function savedLang() {
         try { return localStorage.getItem(STORE_KEY); } catch (e) { return null; }
     }
@@ -80,21 +83,44 @@
         inner.appendChild(btn);
     }
 
-    // 地区判断：CN -> 中文，其余 -> 英文；接口失败回退浏览器语言
+    // 带超时的 JSON 请求；任一接口失败即降级到下一个，不记录个人信息
+    function fetchJson(url, ms) {
+        return new Promise(function (resolve, reject) {
+            var ctrl = new AbortController();
+            var timer = setTimeout(function () { ctrl.abort(); }, ms);
+            fetch(url, { signal: ctrl.signal })
+                .then(function (r) { return r.json(); })
+                .then(function (d) { clearTimeout(timer); resolve(d); })
+                .catch(function (e) { clearTimeout(timer); reject(e); });
+        });
+    }
+
+    function countryOf(d) {
+        var cc = String((d && (d.country || d.countryCode || d.country_code)) || '').toUpperCase();
+        return cc.length === 2 ? cc : '';
+    }
+
+    // 地区判断：华语区 -> 中文，其余 -> 英文；多接口依次兜底，全部失败回退浏览器语言
     function detectByGeo() {
         function navFallback() {
-            var navZh = /^zh/i.test(navigator.language || '');
-            applyLang(navZh ? 'zh' : 'en');
+            applyLang(/^zh/i.test(navigator.language || '') ? 'zh' : 'en');
         }
-        fetch('https://api.country.is/')
-            .then(function (r) { return r.json(); })
-            .then(function (d) { applyLang(d.country === 'CN' ? 'zh' : 'en'); })
-            .catch(function () {
-                fetch('https://get.geojs.io/v1/ip/country.json')
-                    .then(function (r) { return r.json(); })
-                    .then(function (d) { applyLang(d.country === 'CN' ? 'zh' : 'en'); })
-                    .catch(navFallback);
+        var sources = [
+            'https://api.country.is/',
+            'https://get.geojs.io/v1/ip/country.json',
+            'https://ipwho.is/'
+        ];
+        var chain = Promise.reject();
+        sources.forEach(function (url) {
+            chain = chain.catch(function () {
+                return fetchJson(url, 3500).then(function (d) {
+                    var cc = countryOf(d);
+                    if (!cc) throw new Error('no-country');
+                    applyLang(ZH_COUNTRIES[cc] ? 'zh' : 'en');
+                });
             });
+        });
+        chain.catch(navFallback);
     }
 
     function init() {
