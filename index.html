@@ -6,7 +6,7 @@
     <meta name="description" content="全球冲突与动荡地区态势地图：汇总当前仍在持续的主要战争与动荡地区，按冲突强度与持续时间标注点位，并列出战区状态、强度与起始年份，供中立了解全球和平与人道局势。">
     <meta name="keywords" content="世界和平,冲突地图,战争地区,人道局势,反战,Peace For All,人道主义,包容,平等对话">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0b3d5c">
+    <meta name="theme-color" content="#002f6e">
     <link rel="canonical" href="https://www.xiangshanforum.com/">
     <meta property="og:title" content="共护世界和平 Peace For All · 全球冲突与动荡态势地图">
     <meta property="og:description" content="一张汇总当前主要战争与动荡地区的中立态势地图：标注冲突强度与持续时间，列出战区状态、强度与起始年份。">
@@ -38,13 +38,13 @@
       ]
     }
     </script>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%230b3d5c'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23002f6e'/%3E%3Cpath d='M50 18v64M18 50h64M28 28l44 44M72 28L28 72' stroke='white' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
     <title data-en="Peace For All | A Global Grassroots Platform for Peace">共护世界和平 · Peace For All | 全球民间和平宣传站</title>
     <style>
         :root{
-            --bg:#f5f8fb; --surface:#ffffff; --surface-2:#eef4f8; --ink:#1d2b38; --soft:#566777; --line:#e1ebf1;
-            --navy:#0b3d5c; --navy-2:#13537d; --accent:#1286c4; --accent-2:#18a3d6; --amber:#e8a33d;
-            --radius:16px; --shadow:0 10px 30px rgba(11,61,92,.10);
+            --bg:#f4f8fd; --surface:#ffffff; --surface-2:#E7F3FF; --ink:#16263a; --soft:#566777; --line:#d6e8f7;
+            --navy:#002f6e; --navy-2:#005ebc; --accent:#005ebc; --accent-2:#2a85e0; --amber:#e8a33d;
+            --radius:16px; --shadow:0 10px 30px rgba(0,47,110,.10);
         }
         * { margin: 0; padding: 0; box-sizing: border-box; font-family: "Microsoft YaHei", PingFang SC, -apple-system, BlinkMacSystemFont, Roboto, Helvetica Neue, Arial, sans-serif; }
         html { scroll-behavior: smooth; }
@@ -53,18 +53,18 @@
         a { color: var(--accent); }
 
         /* ===== 顶部导航 ===== */
-        .topnav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+        .topnav { position: sticky; top: 0; z-index: 100; background: #005ebc; box-shadow: 0 2px 10px rgba(0,47,110,.25); }
         .topnav-inner { max-width: 1080px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; padding: 14px 24px; }
-        .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--navy); text-decoration: none; font-weight: 700; font-size: 18px; letter-spacing: .5px; }
+        .brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700; font-size: 18px; letter-spacing: .5px; }
         .brand svg { width: 28px; height: 28px; }
         .nav-links { display: flex; flex-wrap: wrap; gap: 2px 4px; }
-        .nav-links a { color: var(--soft); text-decoration: none; font-size: 15px; padding: 8px 12px; border-radius: 10px; transition: background .2s, color .2s; }
-        .nav-links a:hover { background: var(--surface-2); color: var(--navy); }
-        .nav-links a.active { background: var(--navy); color: #fff; }
+        .nav-links a { color: rgba(255,255,255,.85); text-decoration: none; font-size: 15px; padding: 8px 12px; border-radius: 10px; transition: background .2s, color .2s; }
+        .nav-links a:hover { background: rgba(255,255,255,.14); color: #fff; }
+        .nav-links a.active { background: transparent; color: #fff; font-weight: 700; box-shadow: inset 0 -3px 0 #fff; }
 
         /* ===== Hero（主页深色） ===== */
-        .hero { background: linear-gradient(135deg, #0b3d5c 0%, #13537d 55%, #1a6f96 100%); color: #fff; text-align: center; padding: 92px 24px 76px; position: relative; overflow: hidden; }
-        .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px 300px at 20% 10%, rgba(24,163,214,.25), transparent 60%), radial-gradient(500px 280px at 85% 20%, rgba(232,163,61,.16), transparent 60%); }
+        .hero { background: linear-gradient(135deg, #002f6e 0%, #005ebc 55%, #1a6fc0 100%); color: #fff; text-align: center; padding: 92px 24px 76px; position: relative; overflow: hidden; }
+        .hero::before { content: ""; position: absolute; inset: 0; background: radial-gradient(600px 300px at 20% 10%, rgba(42,133,224,.28), transparent 60%), radial-gradient(500px 280px at 85% 20%, rgba(212,180,127,.18), transparent 60%); }
         .hero-inner { position: relative; max-width: 820px; margin: 0 auto; }
         .eyebrow { color: var(--accent-2); text-transform: uppercase; letter-spacing: 3px; font-size: 13px; font-weight: 700; }
         .hero h1 { font-size: 46px; line-height: 1.2; font-weight: 700; margin: 18px 0 16px; color: #fff; }
@@ -107,7 +107,7 @@
         .guide-step p { font-size: 15px; color: var(--soft); margin: 0; }
 
         /* ===== 页脚 ===== */
-        .site-footer { background: #0b2536; color: rgba(255,255,255,.82); padding: 36px 24px; margin-top: 56px; text-align: center; font-size: 15px; line-height: 1.8; }
+        .site-footer { background: #005ebc; color: rgba(255,255,255,.9); padding: 36px 24px; margin-top: 56px; text-align: center; font-size: 15px; line-height: 1.8; }
         .link-style { color: var(--accent); word-break: break-all; text-decoration: underline; }
 
         /* ===== 计数器 ===== */
@@ -116,10 +116,10 @@
         /* ===== 深色模式 ===== */
         @media (prefers-color-scheme: dark) {
             :root{ --bg:#0c1822; --surface:#152633; --surface-2:#1d3342; --ink:#e7eef3; --soft:#a9bdcb; --line:#243947; --navy:#9fcbe6; --navy-2:#bcdcef; --accent:#4db6e6; --accent-2:#6fc6ec; --shadow:0 10px 30px rgba(0,0,0,.35); }
-            .topnav { background: rgba(12,24,34,.92); border-bottom-color: var(--line); }
+            .topnav { background: rgba(0,47,110,.92); border-bottom-color: var(--line); }
             .nav-links a { color: var(--soft); }
             .nav-links a:hover { background: var(--surface-2); color: var(--ink); }
-            .nav-links a.active { background: var(--navy); color: #0b2536; }
+            .nav-links a.active { background: var(--navy); color: #002f6e; }
             #site_counter { background: var(--surface); color: var(--ink); }
             .badge.high { background: rgba(192,57,43,.18); color: #e8897f; }
             .badge.medium { background: rgba(230,126,34,.18); color: #f0a86a; }
@@ -165,15 +165,15 @@
             .nav-links a { font-size: 14px; padding: 7px 10px; }
         }
     
-        .lang-toggle { margin-left: 6px; background: transparent; color: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 8px 13px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
-        .lang-toggle:hover { background: var(--surface-2); color: var(--navy); }
+        .lang-toggle { margin-left: 6px; background: transparent; color: #fff; border: 1px solid rgba(255,255,255,.55); border-radius: 10px; padding: 8px 13px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+        .lang-toggle:hover { background: rgba(255,255,255,.14); color: #fff; }
     </style>
 </head>
 <body>
     <nav class="topnav" aria-label="站点导航">
         <div class="topnav-inner">
             <a class="brand" href="index.html" aria-label="共护世界和平主页">
-                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#0b3d5c"/><path d="M50 18v64M18 50h64M28 28l44 44M72 28L28 72" stroke="white" stroke-width="7" stroke-linecap="round"/></svg>
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#002f6e"/><path d="M50 18v64M18 50h64M28 28l44 44M72 28L28 72" stroke="white" stroke-width="7" stroke-linecap="round"/></svg>
                 <span class="brand-text" data-en="Peace For All">共护世界和平</span>
             </a>
             <div class="nav-links">
