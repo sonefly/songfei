@@ -57,6 +57,13 @@
         .list-box li { line-height: 1.75; margin: 10px 0; padding-left: 22px; position: relative; font-size: 16px; color: var(--ink); }
         .list-box li::before { content: ""; position: absolute; left: 0; top: 11px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
 
+        .cost-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-top: 8px; }
+        .cost-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 26px 22px; transition: transform .2s, box-shadow .2s, border-color .2s; }
+        .cost-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--accent); }
+        .cost-card .cost-icon { font-size: 30px; margin-bottom: 12px; }
+        .cost-card h3 { color: var(--navy); font-size: 19px; margin-bottom: 8px; }
+        .cost-card p { font-size: 15px; color: var(--soft); margin: 0; }
+
         .banner { width: 100%; border-radius: 16px; margin: 0 0 26px; display: block; overflow: hidden; }
         .banner svg { width: 100%; height: auto; display: block; }
 
@@ -233,6 +240,47 @@
                         </ul>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="content-card">
+                <div class="eyebrow">The Human Cost of War</div>
+                <h2 data-en="The Cost of War to Ordinary Civilians">战争带给平民的代价</h2>
+                <p data-en="The cost of war and armed violence falls most heavily on ordinary civilians. Seeing these real costs is not to deepen division, but to show why peace matters: it safeguards the right of every ordinary person to live in safety.">战争与武装暴力的代价，最终大多落在普通平民身上。了解这些真实代价，不是为了加深对立，而是让更多人看见：和平之所以珍贵，正是因为它守护着每一个普通人安稳生活的权利。</p>
+                <div class="cost-grid">
+                    <div class="cost-card">
+                        <div class="cost-icon">🏠</div>
+                        <h3 data-en="Displacement from Home">流离失所</h3>
+                        <p data-en="Homes are destroyed in hostilities; families leave familiar streets and lands behind, becoming refugees or internally displaced, often unable to return for a long time.">家园在战火中损毁，家庭被迫离开熟悉的街道与故土，成为难民或在国内流离失所，长期难以返回。</p>
+                    </div>
+                    <div class="cost-card">
+                        <div class="cost-icon">🧒</div>
+                        <h3 data-en="Children&#x27;s Growth at Risk">儿童成长受损</h3>
+                        <p data-en="Children lose their schooling, playmates and stable upbringing; their childhood passes amid alarms, fear and displacement, with their sense of safety repeatedly taken away.">孩童中断学业，失去玩伴与安稳的成长环境，童年在警报、恐惧与迁徙中度过，安全感被反复剥夺。</p>
+                    </div>
+                    <div class="cost-card">
+                        <div class="cost-icon">🏥</div>
+                        <h3 data-en="Health &amp; Education Facilities Damaged">医疗与教育设施受创</h3>
+                        <p data-en="Hospitals, schools, water and power supplies are damaged in conflict; medical care and everyday schooling lose their basic guarantees.">医院、学校、供水与供电设施在冲突中遭到破坏，伤病救治与日常学习失去基本保障。</p>
+                    </div>
+                    <div class="cost-card">
+                        <div class="cost-icon">👨‍👩‍👧</div>
+                        <h3 data-en="Broken Families">家庭破碎</h3>
+                        <p data-en="Relatives are separated or lost; many families miss chances to reunite while waiting, and being together becomes a distant hope.">亲人失散或伤亡，许多家庭在等待中失去团聚的机会，团圆成为遥遥无期的期盼。</p>
+                    </div>
+                    <div class="cost-card">
+                        <div class="cost-icon">🕯️</div>
+                        <h3 data-en="Psychological &amp; Social Trauma">心理与社会创伤</h3>
+                        <p data-en="Fear, grief and estrangement linger long after conflict; individual trauma and the rifts of trust between communities take years to heal.">恐惧、悲伤与隔阂在冲突后长期延续，个体的心理创伤与群体间的信任裂痕，都需要多年时间慢慢疗愈。</p>
+                    </div>
+                    <div class="cost-card">
+                        <div class="cost-icon">🌾</div>
+                        <h3 data-en="Livelihoods &amp; Environment Damaged">生计与环境破坏</h3>
+                        <p data-en="Farmland, water sources, markets and workshops are damaged; people lose their incomes, and communities need a long recovery to rebuild their livelihoods.">农田、水源、市场与作坊遭到破坏，普通人失去收入来源，社区恢复生计与生产需要漫长重建。</p>
+                    </div>
+                </div>
+                <p style="margin-top:22px;" data-en="This site opposes war and armed violence themselves, not any people, nation or civilization. Reducing conflict and protecting civilians is the very starting point of our peace initiatives.">本站反对的是战争与武装暴力本身，而不是任何民族、国家或文明；减少冲突、守护平民，正是和平倡议最根本的出发点。</p>
             </div>
         </section>
 
