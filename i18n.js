@@ -87,6 +87,27 @@
         }
     }
 
+    // 注入「和平档案」导航项（页面静态导航里还没有这条链接时补上，已有则跳过）
+    function injectArchiveNav() {
+        var links = document.querySelector('.nav-links');
+        if (!links || links.querySelector('a[href="archive.html"]')) return;
+        var items = links.querySelectorAll('a');
+        var anchor = null;
+        for (var i = 0; i < items.length; i++) {
+            if (/initiatives\.html$/.test(items[i].getAttribute('href') || '')) { anchor = items[i]; break; }
+        }
+        var a = document.createElement('a');
+        a.href = 'archive.html';
+        a.textContent = '和平档案';
+        a.setAttribute('data-en', 'Peace Archive');
+        if (/\/archive\.html$/.test(location.pathname)) a.className = 'active';
+        if (anchor && anchor.parentNode === links && anchor.nextSibling) {
+            links.insertBefore(a, anchor.nextSibling);
+        } else {
+            links.appendChild(a);
+        }
+    }
+
     // 注入语言切换按钮（导航右侧）
     function injectToggle() {
         var inner = document.querySelector('.topnav-inner');
@@ -151,6 +172,7 @@
     }
 
     function init() {
+        injectArchiveNav();
         injectToggle();
 
         // 1) 用户手动选择过：立即按选择渲染，不再请求外部接口
