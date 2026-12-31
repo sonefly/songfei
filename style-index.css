@@ -109,6 +109,8 @@
         .badge.elevated { background: #fbf6dd; color: #8a7410; }
         .conflict-item .src-link { display: inline-flex; margin-top: 10px; font-size: 14px; font-weight: 600; color: var(--accent); }
         .conflict-updated { font-size: 13px; color: var(--soft); margin-top: 14px; }
+        .conflict-summary { font-size: 14px; color: var(--navy); background: rgba(0,47,110,.06); border-left: 3px solid var(--accent, #b8860b); border-radius: 0 10px 10px 0; padding: 10px 14px; margin: 10px 0 18px; line-height: 1.7; }
+        .conflict-item .casualties { font-size: 13.5px; color: #8a6d1f; background: rgba(212,172,13,.10); border-radius: 8px; padding: 6px 10px; margin-top: 8px; display: inline-block; line-height: 1.6; }
         .conflict-note { font-size: 13px; color: var(--soft); margin-top: 18px; }
 
         /* ===== 移动端 ===== */

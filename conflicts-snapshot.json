@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-31",
  "source": "armedconflicts.org",
+ "note": "deaths.total12 = 近12个月报告死亡人数（UCDP）；asOf 为数据截止月。",
  "conflicts": [
   {
    "id": "ACM-RUS-UKR",
-   "title": "The Russia–Ukraine War",
    "slug": "russia-ukraine-war",
+   "title": "The Russia–Ukraine War",
    "region": "Eastern Europe",
    "type": "Interstate war",
    "status": "Active",
@@ -13,12 +14,18 @@
    "since": "2022",
    "lat": 50.4501,
    "lon": 30.5234,
-   "url": "https://armedconflicts.org/russia-ukraine-war.html"
+   "url": "https://armedconflicts.org/russia-ukraine-war.html",
+   "deaths": {
+    "total12": 84932,
+    "civilians12": 3013,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
   },
   {
    "id": "ACM-ISR-GZA",
-   "title": "The Israel–Gaza War",
    "slug": "israel-gaza-war",
+   "title": "The Israel–Gaza War",
    "region": "Gaza / West Bank",
    "type": "Asymmetric conflict",
    "status": "Ceasefire (fragile)",
@@ -26,12 +33,18 @@
    "since": "2023",
    "lat": 31.5017,
    "lon": 34.4668,
-   "url": "https://armedconflicts.org/israel-gaza-war.html"
+   "url": "https://armedconflicts.org/israel-gaza-war.html",
+   "deaths": {
+    "total12": 1627,
+    "civilians12": 387,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
   },
   {
    "id": "ACM-IRN-ISR",
-   "title": "The Iran–Israel War",
    "slug": "iran-israel-war",
+   "title": "The Iran–Israel War",
    "region": "Global",
    "type": null,
    "status": "Active",
@@ -39,12 +52,18 @@
    "since": null,
    "lat": 35.6892,
    "lon": 51.389,
-   "url": "https://armedconflicts.org/iran-israel-war.html"
+   "url": "https://armedconflicts.org/iran-israel-war.html",
+   "deaths": {
+    "total12": 23709,
+    "civilians12": 7190,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-07-29"
   },
   {
    "id": "ACM-LBN-ISR",
-   "title": "The Lebanon–Israel Conflict",
    "slug": "lebanon-israel-conflict",
+   "title": "The Lebanon–Israel Conflict",
    "region": "Middle East",
    "type": "Interstate / non-state",
    "status": "Active",
@@ -52,311 +71,18 @@
    "since": "2023",
    "lat": 33.8938,
    "lon": 35.5018,
-   "url": "https://armedconflicts.org/lebanon-israel-conflict.html"
-  },
-  {
-   "id": "ACM-SYR-CIV",
-   "title": "The Syria Conflict",
-   "slug": "syria-civil-war",
-   "region": "Middle East",
-   "type": "Multi-party / instability",
-   "status": "Active",
-   "intensity": "High",
-   "since": "2011",
-   "lat": 33.5138,
-   "lon": 36.2765,
-   "url": "https://armedconflicts.org/syria-civil-war.html"
-  },
-  {
-   "id": "ACM-IRQ-CON",
-   "title": "The Iraq Conflict",
-   "slug": "iraq-conflict",
-   "region": "Middle East",
-   "type": "Insurgency / instability",
-   "status": "Active",
-   "intensity": "Medium",
-   "since": "2003",
-   "lat": 33.3152,
-   "lon": 44.3661,
-   "url": "https://armedconflicts.org/iraq-conflict.html"
-  },
-  {
-   "id": "ACM-TUR-KUR",
-   "title": "The Turkey–Kurdish Conflict",
-   "slug": "turkey-kurdish-conflict",
-   "region": "Middle East",
-   "type": "Insurgency",
-   "status": "Active",
-   "intensity": "Medium",
-   "since": "1984",
-   "lat": 39.9334,
-   "lon": 32.8597,
-   "url": "https://armedconflicts.org/turkey-kurdish-conflict.html"
-  },
-  {
-   "id": "ACM-SDN-CIV",
-   "title": "The Sudan Civil War",
-   "slug": "sudan-civil-war",
-   "region": "Northeast Africa",
-   "type": null,
-   "status": "Active",
-   "intensity": "High",
-   "since": "2023",
-   "lat": 15.5007,
-   "lon": 32.5599,
-   "url": "https://armedconflicts.org/sudan-civil-war.html"
-  },
-  {
-   "id": "ACM-SSD-CON",
-   "title": "The South Sudan Conflict",
-   "slug": "south-sudan-conflict",
-   "region": "East Africa",
-   "type": "Civil conflict",
-   "status": "Active",
-   "intensity": "Medium",
-   "since": "2013",
-   "lat": 4.8517,
-   "lon": 31.5825,
-   "url": "https://armedconflicts.org/south-sudan-conflict.html"
-  },
-  {
-   "id": "ACM-SOM-SHB",
-   "title": "The Somalia Conflict",
-   "slug": "somalia-al-shabaab",
-   "region": "Horn of Africa",
-   "type": "Insurgency",
-   "status": "Active",
-   "intensity": "High",
-   "since": "2006",
-   "lat": 2.0469,
-   "lon": 45.3182,
-   "url": "https://armedconflicts.org/somalia-al-shabaab.html"
-  },
-  {
-   "id": "ACM-ETH-CON",
-   "title": "The Ethiopia Conflict",
-   "slug": "ethiopia-conflict",
-   "region": "Horn of Africa",
-   "type": "Multi-front insurgency",
-   "status": "Active",
-   "intensity": "High",
-   "since": "2018",
-   "lat": 9.025,
-   "lon": 38.7469,
-   "url": "https://armedconflicts.org/ethiopia-conflict.html"
-  },
-  {
-   "id": "ACM-COD-M23",
-   "title": "The Eastern DR Congo Conflict",
-   "slug": "dr-congo-m23-conflict",
-   "region": "Central Africa",
-   "type": "Multi-party insurgency",
-   "status": "Active",
-   "intensity": "High",
-   "since": "2004",
-   "lat": -1.6792,
-   "lon": 29.2228,
-   "url": "https://armedconflicts.org/dr-congo-m23-conflict.html"
-  },
-  {
-   "id": "ACM-CAF-REP",
-   "title": "The Central African Republic Conflict",
-   "slug": "central-african-republic",
-   "region": "Central Africa",
-   "type": "Civil conflict",
-   "status": "Active",
-   "intensity": "Medium",
-   "since": "2012",
-   "lat": 4.3947,
-   "lon": 18.5582,
-   "url": "https://armedconflicts.org/central-african-republic.html"
-  },
-  {
-   "id": "ACM-NGA-BKH",
-   "title": "The Nigeria Conflict",
-   "slug": "nigeria-boko-haram",
-   "region": "West Africa",
-   "type": "Insurgency / communal violence",
-   "status": "Active",
-   "intensity": "High",
-   "since": "2009",
-   "lat": 11.8333,
-   "lon": 13.15,
-   "url": "https://armedconflicts.org/nigeria-boko-haram.html"
-  },
-  {
-   "id": "ACM-SHL-INS",
-   "title": "The Sahel Insurgency",
-   "slug": "sahel-insurgency",
-   "region": "West Africa / Sahel",
-   "type": "Transnational insurgency",
-   "status": "Active",
-   "intensity": "High",
-   "since": "2012",
-   "lat": 12.6392,
-   "lon": -8.0029,
-   "url": "https://armedconflicts.org/sahel-insurgency.html"
-  },
-  {
-   "id": "ACM-MOZ-CBD",
-   "title": "The Mozambique (Cabo Delgado) Conflict",
-   "slug": "mozambique-cabo-delgado",
-   "region": "Southern Africa",
-   "type": "Insurgency",
-   "status": "Active",
-   "intensity": "Medium",
-   "since": "2017",
-   "lat": -12.974,
-   "lon": 40.5178,
-   "url": "https://armedconflicts.org/mozambique-cabo-delgado.html"
-  },
-  {
-   "id": "ACM-LBY-CON",
-   "title": "The Libya Conflict",
-   "slug": "libya-conflict",
-   "region": "North Africa",
-   "type": "Political / armed division",
-   "status": "Active",
-   "intensity": "Medium",
-   "since": "2011",
-   "lat": 32.8872,
-   "lon": 13.1913,
-   "url": "https://armedconflicts.org/libya-conflict.html"
-  },
-  {
-   "id": "ACM-AFG-CON",
-   "title": "The Afghanistan Conflict",
-   "slug": "afghanistan-conflict",
-   "region": "South-Central Asia",
-   "type": "Insurgency / instability",
-   "status": "Active",
-   "intensity": "Medium",
-   "since": "2021",
-   "lat": 34.5553,
-   "lon": 69.2075,
-   "url": "https://armedconflicts.org/afghanistan-conflict.html"
-  },
-  {
-   "id": "ACM-PAK-CON",
-   "title": "The Pakistan Conflict",
-   "slug": "pakistan-conflict",
-   "region": "South Asia",
-   "type": "Insurgency",
-   "status": "Active",
-   "intensity": "High",
-   "since": "2007",
-   "lat": 33.6844,
-   "lon": 73.0479,
-   "url": "https://armedconflicts.org/pakistan-conflict.html"
-  },
-  {
-   "id": "ACM-IND-KSH",
-   "title": "The India–Pakistan & Kashmir Conflict",
-   "slug": "india-pakistan-kashmir",
-   "region": "South Asia",
-   "type": "Interstate / insurgency",
-   "status": "Active",
-   "intensity": "Medium",
-   "since": "1947",
-   "lat": 34.0837,
-   "lon": 74.7973,
-   "url": "https://armedconflicts.org/india-pakistan-kashmir.html"
-  },
-  {
-   "id": "ACM-MMR-CIV",
-   "title": "The Myanmar Civil War",
-   "slug": "myanmar-civil-war",
-   "region": "Southeast Asia",
-   "type": "Civil war",
-   "status": "Active",
-   "intensity": "High",
-   "since": "2021",
-   "lat": 19.7633,
-   "lon": 96.0785,
-   "url": "https://armedconflicts.org/myanmar-civil-war.html"
-  },
-  {
-   "id": "ACM-TWN-STR",
-   "title": "Taiwan Strait Tensions",
-   "slug": "taiwan-strait-tensions",
-   "region": "East Asia",
-   "type": "Interstate standoff",
-   "status": "Tensions",
-   "intensity": "Elevated",
-   "since": "1949",
-   "lat": 25.033,
-   "lon": 121.5654,
-   "url": "https://armedconflicts.org/taiwan-strait-tensions.html"
-  },
-  {
-   "id": "ACM-SCS-DIS",
-   "title": "South China Sea Disputes",
-   "slug": "south-china-sea-disputes",
-   "region": "Southeast Asia",
-   "type": "Maritime dispute",
-   "status": "Tensions",
-   "intensity": "Elevated",
-   "since": "1947",
-   "lat": 15.1233,
-   "lon": 117.7644,
-   "url": "https://armedconflicts.org/south-china-sea-disputes.html"
-  },
-  {
-   "id": "ACM-MEX-DRG",
-   "title": "The Mexican Drug War",
-   "slug": "mexico-drug-war",
-   "region": "North America",
-   "type": "Criminal conflict",
-   "status": "Active",
-   "intensity": "High",
-   "since": "2006",
-   "lat": 19.4326,
-   "lon": -99.1332,
-   "url": "https://armedconflicts.org/mexico-drug-war.html"
-  },
-  {
-   "id": "ACM-COL-CON",
-   "title": "The Colombia Conflict",
-   "slug": "colombia-conflict",
-   "region": "South America",
-   "type": "Insurgency / criminal violence",
-   "status": "Active",
-   "intensity": "Medium",
-   "since": "1964",
-   "lat": 4.711,
-   "lon": -74.0721,
-   "url": "https://armedconflicts.org/colombia-conflict.html"
-  },
-  {
-   "id": "ACM-HTI-GNG",
-   "title": "The Haiti Crisis",
-   "slug": "haiti-gang-violence",
-   "region": "Caribbean",
-   "type": "Gang conflict / state collapse",
-   "status": "Escalating",
-   "intensity": "High",
-   "since": "2021",
-   "lat": 18.5944,
-   "lon": -72.3074,
-   "url": "https://armedconflicts.org/haiti-gang-violence.html"
-  },
-  {
-   "id": "ACM-ECU-CON",
-   "title": "The Ecuador Crisis",
-   "slug": "ecuador-conflict",
-   "region": "South America",
-   "type": "Criminal conflict",
-   "status": "Active",
-   "intensity": "High",
-   "since": "2021",
-   "lat": -0.1807,
-   "lon": -78.4678,
-   "url": "https://armedconflicts.org/ecuador-conflict.html"
+   "url": "https://armedconflicts.org/lebanon-israel-conflict.html",
+   "deaths": {
+    "total12": 4489,
+    "civilians12": 320,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
   },
   {
    "id": "ACM-YEM-WAR",
-   "title": "The Yemen War",
    "slug": "yemen-war",
+   "title": "The Yemen War",
    "region": "Arabian Peninsula",
    "type": "Civil war",
    "status": "Active",
@@ -364,12 +90,379 @@
    "since": "2014",
    "lat": 15.3694,
    "lon": 44.191,
-   "url": "https://armedconflicts.org/yemen-war.html"
+   "url": "https://armedconflicts.org/yemen-war.html",
+   "deaths": {
+    "total12": 7809,
+    "civilians12": 1190,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-SYR-CIV",
+   "slug": "syria-civil-war",
+   "title": "The Syria Conflict",
+   "region": "Middle East",
+   "type": "Multi-party / instability",
+   "status": "Active",
+   "intensity": "High",
+   "since": "2011",
+   "lat": 33.5138,
+   "lon": 36.2765,
+   "url": "https://armedconflicts.org/syria-civil-war.html",
+   "deaths": {
+    "total12": 946,
+    "civilians12": 597,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-IRQ-CON",
+   "slug": "iraq-conflict",
+   "title": "The Iraq Conflict",
+   "region": "Middle East",
+   "type": "Insurgency / instability",
+   "status": "Active",
+   "intensity": "Medium",
+   "since": "2003",
+   "lat": 33.3152,
+   "lon": 44.3661,
+   "url": "https://armedconflicts.org/iraq-conflict.html",
+   "deaths": {
+    "total12": 243,
+    "civilians12": 17,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-TUR-KUR",
+   "slug": "turkey-kurdish-conflict",
+   "title": "The Turkey–Kurdish Conflict",
+   "region": "Middle East",
+   "type": "Insurgency",
+   "status": "Active",
+   "intensity": "Medium",
+   "since": "1984",
+   "lat": 39.9334,
+   "lon": 32.8597,
+   "url": "https://armedconflicts.org/turkey-kurdish-conflict.html",
+   "deaths": {
+    "total12": 15,
+    "civilians12": 2,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-SDN-CIV",
+   "slug": "sudan-civil-war",
+   "title": "The Sudan Civil War",
+   "region": "Northeast Africa",
+   "type": null,
+   "status": "Active",
+   "intensity": "High",
+   "since": "2023",
+   "lat": 15.5007,
+   "lon": 32.5599,
+   "url": "https://armedconflicts.org/sudan-civil-war.html",
+   "deaths": {
+    "total12": 5853,
+    "civilians12": 3011,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-SSD-CON",
+   "slug": "south-sudan-conflict",
+   "title": "The South Sudan Conflict",
+   "region": "East Africa",
+   "type": "Civil conflict",
+   "status": "Active",
+   "intensity": "Medium",
+   "since": "2013",
+   "lat": 4.8517,
+   "lon": 31.5825,
+   "url": "https://armedconflicts.org/south-sudan-conflict.html",
+   "deaths": {
+    "total12": 761,
+    "civilians12": 201,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-SOM-SHB",
+   "slug": "somalia-al-shabaab",
+   "title": "The Somalia Conflict",
+   "region": "Horn of Africa",
+   "type": "Insurgency",
+   "status": "Active",
+   "intensity": "High",
+   "since": "2006",
+   "lat": 2.0469,
+   "lon": 45.3182,
+   "url": "https://armedconflicts.org/somalia-al-shabaab.html",
+   "deaths": {
+    "total12": 3689,
+    "civilians12": 127,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-ETH-CON",
+   "slug": "ethiopia-conflict",
+   "title": "The Ethiopia Conflict",
+   "region": "Horn of Africa",
+   "type": "Multi-front insurgency",
+   "status": "Active",
+   "intensity": "High",
+   "since": "2018",
+   "lat": 9.025,
+   "lon": 38.7469,
+   "url": "https://armedconflicts.org/ethiopia-conflict.html",
+   "deaths": {
+    "total12": 4561,
+    "civilians12": 887,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-COD-M23",
+   "slug": "dr-congo-m23-conflict",
+   "title": "The Eastern DR Congo Conflict",
+   "region": "Central Africa",
+   "type": "Multi-party insurgency",
+   "status": "Active",
+   "intensity": "High",
+   "since": "2004",
+   "lat": -1.6792,
+   "lon": 29.2228,
+   "url": "https://armedconflicts.org/dr-congo-m23-conflict.html",
+   "deaths": {
+    "total12": 3391,
+    "civilians12": 2359,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-CAF-REP",
+   "slug": "central-african-republic",
+   "title": "The Central African Republic Conflict",
+   "region": "Central Africa",
+   "type": "Civil conflict",
+   "status": "Active",
+   "intensity": "Medium",
+   "since": "2012",
+   "lat": 4.3947,
+   "lon": 18.5582,
+   "url": "https://armedconflicts.org/central-african-republic.html",
+   "deaths": {
+    "total12": 236,
+    "civilians12": 76,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-NGA-BKH",
+   "slug": "nigeria-boko-haram",
+   "title": "The Nigeria Conflict",
+   "region": "West Africa",
+   "type": "Insurgency / communal violence",
+   "status": "Active",
+   "intensity": "High",
+   "since": "2009",
+   "lat": 11.8333,
+   "lon": 13.15,
+   "url": "https://armedconflicts.org/nigeria-boko-haram.html",
+   "deaths": {
+    "total12": 9113,
+    "civilians12": 2520,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-SHL-INS",
+   "slug": "sahel-insurgency",
+   "title": "The Sahel Insurgency",
+   "region": "West Africa / Sahel",
+   "type": "Transnational insurgency",
+   "status": "Active",
+   "intensity": "High",
+   "since": "2012",
+   "lat": 12.6392,
+   "lon": -8.0029,
+   "url": "https://armedconflicts.org/sahel-insurgency.html",
+   "deaths": {
+    "total12": 5347,
+    "civilians12": 1108,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-MOZ-CBD",
+   "slug": "mozambique-cabo-delgado",
+   "title": "The Mozambique (Cabo Delgado) Conflict",
+   "region": "Southern Africa",
+   "type": "Insurgency",
+   "status": "Active",
+   "intensity": "Medium",
+   "since": "2017",
+   "lat": -12.974,
+   "lon": 40.5178,
+   "url": "https://armedconflicts.org/mozambique-cabo-delgado.html",
+   "deaths": {
+    "total12": 400,
+    "civilians12": 134,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-LBY-CON",
+   "slug": "libya-conflict",
+   "title": "The Libya Conflict",
+   "region": "North Africa",
+   "type": "Political / armed division",
+   "status": "Active",
+   "intensity": "Medium",
+   "since": "2011",
+   "lat": 32.8872,
+   "lon": 13.1913,
+   "url": "https://armedconflicts.org/libya-conflict.html",
+   "deaths": {
+    "total12": 39,
+    "civilians12": 4,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-AFG-CON",
+   "slug": "afghanistan-conflict",
+   "title": "The Afghanistan Conflict",
+   "region": "South-Central Asia",
+   "type": "Insurgency / instability",
+   "status": "Active",
+   "intensity": "Medium",
+   "since": "2021",
+   "lat": 34.5553,
+   "lon": 69.2075,
+   "url": "https://armedconflicts.org/afghanistan-conflict.html",
+   "deaths": {
+    "total12": 781,
+    "civilians12": 433,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-PAK-CON",
+   "slug": "pakistan-conflict",
+   "title": "The Pakistan Conflict",
+   "region": "South Asia",
+   "type": "Insurgency",
+   "status": "Active",
+   "intensity": "High",
+   "since": "2007",
+   "lat": 33.6844,
+   "lon": 73.0479,
+   "url": "https://armedconflicts.org/pakistan-conflict.html",
+   "deaths": {
+    "total12": 5428,
+    "civilians12": 498,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-IND-KSH",
+   "slug": "india-pakistan-kashmir",
+   "title": "The India–Pakistan & Kashmir Conflict",
+   "region": "South Asia",
+   "type": "Interstate / insurgency",
+   "status": "Active",
+   "intensity": "Medium",
+   "since": "1947",
+   "lat": 34.0837,
+   "lon": 74.7973,
+   "url": "https://armedconflicts.org/india-pakistan-kashmir.html",
+   "deaths": {
+    "total12": 330,
+    "civilians12": 50,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-MMR-CIV",
+   "slug": "myanmar-civil-war",
+   "title": "The Myanmar Civil War",
+   "region": "Southeast Asia",
+   "type": "Civil war",
+   "status": "Active",
+   "intensity": "High",
+   "since": "2021",
+   "lat": 19.7633,
+   "lon": 96.0785,
+   "url": "https://armedconflicts.org/myanmar-civil-war.html",
+   "deaths": {
+    "total12": 1886,
+    "civilians12": 1361,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-TWN-STR",
+   "slug": "taiwan-strait-tensions",
+   "title": "Taiwan Strait Tensions",
+   "region": "East Asia",
+   "type": "Interstate standoff",
+   "status": "Tensions",
+   "intensity": "Elevated",
+   "since": "1949",
+   "lat": 25.033,
+   "lon": 121.5654,
+   "url": "https://armedconflicts.org/taiwan-strait-tensions.html",
+   "deaths": {
+    "total12": 0,
+    "civilians12": 0,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-SCS-DIS",
+   "slug": "south-china-sea-disputes",
+   "title": "South China Sea Disputes",
+   "region": "Southeast Asia",
+   "type": "Maritime dispute",
+   "status": "Tensions",
+   "intensity": "Elevated",
+   "since": "1947",
+   "lat": 15.1233,
+   "lon": 117.7644,
+   "url": "https://armedconflicts.org/south-china-sea-disputes.html",
+   "deaths": {
+    "total12": 0,
+    "civilians12": 0,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-11-02"
   },
   {
    "id": "ACM-ARM-AZE",
-   "title": "The Armenia–Azerbaijan Conflict",
    "slug": "armenia-azerbaijan-conflict",
+   "title": "The Armenia–Azerbaijan Conflict",
    "region": "South Caucasus",
    "type": "Interstate",
    "status": "Tensions",
@@ -377,7 +470,89 @@
    "since": "1988",
    "lat": 40.1792,
    "lon": 44.4991,
-   "url": "https://armedconflicts.org/armenia-azerbaijan-conflict.html"
+   "url": "https://armedconflicts.org/armenia-azerbaijan-conflict.html",
+   "deaths": {
+    "total12": 0,
+    "civilians12": 0,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-MEX-DRG",
+   "slug": "mexico-drug-war",
+   "title": "The Mexican Drug War",
+   "region": "North America",
+   "type": "Criminal conflict",
+   "status": "Active",
+   "intensity": "High",
+   "since": "2006",
+   "lat": 19.4326,
+   "lon": -99.1332,
+   "url": "https://armedconflicts.org/mexico-drug-war.html",
+   "deaths": {
+    "total12": 2801,
+    "civilians12": 193,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-COL-CON",
+   "slug": "colombia-conflict",
+   "title": "The Colombia Conflict",
+   "region": "South America",
+   "type": "Insurgency / criminal violence",
+   "status": "Active",
+   "intensity": "Medium",
+   "since": "1964",
+   "lat": 4.711,
+   "lon": -74.0721,
+   "url": "https://armedconflicts.org/colombia-conflict.html",
+   "deaths": {
+    "total12": 2657,
+    "civilians12": 473,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-HTI-GNG",
+   "slug": "haiti-gang-violence",
+   "title": "The Haiti Crisis",
+   "region": "Caribbean",
+   "type": "Gang conflict / state collapse",
+   "status": "Escalating",
+   "intensity": "High",
+   "since": "2021",
+   "lat": 18.5944,
+   "lon": -72.3074,
+   "url": "https://armedconflicts.org/haiti-gang-violence.html",
+   "deaths": {
+    "total12": 732,
+    "civilians12": 246,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
+  },
+  {
+   "id": "ACM-ECU-CON",
+   "slug": "ecuador-conflict",
+   "title": "The Ecuador Crisis",
+   "region": "South America",
+   "type": "Criminal conflict",
+   "status": "Active",
+   "intensity": "High",
+   "since": "2021",
+   "lat": -0.1807,
+   "lon": -78.4678,
+   "url": "https://armedconflicts.org/ecuador-conflict.html",
+   "deaths": {
+    "total12": 375,
+    "civilians12": 55,
+    "asOf": "2026-11"
+   },
+   "revision": "2026-12-21"
   }
  ]
 }
