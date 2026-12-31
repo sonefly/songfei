@@ -91,7 +91,7 @@
         #conflict-svg .grid-line { stroke: var(--line); stroke-width: 1; }
         #conflict-svg .land-fill { fill: var(--surface); stroke: var(--line); stroke-width: 0.6; stroke-linejoin: round; }
         .map-point { cursor: pointer; }
-        .map-point .halo { opacity: .18; }
+        .map-point .halo { opacity: var(--halo-op, .18); } /* 由脚本按持续年数加深 */
         .map-point circle.dot { stroke: #fff; stroke-width: 1.2; }
         .map-tooltip { position: absolute; z-index: 30; background: var(--navy); color: #fff; padding: 10px 13px; border-radius: 10px; font-size: 13px; line-height: 1.55; max-width: 240px; pointer-events: none; box-shadow: var(--shadow); }
         .map-tooltip b { display: block; margin-bottom: 3px; }
