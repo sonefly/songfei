@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "source": "armedconflicts.org",
  "note": "deaths.total12 = 近12个月报告死亡人数（UCDP）；asOf 为数据截止月。",
  "conflicts": [
@@ -20,7 +20,7 @@
     "civilians12": 3013,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-ISR-GZA",
@@ -39,7 +39,7 @@
     "civilians12": 387,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-IRN-ISR",
@@ -77,7 +77,7 @@
     "civilians12": 320,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-YEM-WAR",
@@ -96,7 +96,7 @@
     "civilians12": 1190,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-SYR-CIV",
@@ -115,7 +115,7 @@
     "civilians12": 597,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-IRQ-CON",
@@ -134,7 +134,7 @@
     "civilians12": 17,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-TUR-KUR",
@@ -153,7 +153,7 @@
     "civilians12": 2,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-SDN-CIV",
@@ -172,7 +172,7 @@
     "civilians12": 3011,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-SSD-CON",
@@ -191,7 +191,7 @@
     "civilians12": 201,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-SOM-SHB",
@@ -210,7 +210,7 @@
     "civilians12": 127,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-ETH-CON",
@@ -229,7 +229,7 @@
     "civilians12": 887,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-COD-M23",
@@ -248,7 +248,7 @@
     "civilians12": 2359,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-CAF-REP",
@@ -267,7 +267,7 @@
     "civilians12": 76,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-NGA-BKH",
@@ -286,7 +286,7 @@
     "civilians12": 2520,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-SHL-INS",
@@ -305,7 +305,7 @@
     "civilians12": 1108,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-MOZ-CBD",
@@ -324,7 +324,7 @@
     "civilians12": 134,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-LBY-CON",
@@ -343,7 +343,7 @@
     "civilians12": 4,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-AFG-CON",
@@ -362,7 +362,7 @@
     "civilians12": 433,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-PAK-CON",
@@ -381,7 +381,7 @@
     "civilians12": 498,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-IND-KSH",
@@ -400,7 +400,7 @@
     "civilians12": 50,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-MMR-CIV",
@@ -419,7 +419,7 @@
     "civilians12": 1361,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-TWN-STR",
@@ -438,7 +438,7 @@
     "civilians12": 0,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-SCS-DIS",
@@ -457,7 +457,7 @@
     "civilians12": 0,
     "asOf": "2026-11"
    },
-   "revision": "2026-11-02"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-ARM-AZE",
@@ -476,7 +476,7 @@
     "civilians12": 0,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-MEX-DRG",
@@ -495,7 +495,7 @@
     "civilians12": 193,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-COL-CON",
@@ -514,7 +514,7 @@
     "civilians12": 473,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-HTI-GNG",
@@ -533,7 +533,7 @@
     "civilians12": 246,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   },
   {
    "id": "ACM-ECU-CON",
@@ -552,7 +552,7 @@
     "civilians12": 55,
     "asOf": "2026-11"
    },
-   "revision": "2026-12-21"
+   "revision": "2027-01-01"
   }
  ]
 }

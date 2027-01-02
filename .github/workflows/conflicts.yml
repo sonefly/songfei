@@ -1,0 +1,33 @@
+name: refresh conflicts snapshot
+
+# 每日把首页「冲突与动荡态势图」的数据刷新一遍（数据源：armedconflicts.org）
+# 北京时间 02:40 运行；若抓取失败或条目数异常，脚本返回 1，旧快照保持不变。
+on:
+  schedule:
+    - cron: '40 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Regenerate snapshot
+        run: python3 tools/gen_conflicts.py
+      - name: Commit if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- conflicts-snapshot.json; then
+            echo "no change"
+          else
+            git add conflicts-snapshot.json
+            git commit -m "chore: 每日刷新冲突快照（armedconflicts.org）"
+            git push
+          fi
